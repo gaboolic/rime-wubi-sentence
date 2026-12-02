@@ -5019,3 +5019,145 @@ sort: by_weight
 按实	rp,vg pu,du	25
 签书	tw,gi nn,hy	43
 
+# 2026-12-02 新增：知乎热榜缺词（20 词）
+家师	pe,u0 jg,mh	24
+雷将	fl,f0 uq,fy	4
+云粉	fc,u0 ow,vn	57
+下宾	gh,i0 pr,gw	0
+主墓	yg,d0;y0,00 aj,df	8
+主棺	yg,d0;y0,00 sp,nn	1
+主椁	yg,d0;y0,00 sy,bg	1
+四帝	lh,ng up,mh	36
+墨滴	lf,of iu,md	9
+常存	ip,kh dh,bd	25
+批站	rx,xn uh,kg	29
+报号	rb,cy kg,nb	6
+泵入	di,u0 ty,i0	44
+漆箱	is,wi ts,hf	4
+特请	tr,ff yg,eg	12
+独属	qt,jy nt,ky	42
+盗洞	uq,wl im,gk	76
+致渴	gc,ft ij,qn	0
+闭户	uf,te yn,e0	16
+防呆	by,n0 ks,u0	21
+
+# 2026-12-02 补录：用户指定（5 词）
+孙割	bi,y0 pd,hj	16
+混币器	ij,xx tm,hk kk,dk	2
+混币	ij,xx tm,hk	6
+萌宝	aj,ef pg,yu	25
+细纲	xl,g0 xm,qy	47
+
+# 2026-12-02 新增：ethereum.org 中文站缺词（107 词）
+链下	ql,py gh,i0	19
+链外	ql,py qh,y0	5
+主网	yg,d0;y0,00 mq,qi	36
+主链	yg,d0;y0,00 ql,py	42
+父链	wq,u0 ql,py	0
+根链	sv,ey ql,py	0
+多链	qq,u0 ql,py	8
+链头	ql,py ud,i0	0
+叔块	hi,cy fn,wy	0
+废块	yn,ty fn,wy	1
+出块	bm,k0 fn,wy	18
+逐块	ep,i0 fn,wy	9
+双签	cc,y0 tw,gi	4
+盲签	yn,hf tw,gi	1
+下溢	gh,i0 iu,wl	7
+零层	fw,yc nf,ci	0
+卷叠	ud,bb cc,cg	3
+喂价	kl,ge ww,jh	0
+模幂	sa,jd pj,dh	2
+元币	fq,b0 tm,hk	3
+标头	sf,iy ud,i0	182
+吉瓦	fk,f0 gn,yn	8
+负碳	qm,u0 dm,do	8
+跨层	kh,dn nf,ci	28
+芬尼	aw,vb nx,v0	59
+原像	dr,ii wq,je	9
+黑入	lf,ou ty,i0	28
+端序	um,dj yc,bk	3
+大端序	dd,dd um,dj yc,bk	0
+小端序	ih,ty um,dj yc,bk	2
+说明符	yu,kq je,g0 tw,fu	0
+质押者	rf,mi rl,h0 ft,jf	0
+质押池	rf,mi rl,h0 ib,n0	0
+梦幻体育	ss,qu xn,n0 ws,gg yc,ef	0
+一层网络	gg,ll;g0,00 nf,ci mq,qi xt,kg	0
+独立质押	qt,jy uu,uu rf,mi rl,h0	0
+联合质押	bu,dy wg,kf rf,mi rl,h0	0
+跨链桥	kh,dn ql,py st,dj	0
+包含列表	qn,v0 wy,nk gq,jh ge,u0	0
+分叉选择	wv,b0 cy,i0 tf,qp rc,fh	0
+提款地址	rj,gh ff,iw fb,n0;f0,00 fh,g0	0
+提款凭证	rj,gh ff,iw wt,fm yg,hg	0
+提款密钥	rj,gh ff,iw pn,tm qe,g0	0
+提款请求	rj,gh ff,iw yg,eg fi,yi	0
+抗审查性	ry,mn pj,hj sj,gf nt,gg	0
+无须信任	fq,v0 ed,my wy,g0 wt,fg	0
+欺诈证明	ad,ww yt,hf yg,hg je,g0	0
+密码短语	pn,tm dc,g0 td,gu yg,kg	0
+有效余额	de,f0;e0,00 uq,ty wt,u0 pt,km	0
+见证数据	mq,b0 yg,hg ov,ty rn,dg	0
+默克尔树	lf,od dq,b0 qi,u0 sc,fy	0
+授权额度	re,pc sc,y0 pt,km ya,ci	0
+非同质化	dj,dd mg,kd;m0,00 rf,mi wx,n0	0
+区块生产	aq,i0 fn,wy tg,d0 ut,e0;u0,00	0
+斑点空间	gy,gg hk,ou pw,af uj,d0	0
+权威证明	sc,y0 dg,vt yg,hg je,g0	0
+归档节点	jv,g0 si,vg ab,j0 hk,ou	0
+信任假设	wy,g0 wt,fg wn,hc ym,cy	0
+弱主观性	xu,xu yg,d0;y0,00 cm,qn nt,gg	0
+引导节点	xh,h0 nf,u0 ab,j0 hk,ou	0
+沃克尔树	it,dy dq,b0 qi,u0 sc,fy	0
+诈骗代币	yt,hf cy,na wa,y0 tm,hk	0
+漏洞赏金	in,fy im,gk ip,km qq,qq	0
+隐形地址	bq,vn ga,et fb,n0;f0,00 fh,g0	0
+外围合约	qh,y0 lf,nh wg,kf xq,yy	0
+执行负载	rv,yy tf,hh qm,u0 fa,lk	0
+费用市场	xj,mu et,nh ym,hj fn,rt	0
+怠工泄漏	ck,nu aa,aa;a0,00 ia,nn in,fy	0
+乐观汇总	qi,i0 cm,qn ia,n0 uk,nu	0
+攻击向量	at,y0 fm,k0 tm,kd jg,jf	0
+边缘情况	lp,v0 xx,ey ng,eg uk,qn	0
+无效化器	fq,v0 uq,ty wx,n0 kk,dk	0
+社交图谱	py,fg uq,u0 lt,ui yu,oj	0
+恢复短语	nd,oy tj,tu td,gu yg,kg	0
+双重支付	cc,y0 tg,jf fc,u0 wf,y0	0
+状态过期	ud,y0 dy,nu fp,i0 ad,we	0
+女巫攻击	vv,vv aw,wi at,y0 fm,k0	0
+碳信用额	dm,do wy,g0 et,nh pt,km	0
+瞬态存储	he,ph dy,nu dh,bd wy,fj	0
+钻石模式	qh,kg dg,tg sa,jd aa,d0	0
+广义索引	yy,gt yq,i0 fp,xi xh,h0	0
+流言传播	iy,cq yy,yy wf,ny rt,ol	0
+事前重组	gk,vh ue,jj tg,jf xe,gg	0
+事后重组	gk,vh rg,kd tg,jf xe,gg	0
+雪崩攻击	fv,f0 me,ef at,y0 fm,k0	0
+跳转目标	kh,iq lf,ny hh,hh sf,iy	0
+去信任化	fc,u0 wy,g0 wt,fg wx,n0	0
+丹克分片	my,d0 dq,b0 wv,b0 th,gn	0
+登昆升级	wg,ku jx,xb ta,k0 xe,yy	0
+伦敦升级	ww,xn yb,ty ta,k0 xe,yy	0
+箭形冰川	tu,ej ga,et ui,y0 kt,hh	0
+缪尔冰川	xn,we qi,u0 ui,y0 kt,hh	0
+佩克特拉	wm,gh dq,b0 tr,ff ru,g0	0
+弗萨卡	xj,k0 ab,ut hh,u0	0
+登昆	wg,ku jx,xb	0
+德内布	tf,ln mw,i0 dm,hj	0
+尤尼斯瓦普	dn,v0 nx,v0 ad,wr gn,yn uo,gj	0
+切恩林克	av,n0 ld,nu ss,y0 dq,b0	0
+埃基德纳	fc,td ad,wf tf,ln xm,wy	0
+莱特豪斯	ag,ou tr,ff yp,eu ad,wr	0
+尼姆巴斯	nx,v0 vx,gu cn,hn ad,wr	0
+普莱斯姆	uo,gj ag,ou ad,wr vx,gu	0
+洛德斯塔	it,kg tf,ln ad,wr fa,wk	0
+泰库	dw,iu yl,k0	0
+贝苏	mh,ny al,wu	0
+埃里贡	fc,td jf,d0 am,u0	0
+奈瑟曼德	df,iu gg,nt jl,cu tf,ln	0
+
+# 2026-12-02 补录：用户指定（2 词）
+多签	qq,u0 tw,gi	9
+小端	ih,ty um,dj	13
+
