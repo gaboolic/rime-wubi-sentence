@@ -5019,3 +5019,145 @@ sort: by_weight
 按实	uw,bn ww,md;ww,00	25
 签书	rj,kf aa,gi;aa,00	43
 
+# 2026-12-02 新增：知乎热榜缺词（20 词）
+家师	wj,s0;wj,00 pf,rj;pf,00	24
+雷将	tq,t0 al,kc	4
+云粉	by,00 ph,pd	57
+下宾	fy,b0;fy,00 wt,hb	0
+主墓	in,w0;in,00 lo,mg	8
+主棺	in,w0;in,00 ew,ki	1
+主椁	in,w0;in,00 eg,hi	1
+四帝	ys,00 iw,rj	36
+墨滴	pg,t0 ki,mc	9
+常存	sr,j0 ng,hi;ng,00	25
+批站	uv,vb iy,dk	29
+报号	uz,ry;uz,00 df,ae;df,00	6
+泵入	mk,s0 ju,00	44
+漆箱	ke,jk re,qm	4
+特请	qg,kc;qg,00 sa,vy	12
+独属	mc,c0;mc,00 ct,dv;ct,00	42
+盗洞	we,am km,fd	76
+致渴	yh,p0;yh,00 ko,nf	0
+闭户	an,tp mh,00	16
+防呆	tl,f0 de,m0	21
+
+# 2026-12-02 补录：用户指定（5 词）
+孙割	hy,x0 wa,dp	16
+混币器	ko,vv tr,j0 dd,md;dd,00	2
+混币	ko,vv tr,j0	6
+萌宝	lo,vy wn,id	25
+细纲	iq,t0;iq,00 im,bi	47
+
+# 2026-12-02 新增：ethereum.org 中文站缺词（107 词）
+链下	zy,uc fy,b0;fy,00	19
+链外	zy,uc ly,b0	5
+主网	in,w0;in,00 mb,bi	36
+主链	in,w0;in,00 zy,uc	42
+父链	hb,i0 zy,uc	0
+根链	ei,g0;ei,00 zy,uc	0
+多链	ll,x0;ll,00 zy,uc	8
+链头	zy,uc wm,d0;wm,00	0
+叔块	yf,yr gn,jr;gn,00	0
+废块	xs,ri gn,jr;gn,00	1
+出块	sm,k0;sm,00 gn,jr;gn,00	18
+逐块	ju,c0 gn,jr;gn,00	9
+双签	rr,y0;rr,00 rj,kf	4
+盲签	fq,m0 rj,kf	1
+下溢	fy,b0;fy,00 kk,am	7
+零层	tj,ks cb,y0;cb,00	0
+卷叠	hh,zj;hh,00 rr,rf	3
+喂价	dq,ft;dq,00 jj,pd	0
+模幂	el,om wo,mr	2
+元币	mp,e0 tr,j0	3
+标头	ef,s0 wm,d0;wm,00	182
+吉瓦	gd,k0 rw,00	8
+负碳	xo,b0;xo,00 mv,nc	8
+跨层	pm,ma cb,y0;cb,00	28
+芬尼	lh,pd cv,b0	59
+原像	xu,yx;xu,00 jw,x0	9
+黑入	ph,00 ju,00	28
+端序	iv,le xi,v0	3
+大端序	md,00;m0,00 iv,le xi,v0	0
+小端序	yx,00 iv,le xi,v0	2
+说明符	sh,dp;s0,00 ov,y0;ov,00 rj,kc	0
+质押者	xn,ob us,j0 qo,r0;qo,00	0
+质押池	xn,ob us,j0 ke,y0	0
+梦幻体育	ee,lx ia,e0 je,fi bv,y0	0
+一层网络	fi,00;f0,00 cb,y0;cb,00 mb,bi is,g0;is,00	0
+独立质押	mc,c0;mc,00 il,00 xn,ob us,j0	0
+联合质押	qh,md jd,k0 xn,ob us,j0	0
+跨链桥	pm,ma zy,uc et,mp	0
+包含列表	nv,s0 ja,dk gp,d0;gp,00 at,i0	0
+分叉选择	hp,d0;hp,00 ri,d0 qp,uc ur,us	0
+提款地址	uo,ts;uo,00 gf,eq;gf,00 ge,y0;ge,00 gs,i0	0
+提款凭证	uo,ts;uo,00 gf,eq;gf,00 jt,go sf,si;sf,00	0
+提款密钥	uo,ts;uo,00 gf,eq;gf,00 wh,tv zv,y0	0
+提款请求	uo,ts;uo,00 gf,eq;gf,00 sa,vy fk,id;fk,00	0
+抗审查性	uz,oj wo,gs;wo,00 eo,fi hl,s0	0
+无须信任	du,00 ew,y0;ew,00 js,y0;js,00 jt,gs;jt,00	0
+欺诈证明	zh,eq sw,a0 sf,si;sf,00 ov,y0;ov,00	0
+密码短语	wh,tv mn,m0;mn,00 oz,d0;oz,00 sw,dk;sw,00	0
+有效余额	nv,y0;nv,00 ab,hp jx,h0 ws,wy	0
+见证数据	ej,00 sf,si;sf,00 pb,hp;pb,00 uc,cg;uc,00	0
+默克尔树	pm,q0 cp,e0;cp,00 xy,x0 er,kc	0
+授权额度	uy,wr er,y0;er,00 ws,wy xl,ry	0
+非同质化	rf,00 mf,dk;mf,00 xn,ob jv,b0	0
+区块生产	nb,i0;nb,00 gn,jr;gn,00 ls,00 ix,c0	0
+斑点空间	vn,nw;nv,nw yd,ch;yd,00 eu,g0;eu,00 ao,r0;ao,00	0
+权威证明	er,y0;er,00 nf,bn sf,si;sf,00 ov,y0;ov,00	0
+归档节点	pb,j0 ey,bj;ey,00 lz,j0;lz,00 yd,ch;yd,00	0
+信任假设	js,y0;js,00 jt,gs;jt,00 jc,mr sr,s0	0
+弱主观性	bw,bw;bw,00 in,w0;in,00 re,j0 hl,s0	0
+引导节点	bg,s0 vk,c0;vk,00 lz,j0;lz,00 yd,ch;yd,00	0
+沃克尔树	kt,md cp,e0;cp,00 xy,x0 er,kc	0
+诈骗代币	sw,a0 nm,ic jp,i0;jp,00 tr,j0	0
+漏洞赏金	kc,tv km,fd so,b0 zj,00	0
+隐形地址	tx,bh;tx,00 fl,es ge,y0;ge,00 gs,i0	0
+外围合约	ly,b0 rg,w0 jd,k0 in,id	0
+执行负载	uk,id px,00;p0,00 xo,b0;xo,00 np,yc	0
+费用市场	to,b0;to,00 ty,00 zr,j0;zr,00 ga,es;ga,00	0
+怠工泄漏	kd,hx ug,00 kl,ae kc,tv	0
+乐观汇总	by,x0 re,j0 kn,k0;kn,00 hd,hx;hd,00	0
+攻击向量	uh,p0;uh,00 um,k0;um,00 tm,dk;tm,00 of,dl	0
+边缘情况	su,c0;su,00 ib,js ha,vy;ha,00 wd,pe;wd,00	0
+无效化器	du,00 ab,hp jv,b0 dd,md;dd,00	0
+社交图谱	fg,t0;fg,00 ab,i0;ab,00 rh,wb sh,co	0
+恢复短语	hn,ch eo,hi oz,d0;oz,00 sw,dk;sw,00	0
+双重支付	rr,y0;rr,00 ld,l0 ci,00 jk,c0;jk,00	0
+状态过期	am,q0 mi,hx ku,c0;ku,00 zh,vy	0
+女巫攻击	bn,00 uj,jr uh,p0;uh,00 um,k0;um,00	0
+碳信用额	mv,nc js,y0;js,00 ty,00 ws,wy	0
+瞬态存储	qy,wv mi,hx ng,hi;ng,00 js,qo	0
+钻石模式	zy,dk ms,00 el,om pu,g0	0
+广义索引	xg,00 ib,i0;ib,00 nw,is bg,s0	0
+流言传播	kb,oc;kb,00 sy,00 jm,ai;jm,00 ut,pq	0
+事前重组	fd,bv;fd,00 hv,pd;hv,00 ld,l0 if,q0;if,00	0
+事后重组	fd,bv;fd,00 xf,dk;xf,00 ld,l0 if,q0;if,00	0
+雪崩攻击	tb,j0;tb,00 vv,vy uh,p0;uh,00 um,k0;um,00	0
+跳转目标	pp,ww ym,ai;ym,00 qm,00 ef,s0	0
+去信任化	gk,s0;gk,00 js,y0;js,00 jt,gs;jt,00 jv,b0	0
+丹克分片	mz,t0 cp,e0;cp,00 hp,d0;hp,00 ap,00	0
+登昆升级	hz,d0;hz,00 ov,vb tl,c0 ic,j0	0
+伦敦升级	jj,l0 gh,hp tl,c0 ic,j0	0
+箭形冰川	rh,vp fl,es wk,s0 oc,00	0
+缪尔冰川	iz,je xy,x0 wk,s0 oc,00	0
+佩克特拉	jo,fr cp,e0;cp,00 qg,kc;qg,00 ui,l0;ui,00	0
+弗萨卡	tf,00 lt,ix;lt,00 yf,yb	0
+登昆	hz,d0;hz,00 ov,vb	0
+德内布	wn,yh;wn,00 mj,r0;mj,00 nr,j0	0
+尤尼斯瓦普	oy,00 cv,b0 zh,tj rw,00 hc,or	0
+切恩林克	rp,d0 rm,hx ee,m0;ee,00 cp,e0;cp,00	0
+埃基德纳	gk,os zh,gt wn,yh;wn,00 im,jr	0
+莱特豪斯	la,hb qg,kc;qg,00 gj,s0 zh,tj	0
+尼姆巴斯	cv,b0 bk,m0 mb,00 zh,tj	0
+普莱斯姆	hc,or la,hb zh,tj bk,m0	0
+洛德斯塔	ks,g0 wn,yh;wn,00 zh,tj gl,jd	0
+泰库	ai,ks xy,c0	0
+贝苏	ob,00 ls,hb	0
+埃里贡	gk,os dl,00 uo,b0	0
+奈瑟曼德	mf,s0 nn,ht oy,ry wn,yh;wn,00	0
+
+# 2026-12-02 补录：用户指定（2 词）
+多签	ll,x0;ll,00 rj,kf	9
+小端	yx,00 iv,le	13
+
