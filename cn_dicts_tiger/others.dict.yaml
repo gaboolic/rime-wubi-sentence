@@ -5161,3 +5161,15 @@ sort: by_weight
 多签	ll,x0;ll,00 rj,kf	9
 小端	yx,00 iv,le	13
 
+# 2026-12-03 新增：知乎热词（7 词）
+结球期	ig,dk nf,ki zh,vy	0
+营养体	lw,dd gi,pd;gi,00 je,fi	7
+书末	aa,gi;aa,00 fe,m0	63
+双班	rr,y0;rr,00 np,nw;pn,nw	4
+后斗	xf,dk;xf,00 jd,00	8
+后锁	xf,dk;xf,00 zy,ob	3
+迪子	du,c0 hi,00	20
+
+# 2026-12-03 补录：用户指定（1 词）
+蓝牌	lp,ra;lp,00 au,tn	77
+
