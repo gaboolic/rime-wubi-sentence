@@ -5187,3 +5187,569 @@ sort: by_weight
 撞图	fw,el bt,ae	0
 俄叙	ew,fk uf,ad	0
 
+# 2026-12-05 新增：知乎热榜缺词（8 词）
+阳神	pj,r0 ci,s0	18
+家马	ik,s0 bm,00	3
+厌童	vq,q0 we,l0	0
+涉核	nn,ix ar,h0	3
+首堆	lc,z0 ho,c0	0
+拖期	fg,ei ry,v0	9
+森永	aa,am in,s0	16
+后蹄	hf,kv xr,lr	4
+
+# 2026-12-05 新增：知乎热榜缺词（5 词）
+土铳	ht,00 vr,de	1
+炸膛	mg,ub yg,ht	37
+爆座	mj,dn uu,uh	0
+神锤	ci,s0 vj,df	6
+全司	uy,w0 of,kv	10
+
+# 2026-12-05 新增：腾讯词库清理（404 词）
+专业书籍	at,id vi,00 oo,li gq,mj	0
+串并口	kk,ls ld,n0 kv,00	0
+乌桕树	xw,00 ai,j0 ad,hc	0
+交易类型	rm,ci ji,ws tm,d0 fd,oh	0
+产品代理	ww,p0 kk,kv ek,i0 ye,l0	0
+产品品质	ww,p0 kk,kv kk,kv hr,fb	0
+产品型号	ww,p0 kk,kv fd,oh ks,k0	0
+产品描述	ww,p0 kk,kv fd,st ai,uc	0
+产品目录	ww,p0 kk,kv sm,00 vn,s0	0
+产品类别	ww,p0 kk,kv tm,d0 ks,od	0
+代建制	ek,i0 va,gi pq,od	0
+企业目录	un,z0 vi,00 sm,00 vn,s0	0
+作业点	eg,ub vi,00 uk,mb	0
+作家列表	eg,ub ik,s0 fy,od hs,i0	0
+供应器	ed,mb ui,x0 kk,qk	0
+供气站	ed,mb iq,00 wu,kv	0
+保温套	ek,am nj,xm mm,c0	0
+信号楼	er,i0 ks,k0 at,wn	0
+储气库	ec,hj iq,00 ug,c0	0
+储集层	ec,hj oa,m0 ta,dm	0
+偶合器	ev,v0 sh,00 kk,qk	0
+光致溶血	io,w0 ut,p0 nb,uk wx,m0	0
+党员意识	ge,e0 kf,b0 wj,nx ck,mb	0
+党员素质	ge,e0 kf,b0 hu,s0 hr,fb	0
+公寓床	md,m0 iv,v0 ua,m0	0
+养鱼户	lm,rj tv,00 qh,00	0
+再侵染	fq,ht ev,od nf,am	0
+写作方法	os,fi eg,ub if,00 nh,dm	0
+农林牧业	os,i0 aa,m0 pt,p0 vi,00	0
+冬油菜	ta,e0 nu,i0 dv,am	0
+冲片机	ak,ls tp,00 as,j0	0
+冷冲压	au,id ak,ls vh,id	0
+减速马达	ak,fk ak,uc bm,00 mu,c0	0
+凝汽式	ab,mn ni,q0 kn,g0	0
+刑事侦察	fd,od ek,vj eu,fb iy,cs	0
+列车信息	fy,od gc,00 er,i0 cn,x0	0
+制动阀	pq,od ad,sl re,kg	0
+刮粪机	bo,d0 td,mb as,j0	0
+加油器	sk,v0 nu,i0 kk,qk	0
+动力站	ad,sl sl,00 wu,kv	0
+包缝机	io,s0 ot,qu as,j0	0
+化工填料	eb,b0 ng,00 hr,em ta,rs	0
+卡他性	ou,b0 ee,i0 bp,s0	0
+印染机械	jf,ej nf,am as,j0 ak,dn	0
+卷烟机	lm,ej mb,md as,j0	0
+历史书籍	vs,l0 kc,i0 oo,li gq,mj	0
+历史教案	vs,l0 kc,i0 hl,tp iw,am	0
+历史论文	vs,l0 kc,i0 cu,bb ew,00	0
+厚薄规	vj,lz dn,ah md,j0	0
+原油分析	vd,ix nu,i0 mj,d0 al,j0	0
+双钢轮	dd,i0 vq,ci gu,bb	0
+双面绒	dd,i0 km,00 ok,xz	0
+反应类型	hd,i0 ui,x0 tm,d0 fd,oh	0
+反应罐	hd,i0 ui,x0 wd,ko	0
+发光粉	jd,id io,w0 tm,jd	0
+发射结	jd,id uh,c0 oh,kv	0
+发热板	jd,id ff,im ah,di	0
+可焊性	ck,v0 mj,ag bp,s0	0
+号子声	ks,k0 lz,00 ht,s0	0
+合成照	sh,00 ko,i0 jj,km	0
+合金刀具	sh,00 tj,00 jd,00 em,b0	0
+吊装带	kr,j0 oh,rs do,rj	0
+吱吱响声	kr,di kr,di ko,x0 ht,s0	0
+吸入压力	kr,id ir,00 vh,id sl,00	0
+吸水机	kr,id ns,00 as,j0	0
+吹氧管	kh,q0 im,i0 gi,te	0
+品牌策略	kk,kv tm,rs ga,qj st,kv	0
+品牌设计	kk,kv tm,rs cs,s0 cr,s0	0
+商务师	rl,qk ts,l0 lf,rj	0
+商标纸	rl,qk ac,s0 oj,gq	0
+喷射性	kr,df uh,c0 bp,s0	0
+回流阀	bk,v0 nr,de re,kg	0
+回转台	bk,v0 ga,ti dk,v0	0
+国际护士节	by,id pc,s0 fq,h0 hs,00 de,j0	0
+圆筒筛	bk,fb gq,fk gl,fr	0
+圆跳动	bk,fb xe,aa ad,sl	0
+圆锯片	bk,fb vt,og tp,00	0
+土工膜	ht,00 ng,00 yd,jm	0
+城市更新	hk,oi rr,j0 fj,ci wa,lj	0
+培养料	hw,kv lm,rj ta,rs	0
+塑胶产品	lj,yh yr,mc ww,p0 kk,kv	0
+增压风机	hl,jj vh,id sc,i0 as,j0	0
+壁纸漆	tk,jh oj,gq na,un	0
+复制技术	gj,tp pq,od fr,di ai,d0	0
+复卷机	gj,tp lm,ej as,j0	0
+复合袋	gj,tp sh,00 ek,rs	0
+复式票	gj,tp kn,g0 lc,s0	0
+复膜机	gj,tp yd,jm as,j0	0
+大输液	md,00 gu,fo nr,ei	0
+大口井	md,00 kv,00 ar,j0	0
+大接访	md,00 fw,wn ci,f0	0
+天元赛	fm,d0 fo,w0 id,mf	0
+夹轨器	ml,b0 gf,j0 kk,qk	0
+学生奶	io,lz ps,00 wr,n0	0
+安全柜	iw,n0 uy,w0 at,ek	0
+安全栅	iw,n0 uy,w0 ai,if	0
+定影膜	if,nz jd,iw yd,jm	0
+宽屏版	id,dj tl,dn th,di	0
+密集架	in,wj oa,m0 sk,am	0
+封切机	hh,hc gj,d0 as,j0	0
+屋顶风机	tu,z0 cv,fb sc,i0 as,j0	0
+属性数据	tw,ko bp,s0 tw,tp ft,og	0
+工业统计	ng,00 vi,00 or,de cr,s0	0
+工程装饰	ng,00 gk,yw oh,rs ug,rj	0
+工艺美术家	ng,00 do,i0 mm,d0 ai,d0 ik,s0	0
+带锯床	do,rj vt,og ua,m0	0
+干热岩	ag,00 ff,im jq,s0	0
+干燥塔	ag,00 mk,ka hd,sh	0
+干腐病	ag,00 ue,hu lf,qu	0
+平台车	al,b0 dk,v0 gc,00	0
+并条机	ld,n0 ta,m0 as,j0	0
+广告装饰	ug,00 pk,v0 oh,rs ug,rj	0
+广告设备	ug,00 pk,v0 cs,s0 ts,t0	0
+庭荫树	un,gi dp,yv ad,hc	0
+建材机械	va,gi ae,wp as,j0 ak,dn	0
+开炼机	fd,n0 mg,om as,j0	0
+开门机	fd,n0 rm,00 as,j0	0
+引纸绳	jl,s0 oj,gq ok,hd	0
+弥雾机	jo,ix st,sl as,j0	0
+彩印包装	va,ws jf,ej io,s0 oh,rs	0
+彩涂卷	va,ws nu,fa lm,ej	0
+彩涂板	va,ws nu,fa ah,di	0
+彩瓦机	va,ws nw,00 as,j0	0
+彩绘机	va,ws ou,ad as,j0	0
+彩色钢板	va,ws oo,b0 vq,ci ah,di	0
+影片资料	jd,iw tp,00 ah,fb ta,rs	0
+悄悄儿	bi,yv bi,yv ee,00	0
+成才观	ko,i0 ew,p0 dd,j0	0
+成熟酶	ko,i0 dl,fm lg,qm	0
+房管员	qi,f0 gi,te kf,b0	0
+手挽袋	ks,00 fo,ke ek,rs	0
+手术过程	ks,00 ai,d0 hu,c0 gk,yw	0
+手绘鞋	ks,00 ou,ad ph,ht	0
+打井队	fc,d0 ar,j0 pu,r0	0
+打桩船	fc,d0 au,ht os,kv	0
+扶助金	fm,f0 es,l0 tj,00	0
+技术资格	fr,di ai,d0 ah,fb at,kv	0
+抓钢机	fv,z0 vq,ci as,j0	0
+护理专科	fq,h0 ye,l0 at,id ga,rs	0
+护理职业	fq,h0 ye,l0 lk,mb vi,00	0
+报告文学集	fe,di pk,v0 ew,00 io,lz oa,m0	0
+抽屉锁	fu,i0 tl,s0 vi,fb	0
+拆包机	fl,id io,s0 as,j0	0
+拘禁罪	fi,kv aa,cs xf,f0	0
+挂瓦条	fh,ht nw,00 ta,m0	0
+挤压加工	fe,rj vh,id sk,v0 ng,00	0
+挤奶机	fe,rj wr,n0 as,j0	0
+振动磨	fl,c0 ad,sl vq,s0	0
+振捣器	fl,c0 fx,js kk,qk	0
+捐资助教	fk,yv ah,fb es,l0 hl,tp	0
+排列三	ff,f0 fy,od ys,00	0
+排列五	ff,f0 fy,od fa,w0	0
+排水器	ff,f0 ns,00 kk,qk	0
+排队机	ff,f0 pu,r0 as,j0	0
+探亲流	fo,ma wa,m0 nr,de	0
+接口方式	fw,wn kv,00 if,00 kn,g0	0
+接吻鱼	fw,wn ki,ws tv,00	0
+控制目标	fb,ng pq,od sm,00 ac,s0	0
+描述语言	fd,st ai,uc cf,ak ri,00	0
+援助团	fv,ad es,l0 be,wp	0
+摇摆式	fv,wf fx,hd kn,g0	0
+收获机	jt,p0 dq,qq as,j0	0
+收费机	jt,p0 jr,fb as,j0	0
+政治论文	fn,tp nd,kv cu,bb ew,00	0
+救护队员	fn,it fq,h0 pu,r0 kf,b0	0
+教学信息	hl,tp io,lz er,i0 cn,x0	0
+教学要求	hl,tp io,lz lw,n0 fn,id	0
+教育网络	hl,tp rd,yv qc,ci ot,kv	0
+数学论文	tw,tp io,lz cu,bb ew,00	0
+数控铣	tw,tp fb,ng vp,ee	0
+整体面层	ak,tn ea,fi km,00 ta,dm	0
+文化礼品	ew,00 eb,b0 ct,i0 kk,kv	0
+文字广告	ew,00 il,z0 ug,00 pk,v0	0
+文字描述	ew,00 il,z0 fd,st ai,uc	0
+文字效果	ew,00 il,z0 rm,ct ja,m0	0
+文章生成	ew,00 wj,z0 ps,00 ko,i0	0
+断电器	tt,lj hd,00 kk,qk	0
+新力军	wa,lj sl,00 og,c0	0
+新论断	wa,lj cu,bb tt,lj	0
+新攻势	wa,lj nt,p0 ff,is	0
+旅客通道	ig,si it,kv da,uc lc,uc	0
+旅游包	ig,si ni,gl io,s0	0
+旋涡泵	ig,on nk,qu qn,s0	0
+无焊缝	fq,i0 mj,ag ot,qu	0
+无车日	fq,i0 gc,00 jr,00	0
+日灼病	jr,00 mi,id lf,qu	0
+日用玻璃	jr,00 ai,00 yg,p0 ye,jd	0
+服务器资源	ye,di ts,l0 kk,qk ah,fb nv,di	0
+服务室	ye,di ts,l0 iu,z0	0
+木炭机	am,00 jx,mh as,j0	0
+未成年工	ww,00 ko,i0 ga,k0 ng,00	0
+本科文化	af,i0 ga,rs ew,00 eb,b0	0
+本科课程	af,i0 ga,rs cj,am gk,yw	0
+机修钳工	as,j0 el,tw vd,ae ng,00	0
+机螺钉	as,j0 is,us vc,d0	0
+杀菌锅	ca,m0 db,gh vk,qu	0
+杂色蛤	fa,m0 oo,b0 is,h0	0
+杜仲茶	ah,t0 ek,ls du,am	0
+松明子	am,dm jy,v0 lz,00	0
+松鹤图	am,dm oo,xn bt,ae	0
+林木业	aa,m0 am,00 vi,00	0
+柿子皮	ar,rj lz,00 gp,00	0
+标准源	ac,s0 ao,c0 nv,di	0
+核心点	ar,h0 nx,00 uk,mb	0
+树脂砂	ad,hc yb,jr qi,wp	0
+棉帐篷	ad,rj rk,c0 gt,qu	0
+橡胶配件	ao,kk yr,mc lw,j0 ep,n0	0
+次级绕组	ah,q0 or,id og,wo oe,q0	0
+毛驴车	gm,00 bq,h0 gc,00	0
+民用气	og,q0 ai,00 iq,00	0
+气体设备	iq,00 ea,fi cs,s0 ts,t0	0
+气象仪	iq,00 ok,ks ei,ci	0
+氟碳漆	ij,rj qj,xm na,un	0
+水利科学	ns,00 go,d0 ga,rs io,lz	0
+水家电	ns,00 ik,s0 hd,00	0
+水暖配件	ns,00 jv,ad lw,j0 ep,n0	0
+水泥机械	ns,00 nt,bb as,j0 ak,dn	0
+汽车塑料	ni,q0 gc,00 lj,yh ta,rs	0
+沉沙池	no,sj ni,wp ne,i0	0
+沥青泵	nv,sl hy,v0 qn,s0	0
+泌乳期	nn,wp vl,ti ry,v0	0
+注塑级	ni,yw lj,yh or,id	0
+注油孔	ni,yw nu,i0 lt,i0	0
+浇注料	ng,wo ni,yw ta,rs	0
+测定器	nf,od if,nz kk,qk	0
+测试状态	nf,od ck,ng oq,q0 mi,nx	0
+测试项目	nf,od ck,ng nv,fb sm,00	0
+涌水量	nd,ai ns,00 jf,el	0
+混合血清	nj,bb sh,00 wx,m0 nh,yv	0
+混合阀	nj,bb sh,00 re,kg	0
+清净剂	nh,yv ao,vo er,od	0
+渗水量	nd,mw ns,00 jf,el	0
+游览点	ni,gl lg,dj uk,mb	0
+湿气流	nj,vi iq,00 nr,de	0
+溶洞群	nb,uk nq,fk vw,km	0
+滑子菇	nh,g0 lz,00 dw,og	0
+灰砂砖	xm,h0 qi,wp qa,ti	0
+炼胶机	mg,om yr,mc as,j0	0
+热力设备	ff,im sl,00 cs,s0 ts,t0	0
+热挤压	ff,im fe,rj vh,id	0
+热油循环	ff,im nu,i0 wh,rs yn,b0	0
+热能设备	ff,im dy,bb cs,s0 ts,t0	0
+热风幕	ff,im sc,i0 dj,mr	0
+焊接式	mj,ag fw,wn kn,g0	0
+焙烧炉	mw,kv mg,wo mq,h0	0
+焦宝石	om,b0 iy,id qs,00	0
+煅烧炉	me,ys mg,wo mq,h0	0
+煤末子	md,aa wm,00 lz,00	0
+熟不拘礼	dl,fm nb,00 fi,kv ct,i0	0
+爪蟾肽	vz,00 io,vr ym,id	0
+片状材料	tp,00 oq,q0 ae,wp ta,rs	0
+特效代码	ph,hc rm,ct ek,i0 qb,m0	0
+甘菊花	da,e0 di,tm de,bb	0
+甘露水	da,e0 sx,tk ns,00	0
+生日花	ps,00 jr,00 de,bb	0
+甲醇溶液	aj,00 ld,lz nb,uk nr,ei	0
+电力通信	hd,00 sl,00 da,uc er,i0	0
+电动滚筒	hd,00 ad,sl nr,ms gq,fk	0
+电子制品	hd,00 lz,00 pq,od kk,kv	0
+电子工具	hd,00 lz,00 ng,00 em,b0	0
+电子礼炮	hd,00 lz,00 ct,i0 mi,os	0
+电工机械	hd,00 ng,00 as,j0 ak,dn	0
+电感式	hd,00 kf,kn kn,g0	0
+电机车	hd,00 as,j0 gc,00	0
+电机配件	hd,00 as,j0 lw,j0 ep,n0	0
+电渣焊	hd,00 na,jf mj,ag	0
+电源层	hd,00 nv,di ta,dm	0
+电站设备	hd,00 wu,kv cs,s0 ts,t0	0
+电缆设备	hd,00 ol,gd cs,s0 ts,t0	0
+电脑线	hd,00 ye,jk of,kg	0
+电脑设计	hd,00 ye,jk cs,s0 cr,s0	0
+电解车间	hd,00 oa,jp gc,00 rj,r0	0
+电讯器材	hd,00 co,rs kk,qk ae,wp	0
+电阻炉	hd,00 pe,q0 mq,h0	0
+疏散出口	on,re dy,tp jj,k0 kv,00	0
+病毒信息	lf,qu hq,m0 er,i0 cn,x0	0
+登山节	df,kl js,00 de,j0	0
+白三叶	db,00 ys,00 kr,s0	0
+白枕鹤	db,00 ao,ee oo,xn	0
+百米桩	vj,r0 tm,00 au,ht	0
+皮革化工	gp,00 pg,00 eb,b0 ng,00	0
+皮革机械	gp,00 pg,00 as,j0 ak,dn	0
+相溶性	as,m0 nb,uk bp,s0	0
+真空设备	re,mb bn,g0 cs,s0 ts,t0	0
+督察室	oi,ds iy,cs iu,z0	0
+石材制品	qs,00 ae,wp pq,od kk,kv	0
+硅微粉	qh,ht wf,sj tm,jd	0
+磁电式	ql,jj hd,00 kn,g0	0
+禁飞令	aa,cs oa,e0 ui,di	0
+科学教案	ga,rs io,lz hl,tp iw,am	0
+空气幕	bn,g0 iq,00 dj,mr	0
+空间信息	bn,g0 rj,r0 er,i0 cn,x0	0
+空间组成	bn,g0 rj,r0 oe,q0 ko,i0	0
+立功喜报	wl,00 ns,l0 vk,v0 fe,di	0
+站台雨棚	wu,kv dk,v0 sv,00 ay,yv	0
+策略管理	ga,qj st,kv gi,te ye,l0	0
+管理卡	gi,te ye,l0 ou,b0	0
+管理对象	gi,te ye,l0 dh,c0 ok,ks	0
+管道配件	gi,te lc,uc lw,j0 ep,n0	0
+类型信息	tm,d0 fd,oh er,i0 cn,x0	0
+粉末涂料	tm,jd wm,00 nu,fa ta,rs	0
+粗滤器	te,q0 nt,nx kk,qk	0
+粮油机械	ti,ig nu,i0 as,j0 ak,dn	0
+纺织器材	oi,f0 ok,mb kk,qk ae,wp	0
+线号机	of,kg ks,k0 as,j0	0
+组分分析	oe,q0 mj,d0 mj,d0 al,j0	0
+结构限制	oh,kv ai,dm pi,g0 pq,od	0
+绝对运动	oo,ob dh,c0 ad,uc ad,sl	0
+缓释肥料	ov,ad wt,da yo,b0 ta,rs	0
+耐火泥	kh,c0 mh,00 nt,bb	0
+耐磨钢	kh,c0 vq,s0 vq,ci	0
+聚光器	ld,ea io,w0 kk,qk	0
+胶粘带	yr,mc tu,kv do,rj	0
+膨胀节	yv,ws yk,c0 de,j0	0
+自熄性	cz,00 mc,nx bp,s0	0
+艺术专科	do,i0 ai,d0 at,id ga,rs	0
+艺术瓷	do,i0 ai,d0 ah,nw	0
+节气表	de,j0 iq,00 hs,i0	0
+苦荞麦	do,g0 dh,rj ht,p0	0
+苦麻菜	do,g0 vm,00 dv,am	0
+英语教材	dq,md cf,ak hl,tp ae,wp	0
+英语论文	dq,md cf,ak cu,bb ew,00	0
+药包材	do,ii io,s0 ae,wp	0
+荷兰菊	de,ck la,e0 di,tm	0
+莲座期	dg,uc uu,uh ry,v0	0
+营养枝	do,kk lm,rj ar,di	0
+葡萄节	di,af di,wf de,j0	0
+薄壁菌	dn,ah tk,jh db,gh	0
+薄片形	dn,ah tp,00 fd,ws	0
+薄膜袋	dn,ah yd,jm ek,rs	0
+薄隔板	dn,ah pf,kl ah,di	0
+血枯病	wx,m0 ao,g0 lf,qu	0
+血浆车	wx,m0 oy,ns gc,00	0
+血统工人	wx,m0 or,de ng,00 ur,00	0
+裁剪机	rk,rs ly,oj as,j0	0
+装饰玻璃	oh,rs ug,rj yg,p0 ye,jd	0
+解酒茶	oa,jp nl,i0 du,am	0
+计算环境	cr,s0 gs,dn yn,b0 hw,je	0
+计算资源	cr,s0 gs,dn ah,fb nv,di	0
+认股证	cu,r0 ys,s0 cf,nz	0
+记录时间	cw,j0 vn,s0 jh,c0 rj,r0	0
+设备设计	cs,s0 ts,t0 cs,s0 cr,s0	0
+访问信息	ci,f0 rk,v0 er,i0 cn,x0	0
+课程管理	cj,am gk,yw gi,te ye,l0	0
+购买过程	fi,dm oa,md hu,c0 gk,yw	0
+贯流式	qr,fb nr,de kn,g0	0
+贵宾票	ko,fb il,fm lc,s0	0
+资助款	ah,fb es,l0 hc,hq	0
+跳舞草	xe,aa gd,fa dj,z0	0
+跳跳床	xe,aa xe,aa ua,m0	0
+车票价	gc,00 lc,s0 eu,rj	0
+车载台	gc,00 rk,gc dk,v0	0
+轮纹病	gu,bb oe,w0 lf,qu	0
+输送泵	gu,fo lm,uc qn,s0	0
+达克罗	mu,c0 oe,e0 xy,x0	0
+连接结构	gu,c0 fw,wn oh,kv ai,dm	0
+速测仪	ak,uc nf,od ei,ci	0
+速生柳	ak,uc ps,00 aj,m0	0
+道路灯	lc,uc xt,kv mc,d0	0
+配线箱	lw,j0 of,kg ga,sm	0
+采购师	va,m0 fi,dm lf,rj	0
+金属产品	tj,00 tw,ko ww,p0 kk,kv	0
+金星奖	tj,00 jp,s0 oy,md	0
+金色花	tj,00 oo,b0 de,bb	0
+金针虫	tj,00 vr,s0 ic,00	0
+金银木	tj,00 vi,g0 am,00	0
+针刺毡	vr,s0 aq,od gu,kv	0
+针织纱	vr,s0 ok,mb oi,wp	0
+钻井工程	vu,kv ar,j0 ng,00 gk,yw	0
+钻铣床	vu,kv vp,ee ua,m0	0
+钾血症	va,j0 wx,m0 lf,nz	0
+铜板纸	vq,fk ah,di oj,gq	0
+铣刨机	vp,ee io,od as,j0	0
+银粉漆	vi,g0 tm,jd na,un	0
+铸锻件	vq,hc ve,ys ep,n0	0
+销货单	vi,yv eb,fb lj,rs	0
+锦纶丝	vd,rj ou,bb oo,fi	0
+镂空雕	vt,wn bn,g0 ih,ko	0
+防火剂	pi,f0 mh,00 er,od	0
+防火堤	pi,f0 mh,00 hj,fn	0
+防火层	pi,f0 mh,00 ta,dm	0
+防爆设备	pi,f0 mj,dn cs,s0 ts,t0	0
+阻力点	pe,q0 sl,00 uk,mb	0
+除铁器	pu,fa vw,mf kk,qk	0
+陶瓷封装	pi,wf ah,nw hh,hc oh,rs	0
+陶瓷球	pi,wf ah,nw yf,ni	0
+隆胸术	pt,fp yi,cj ai,d0	0
+障碍灯	pw,jz qj,fh mc,d0	0
+难民所	do,c0 og,q0 wl,j0	0
+集气站	oa,m0 iq,00 wu,kv	0
+雷击火	ss,t0 aj,k0 mh,00	0
+零时许	su,id jh,c0 cg,rs	0
+青釉瓷器	hy,v0 wt,ui ah,nw kk,qk	0
+项目风险	nv,fb sm,00 sc,i0 pu,fi	0
+风景树	sc,i0 jd,ix ad,hc	0
+风格特征	sc,i0 at,kv ph,hc wf,nz	0
+饮料机械	uh,q0 ta,rs as,j0 ak,dn	0
+饱和器	ui,os gk,v0 kk,qk	0
+高压硅堆	dg,00 vh,id qh,ht ho,c0	0
+鬼子姜	mg,00 lz,00 mw,n0	0
+麻花钻	vm,00 de,bb vu,kv	0
+黄水疮	du,mb ns,00 lu,ej	0
+黄金梨	du,mb tj,00 go,am	0
+黄金槐	du,mb tj,00 am,g0	0
+
+# 2026-12-05 新增：腾讯词库清理（技术词及常见站点 141 词）
+专业厂	at,id vi,00 vc,00	0
+专用箱	at,id ai,00 ga,sm	0
+中文舞曲	kl,s0 ew,00 gd,fa vq,00	0
+中青班	kl,s0 hy,v0 yl,yw	0
+互联网内容	fq,j0 ll,md qc,ci qu,r0 bu,kv	0
+产加销	ww,p0 sk,v0 vi,yv	0
+人像卡	ur,00 eo,kk ou,b0	0
+促销服	ex,z0 vi,yv ye,di	0
+分析测试	mj,d0 al,j0 nf,od ck,ng	0
+创意作品	ue,od wj,nx eg,ub kk,kv	0
+功能属性	ns,l0 dy,bb tw,ko bp,s0	0
+双学双比	dd,i0 io,lz dd,i0 bb,b0	0
+周边产品	ih,kv su,c0 ww,p0 kk,kv	0
+唐山陶瓷	uv,kv js,00 pi,wf ah,nw	0
+商业空间	rl,qk vi,00 bn,g0 rj,r0	0
+图标工具	bt,ae ac,s0 ng,00 em,b0	0
+塑料市场	lj,yh ta,rs rr,j0 ho,ws	0
+外汇新闻	yu,b0 nt,f0 wa,lj rl,e0	0
+外资来源	yu,b0 ah,fb ft,m0 nv,di	0
+女性手机	wn,00 bp,s0 ks,00 as,j0	0
+学习性	io,lz kx,00 bp,s0	0
+寒露风	id,ma sx,tk sc,i0	0
+尼龙管	tb,b0 qw,p0 gi,te	0
+巡更机	fu,c0 fj,ci as,j0	0
+建交国	va,gi rm,ci by,id	0
+心腹爪牙	nx,00 yg,jt vz,00 xi,00	0
+慢走丝	bj,xd hz,00 oo,fi	0
+收市报	jt,p0 rr,j0 fe,di	0
+机要处	as,j0 lw,n0 tu,b0	0
+条幅机	ta,m0 rf,ks as,j0	0
+汽车精品	ni,q0 gc,00 th,yv kk,kv	0
+沈阳房产	no,ee pj,r0 qi,f0 ww,p0	0
+消防船	ni,yv pi,f0 os,kv	0
+涤纶纱	nt,am ou,bb oi,wp	0
+环境设备	yn,b0 hw,je cs,s0 ts,t0	0
+环湖赛	yn,b0 no,yv id,mf	0
+玻璃产品	yg,p0 ye,jd ww,p0 kk,kv	0
+玻璃设备	yg,p0 ye,jd cs,s0 ts,t0	0
+电子型	hd,00 lz,00 fd,oh	0
+监狱检察	lg,xm qc,qq au,fi iy,cs	0
+直罗镇战役	re,q0 xy,x0 vr,em uk,kg ws,s0	0
+礼品玩具	ct,i0 kk,kv yf,ow em,b0	0
+礼赠品	ct,i0 fl,jj kk,kv	0
+职业服	lk,mb vi,00 ye,di	0
+肤轻松	ym,f0 gd,ng am,dm	0
+舞蹈节	gd,fa xv,ij de,j0	0
+英文舞曲	dq,md ew,00 gd,fa vq,00	0
+蒋氏家族	do,yh jg,q0 ik,s0 ig,ms	0
+观赏鸽	dd,j0 gf,b0 sx,n0	0
+计算机领域	cr,s0 gs,dn as,j0 ui,df hk,kf	0
+语文版	cf,ak ew,00 th,di	0
+贫困帽子	mj,fb ba,m0 rq,as lz,00	0
+轻生女	gd,ng ps,00 wn,00	0
+防务展	pi,f0 ts,l0 td,lv	0
+预聚物	lv,fb ld,ea pi,ws	0
+领导品牌	ui,df oh,c0 kk,kv tm,rs	0
+高档礼品	dg,00 ai,vj ct,i0 kk,kv	0
+鸽子花	sx,n0 lz,00 de,bb	0
+龙血玄黄	qw,p0 wx,m0 rj,i0 du,mb	0
+龙血凤髓	qw,p0 wx,m0 sd,i0 hx,nu	0
+血风肉雨	wx,m0 sc,i0 qu,ur sv,00	0
+天同星	fm,d0 qf,kv jp,s0	0
+大福晋	md,00 cf,ks fv,jr	0
+热力管网	ff,im sl,00 gi,te qc,ci	0
+供暖管网	ed,mb jv,ad gi,te qc,ci	0
+蜂窝移动通信网	it,qf bk,qu gy,yx ad,sl da,uc er,i0 qc,ci	0
+初效过滤网	sj,d0 rm,ct hu,c0 nt,nx qc,ci	0
+边坡防护网	su,c0 hg,p0 pi,f0 fq,h0 qc,ci	0
+千兆位以太网	jq,00 ea,ae ew,l0 ti,ur mi,d0 qc,ci	0
+智能微网	mk,jr dy,bb wf,sj qc,ci	0
+智能微电网	mk,jr dy,bb wf,sj hd,00 qc,ci	0
+二次滤网	ae,00 ah,q0 nt,nx qc,ci	0
+二次管网	ae,00 ah,q0 gi,te qc,ci	0
+消防管网	ni,yv pi,f0 gi,te qc,ci	0
+综合管网	oi,cs sh,00 gi,te qc,ci	0
+输水管网	gu,fo ns,00 gi,te qc,ci	0
+雨污管网	sv,00 nf,sk gi,te qc,ci	0
+集中供热管网	oa,m0 kl,s0 ed,mb ff,im gi,te qc,ci	0
+市政供水管网	rr,j0 fn,tp ed,mb ns,00 gi,te qc,ci	0
+老旧管网	hb,b0 lj,r0 gi,te qc,ci	0
+截污管网	rk,oc nf,sk gi,te qc,ci	0
+庭院管网	un,gi pi,fo gi,te qc,ci	0
+区域路网	tc,i0 hk,kf xt,kv qc,ci	0
+支路网	rd,i0 xt,kv qc,ci	0
+主干路网	iy,w0 ag,00 xt,kv qc,ci	0
+主管网	iy,w0 gi,te qc,ci	0
+干线路网	ag,00 of,kg xt,kv qc,ci	0
+全路网	uy,w0 xt,kv qc,ci	0
+农村路网	os,i0 ah,c0 xt,kv qc,ci	0
+周边路网	ih,kv su,c0 xt,kv qc,ci	0
+城区路网	hk,oi tc,i0 xt,kv qc,ci	0
+片区路网	tp,00 tc,i0 xt,kv qc,ci	0
+骨干路网	hg,00 ag,00 xt,kv qc,ci	0
+骨架路网	hg,00 sk,am xt,kv qc,ci	0
+城际铁路网	hk,oi pc,s0 vw,mf xt,kv qc,ci	0
+快速铁路网	be,ur ak,uc vw,mf xt,kv qc,ci	0
+体育围网	ea,fi rd,yv ba,oi qc,ci	0
+球场围网	yf,ni ho,ws ba,oi qc,ci	0
+篮球场围网	gl,gx yf,ni ho,ws ba,oi qc,ci	0
+足球场围网	xz,00 yf,ni ho,ws ba,oi qc,ci	0
+网球场围网	qc,ci yf,ni ho,ws ba,oi qc,ci	0
+羽毛球场围网	kk,x0 gm,00 yf,ni ho,ws ba,oi qc,ci	0
+排球场围网	ff,f0 yf,ni ho,ws ba,oi qc,ci	0
+运动场围网	ad,uc ad,sl ho,ws ba,oi qc,ci	0
+钢丝绳网	vq,ci oo,fi ok,hd qc,ci	0
+不锈钢丝网	nb,00 vg,rn vq,ci oo,fi qc,ci	0
+不锈钢筛网	nb,00 vg,rn vq,ci gl,fr qc,ci	0
+不锈钢绳网	nb,00 vg,rn vq,ci ok,hd qc,ci	0
+金属筛网	tj,00 tw,ko gl,fr qc,ci	0
+锰钢筛网	vl,xm vq,ci gl,fr qc,ci	0
+镀锌钢丝网	vu,dd vj,x0 vq,ci oo,fi qc,ci	0
+焊接钢丝网	mj,ag fw,wn vq,ci oo,fi qc,ci	0
+外墙钢丝网	yu,b0 hr,lk vq,ci oo,fi qc,ci	0
+防裂钢丝网	pi,f0 fy,os vq,ci oo,fi qc,ci	0
+振动筛网	fl,c0 ad,sl gl,fr qc,ci	0
+振动筛筛网	fl,c0 ad,sl gl,fr gl,fr qc,ci	0
+气液过滤网	iq,00 nr,ei hu,c0 nt,nx qc,ci	0
+汽液过滤网	ni,q0 nr,ei hu,c0 nt,nx qc,ci	0
+血液滤网	wx,m0 nr,ei nt,nx qc,ci	0
+矿筛网	qu,g0 gl,fr qc,ci	0
+柔性防护网	lw,am bp,s0 pi,f0 fq,h0 qc,ci	0
+主动防护网	iy,w0 ad,sl pi,f0 fq,h0 qc,ci	0
+被动防护网	sg,p0 ad,sl pi,f0 fq,h0 qc,ci	0
+主动边坡防护网	iy,w0 ad,sl su,c0 hg,p0 pi,f0 fq,h0 qc,ci	0
+被动边坡防护网	sg,p0 ad,sl su,c0 hg,p0 pi,f0 fq,h0 qc,ci	0
+菱形边坡防护网	dh,mt fd,ws su,c0 hg,p0 pi,f0 fq,h0 qc,ci	0
+爬架防护网	vo,b0 sk,am pi,f0 fq,h0 qc,ci	0
+电梯物联网	hd,00 al,jw pi,ws ll,md qc,ci	0
+消防物联网	ni,yv pi,f0 pi,ws ll,md qc,ci	0
+智慧消防物联网	mk,jr qq,vn ni,yv pi,f0 pi,ws ll,md qc,ci	0
+配电物联网	lw,j0 hd,00 pi,ws ll,md qc,ci	0
+天基物联网	fm,d0 rh,t0 pi,ws ll,md qc,ci	0
+供应链物联网	ed,mb ui,x0 vg,uc pi,ws ll,md qc,ci	0
+党建网	ge,e0 va,gi qc,ci	0
+红网	on,g0 qc,ci	19
+鲁网	tj,r0 qc,ci	2
+水母网	ns,00 qm,00 qc,ci	0
+北京日报网	ob,b0 di,x0 jr,00 fe,di qc,ci	0
+工博会	ng,00 ra,hc ua,dm	0
+陶博会	pi,wf ra,hc ua,dm	0
+体博会	ea,fi ra,hc ua,dm	0
+
