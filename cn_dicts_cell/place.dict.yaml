@@ -6500,3 +6500,650 @@ sort: by_weight
 财务司	ckgp tslu yflv	0
 卡尔塔	jubv xivm hsrh	0
 龙昆南	fgpo jnnb gcqg	0
+
+# 2026-12-05 新增：腾讯词库清理（地名/机构 640 词）
+上兴镇	jvv nkas ogjk	0
+上坝村	jvv hcbt akcm	0
+上海市人大常委会	jvv ngem aujt ree odd iujs mcnh rina	0
+上湾村	jvv ntbg akcm	0
+下坝村	jxx hcbt akcm	0
+下塘镇	jxx hmbl ogjk	0
+下寨村	jxx iska akcm	0
+下梅村	jxx agem akcm	0
+下湾村	jxx ntbg akcm	0
+业务楼	uee tslu aqcn	0
+东一街	xivi fii chhi	0
+东升镇	xivi gsop ogjk	0
+东坑镇	xivi haej ogjk	0
+东滨路	xivi nidk ptlv	0
+东街村	xivi chhi akcm	0
+东阳镇	xivi yjrf ogjk	0
+东风镇	xivi esij ogjk	0
+两河镇	fcrr njlv ogjk	0
+两英镇	fcrr scod ogjk	0
+严塘镇	fugp hmbl ogjk	0
+中共中央北方局	lusv skao lusv codk qnbq tff bylv	0
+中和区	lusv mlvh hsif	0
+中和村	lusv mlvh akcm	0
+中和路	lusv mlvh ptlv	0
+中国农学会	lusv wjkd xgym nxkz rina	0
+中国国家旅游局	lusv wjkd wjkd itsm tggy ntgk bylv	0
+中国图书馆学会	lusv wjkd wtir yyuk xibb nxkz rina	0
+中国康复研究中心	lusv wjkd mbdg gjtu vfso irjx lusv rii	0
+中国教会	lusv wjkd hktu rina	0
+中国新闻摄影学会	lusv wjkd kadj tlem flbb jaic nxkz rina	0
+中国服装协会	lusv wjkd wabo qhag gska rina	0
+中国残疾人艺术团	lusv wjkd fxfk mjib ree syio akdm wkgp	0
+中国水产学会	lusv wjkd nss kgpl nxkz rina	0
+中国水利学会	lusv wjkd nss mmdh nxkz rina	0
+中国画研究院	lusv wjkd fvwk vfso irjx yifl	0
+中国航空学会	lusv wjkd uaej ipgx nxkz rina	0
+中国驻韩国大使馆	lusv wjkd bkjw gjay wjkd odd efls xibb	0
+中央政法委员会	lusv codk fptu nhna mcnh lcbv rina	0
+中寨村	lusv iska akcm	0
+串场河	llus hycp njlv	0
+临城镇	ugjr hkyi ogjk	0
+义堂镇	ksid ihts ogjk	0
+乌苏镇	mww sska ogjk	0
+乔庄村	mkay mhtg akcm	0
+九襄镇	rjj asgy ogjk	0
+乾元镇	gjgy flwi ogjk	0
+于庄村	fkci mhtg akcm	0
+五宝镇	fbwi ijkd ogjk	0
+五山站	fbwi uss kulv	0
+五祖寺	fbwi jjqs hkct	0
+井冈山革命博物馆	ikar csik uss sgg rajh gnkc pwcp xibb	0
+井岗镇	ikar ucsi ogjk	0
+井岸镇	ikar uvng ogjk	0
+亚残会	fuei fxfk rina	0
+仁兆镇	eirr wiir ogjk	0
+以色列外交部	ekre xobm fxmd xubx aksi klyf	0
+伊图里河	ebgp wtir vll njlv	0
+伊朗外交部	ebgp kbnw xubx aksi klyf	0
+伊滨区	ebgp nidk hsif	0
+众兴镇	rrre nkas ogjk	0
+伙头军	eihr iodr xxjm	0
+伯南布哥州	edbr gcqg eujz jljl nlcs	0
+依兰镇	eagy qirk ogjk	0
+侯庄村	ebji mhtg akcm	0
+俄空军	egfk ipgx xxjm	0
+保和镇	elam mlvh ogjk	0
+保安镇	elam icnm ogjk	0
+光侨路	ilwv emka ptlv	0
+光明港	ilwv jwyr nsko	0
+光福寺	ilwv jflv hkct	0
+党建读物出版社	iwrs bagy dgyo pwcp wwkc ddbo jhts	0
+八九里	kaa rjj vll	0
+公园道路	knaa wflw qqoc ptlv	0
+公常路	knaa iujs ptlv	0
+公滨路	knaa nidk ptlv	0
+关庄村	qodk mhtg akcm	0
+兴港路	nkas nsko ptlv	0
+农科村	xgym migi akcm	0
+农高区	xgym agg hsif	0
+冯家镇	ibmr itsm ogjk	0
+冯庄村	ibmr mhtg akcm	0
+冰峪沟	insr ukrl nwna	0
+净选盟	ixby pwoc jwum	0
+刘寨村	tmde iska akcm	0
+前岐镇	qwmd ugbo ogjk	0
+前庄村	qwmd mhtg akcm	0
+北京大学附属中学	qnbq aivg odd nxkz yekc bglj lusv nxkz	0
+北京市人大常委会	qnbq aivg aujt ree odd iujs mcnh rina	0
+北京市社会科学院	qnbq aivg aujt jhts rina migi nxkz yifl	0
+北碧府	qnbq jdvs mekc	0
+北高镇	qnbq agg ogjk	0
+十七路	gii xii ptlv	0
+十二团	gii irr wkgp	0
+十二里	gii irr vll	0
+十二队	gii irr yref	0
+千山风景区	mqq uss esij jaiv hsif	0
+华埠镇	engi hdgi ogjk	0
+华荣路	engi sxam ptlv	0
+南共市	gcqg skao aujt	0
+南兴镇	gcqg nkas ogjk	0
+南北镇	gcqg qnbq ogjk	0
+南塘镇	gcqg hmbl ogjk	0
+南峪村	gcqg ukrl akcm	0
+南川河	gcqg lcc njlv	0
+南水镇	gcqg nss ogjk	0
+南沟村	gcqg nwna akcm	0
+博克岛	gnkc jwrg musn	0
+博望镇	gnkc twjw ogjk	0
+占陇镇	ulvb yfgp ogjk	0
+卡芬堡	jubv skmd elah	0
+卡若区	jubv selv hsif	0
+卫生镇	afij pss ogjk	0
+印乔镇	kfaj mkay ogjk	0
+双塘镇	bboo hmbl ogjk	0
+双桥镇	bboo amka ogjk	0
+双港镇	bboo nsko ogjk	0
+双湾镇	bboo ntbg ogjk	0
+古林镇	jgg aamm ogjk	0
+台柳路	nlva akmm ptlv	0
+叶榭镇	lgiv aqkc ogjk	0
+叶集区	lgiv eamh hsif	0
+合庆镇	rhh modg ogjk	0
+合德镇	rhh cgur ogjk	0
+后湾村	dflv ntbg akcm	0
+后溪镇	dflv nuno ogjk	0
+后白镇	dflv dbb ogjk	0
+后营村	dflv sxll akcm	0
+吐鲁沟	lhtv xjrv nwna	0
+吕艺镇	llvv syio ogjk	0
+吴家镇	lfod itsm ogjk	0
+吴庄村	lfod mhtg akcm	0
+商鼎路	aqcl jddp ptlv	0
+善光寺	qqlv ilwv hkct	0
+喻屯镇	lrfm xwki ogjk	0
+噩尽岛	jlll bkir musn	0
+固东镇	wjgw xivi ogjk	0
+坂东镇	hdbo xivi ogjk	0
+坪上村	hnqk jvv akcm	0
+城川镇	hkyi lcc ogjk	0
+培灵会	hklv bihj rina	0
+塔川村	hsrh lcc akcm	0
+塔斯马尼亚州	hsrh udjq bmm bnbs fuei nlcs	0
+墨尔本市	ghth xivm afim aujt	0
+外冈镇	xubx csik ogjk	0
+大交路	odd aksi ptlv	0
+大元村	odd flwi akcm	0
+大冈镇	odd csik ogjk	0
+大周镇	odd whlv ogjk	0
+大安镇	odd icnm ogjk	0
+大容山	odd irlv uss	0
+大柘镇	odd avsm ogjk	0
+大沥镇	odd nvsl ogjk	0
+大河乡	odd njlv kgpj	0
+大洲岛	odd nnlc musn	0
+大湖镇	odd njwy ogjk	0
+大营门	odd sxll tmm	0
+大连实德队	odd xocj iiod cgur yref	0
+天安门国旗护卫队	fodi icnm tmm wjkd tguq fhhs afij yref	0
+天寿路	fodi dkcf ptlv	0
+天津警备区	fodi nbak swlb tvtu hsif	0
+天穆镇	fodi mdic ogjk	0
+天露山	fodi cptl uss	0
+天龙镇	fodi fgpo ogjk	0
+太和村	okdd mlvh akcm	0
+太平乡	okdd nqkg kgpj	0
+太阳山	okdd yjrf uss	0
+头门港	iodr tmm nsko	0
+夹皮沟	oqkf bpp nwna	0
+威海港	kfcn ngem nsko	0
+安哥拉政府	icnm jljl fkls fptu mekc	0
+安宜镇	icnm ijqm ogjk	0
+安居镇	icnm bjgs ogjk	0
+安流镇	icnm nanw ogjk	0
+宏济堂	iena ntka ihts	0
+官庄村	ibbo mhtg akcm	0
+官庄镇	ibbo mhtg ogjk	0
+官林镇	ibbo aamm ogjk	0
+宝晶宫	ijkd jjjr illv	0
+容州镇	irlv nlcs ogjk	0
+富林镇	iflv aamm ogjk	0
+寺湾镇	hkct ntbg ogjk	0
+寿昌镇	dkcf jjrr ogjk	0
+小凉山	ivv iaiv uss	0
+小南河	ivv gcqg njlv	0
+小纪镇	ivv kojj ogjk	0
+小黑河	ivv ghh njlv	0
+尚庄村	iss mhtg akcm	0
+尹庄村	bgpj mhtg akcm	0
+尹集镇	bgpj eamh ogjk	0
+屠甸镇	bhjr wvtb ogjk	0
+山丘区	uss dfij hsif	0
+岔河镇	kmus njlv ogjk	0
+岳华峰	dfus engi utdf	0
+岳庄村	dfus mhtg akcm	0
+崇福镇	uijs jflv ogjk	0
+工代会	pgg ekir rina	0
+市建局	aujt bagy bylv	0
+市消委会	aujt niwy mcnh rina	0
+布吉站	eujz hlvs kulv	0
+布吉镇	eujz hlvs ogjk	0
+布哈里	eujz lrhv vll	0
+布宜诺斯艾利斯市	eujz ijqm dsel udjq ssio mmdh udjq aujt	0
+常家镇	iujs itsm ogjk	0
+平山镇	nqkg uss ogjk	0
+平桂区	nqkg ahht hsif	0
+平海镇	nqkg ngem ogjk	0
+平田村	nqkg vtt akcm	0
+幸福乡	hqgi jflv kgpj	0
+广福村	mgg jflv akcm	0
+广福镇	mgg jflv ogjk	0
+广西军区	mgg pxx xxjm hsif	0
+庆云寺	modg inar hkct	0
+店埠镇	mulv hdgi ogjk	0
+庵埠镇	modd hdgi ogjk	0
+康华路	mbdg engi ptlv	0
+康安路	mbdg icnm ptlv	0
+廉州镇	mqbk nlcs ogjk	0
+开州区	fsoi nlcs hsif	0
+张坂镇	bncg hdbo ogjk	0
+张堰镇	bncg hhjc ogjk	0
+张村乡	bncg akcm kgpj	0
+张浦镇	bncg nnfs ogjk	0
+张渚镇	bncg nhjr ogjk	0
+张湾村	bncg ntbg akcm	0
+张营村	bncg sxll akcm	0
+弥牟镇	bxiv npna ogjk	0
+归春河	qbjk ojrd njlv	0
+彝海镇	eqos ngem ogjk	0
+彩塘镇	uacp hmbl ogjk	0
+彭庄村	hcpz mhtg akcm	0
+彭浦镇	hcpz nnfs ogjk	0
+徐庄村	crfa mhtg akcm	0
+徐泾镇	crfa nbpg ogjk	0
+御景湾	cgfa jaiv ntbg	0
+志愿团	hris vdir wkgp	0
+慧济寺	ddbr ntka hkct	0
+戈亚斯州	kgg fuei udjq nlcs	0
+成佳镇	kyiw ehht ogjk	0
+戴埠镇	gkvk hdgi ogjk	0
+才湾镇	kgpc ntbg ogjk	0
+托素湖	fgxi hoss njwy	0
+技术开发区	fgbo akdm fsoi wbkd hsif	0
+投资区	fess ixcb hsif	0
+抱犊寨	fwos pgyo iska	0
+择捉岛	fbak fpzs musn	0
+拿督斯里	rfsh jibj udjq vll	0
+探沂镇	fxka ndjs ogjk	0
+支塘镇	gboi hmbl ogjk	0
+政协常委会	fptu gska iujs mcnh rina	0
+教科文卫委员会	hktu migi tee afij mcnh lcbv rina	0
+斯里巴加湾市	udjq vll obb slvl ntbg aujt	0
+新和村	kadj mlvh akcm	0
+新建村	kadj bagy akcm	0
+新开岭	kadj fsoi urkb	0
+新汴河	kadj nkjx njlv	0
+新河镇	kadj njlv ogjk	0
+新港路	kadj nsko ptlv	0
+新登镇	kadj bflq ogjk	0
+新窑镇	kadj ijfx ogjk	0
+新立屯	kadj kll xwki	0
+昆阳镇	jnnb yjrf ogjk	0
+春湾镇	ojrd ntbg ogjk	0
+普寿寺	qujr dkcf hkct	0
+普济桥	qujr ntka amka	0
+景德路	jaiv cgur ptlv	0
+曲塘镇	dqq hmbl ogjk	0
+曹甸镇	cjrv wvtb ogjk	0
+曹秋道	cjrv mihh qqoc	0
+望德堂	twjw cgur ihts	0
+望月湖	twjw wyy njwy	0
+望虞河	twjw ulfo njlv	0
+朱昌镇	pkan jjrr ogjk	0
+朱泾镇	pkan nbpg ogjk	0
+李廷镇	akzm mgyr ogjk	0
+李集村	akzm eamh akcm	0
+杜阮镇	ahtm yflw ogjk	0
+杨和镇	aycp mlvh ogjk	0
+杨庄镇	aycp mhtg ogjk	0
+杨柳镇	aycp akmm ogjk	0
+杨舍镇	aycp rlse ogjk	0
+杭甬运河	aaej bsyo inoc njlv	0
+松白路	akna dbb ptlv	0
+果园乡	jamr wflw kgpj	0
+果园镇	jamr wflw ogjk	0
+枫桥镇	aesi amka ogjk	0
+柬政府	awqk fptu mekc	0
+柯坦镇	ajlv hjfi ogjk	0
+柳树镇	akmm abkc ogjk	0
+桂澜路	ahht ntaq ptlv	0
+桃州镇	awii nlcs ogjk	0
+桃浦镇	awii nnfs ogjk	0
+桑普多利亚队	bbba qujr xxxx mmdh fuei yref	0
+梁园镇	nmka wflw ogjk	0
+梁弄镇	nmka jsow ogjk	0
+梅仙镇	agem eusr ogjk	0
+梅城镇	agem hkyi ogjk	0
+梅山镇	agem uss ogjk	0
+梅川镇	agem lcc ogjk	0
+梅江镇	agem npgs ogjk	0
+梅溪镇	agem nuno ogjk	0
+梧桐镇	afbl acfl ogjk	0
+棘洪滩	acac nska nbeh	0
+森田甘路	aaam vtt siro ptlv	0
+榜罗镇	aaqt uxxw ogjk	0
+横林镇	asdk aamm ogjk	0
+横栏镇	asdk aqir ogjk	0
+横沙乡	asdk nigp kgpj	0
+正太路	fpii okdd ptlv	0
+步凤镇	pivi eboj ogjk	0
+武阳镇	fkpi yjrf ogjk	0
+民丹岛	oxis watb musn	0
+水冶镇	nss inlv ogjk	0
+水吉镇	nss hlvs ogjk	0
+水警区	nss swlb hsif	0
+永丰乡	knsd dff kgpj	0
+永平镇	knsd nqkg ogjk	0
+永汉镇	knsd nbos ogjk	0
+汕头市公安局	nuss iodr aujt knaa icnm bylv	0
+汕头经济特区	nuss iodr kbpg ntka phkc hsif	0
+汕樟路	nuss akjz ptlv	0
+汝河路	ncns njlv ptlv	0
+江南镇	npgs gcqg ogjk	0
+江高镇	npgs agg ogjk	0
+汤丹镇	nycp watb ogjk	0
+汤塘镇	nycp hmbl ogjk	0
+汤溪镇	nycp nuno ogjk	0
+沈辽路	nxwr koce ptlv	0
+沙井镇	nigp ikar ogjk	0
+沙沟村	nigp nwna akcm	0
+沱江镇	ninb npgs ogjk	0
+河东村	njlv xivi akcm	0
+河南建业队	njlv gcqg bagy uee yref	0
+河西乡	njlv pxx kgpj	0
+河西村	njlv pxx akcm	0
+泉吉乡	dnsb hlvs kgpj	0
+泗溪镇	nwwr nuno ogjk	0
+泥溪镇	nbnb nuno ogjk	0
+洋口港	nqys lvv nsko	0
+洛碛镇	ntlv vhcb ogjk	0
+洞泾镇	ncfl nbpg ogjk	0
+洪城路	nska hkyi ptlv	0
+洪塘镇	nska hmbl ogjk	0
+洪安镇	nska icnm ogjk	0
+洪梅镇	nska agem ogjk	0
+派潭镇	ndgy npjz ogjk	0
+济泺路	ntka nkiv ptlv	0
+浏河镇	ntmd njlv ogjk	0
+海城镇	ngem hkyi ogjk	0
+海林镇	ngem aamm ogjk	0
+海秀路	ngem mgnh ptlv	0
+海鲜楼	ngem xqyv aqcn	0
+浸潭镇	nbxb npjz ogjk	0
+深惠路	nxka dric ptlv	0
+清河镇	nhwy njlv ogjk	0
+清莱府	nhwy sfqm mekc	0
+渔洋关	nxvs nqys qodk	0
+渣甸山	najf wvtb uss	0
+温庄村	njum mhtg akcm	0
+温陵路	njum yhkt ptlv	0
+渭塘镇	nvwy hmbl ogjk	0
+港上镇	nsko jvv ogjk	0
+湖南镇	njwy gcqg ogjk	0
+湖洋镇	njwy nqys ogjk	0
+源潭镇	nvdi npjz ogjk	0
+滨安路	nidk icnm ptlv	0
+滨田麻里	nidk vtt maa vll	0
+演丰镇	nifk dff ogjk	0
+漠阳江	nsjo yjrf npgs	0
+漫川关	njub lcc qodk	0
+潘庄村	ngqv mhtg akcm	0
+潞州区	nptl nlcs hsif	0
+潭头镇	npjz iodr ogjk	0
+潮王路	ngjw jww ptlv	0
+焦庄村	eibh mhtg akcm	0
+燕塘镇	sfli hmbl ogjk	0
+爱贤街	uxeb ubcb chhi	0
+牧华路	ptun engi ptlv	0
+特内里费岛	phkc crek vll bkcb musn	0
+特呈岛	phkc ljwv musn	0
+特派团	phkc ndgy wkgp	0
+玉古路	jkdw jgg ptlv	0
+玉渡山	jkdw nmsb uss	0
+王寨村	jww iska akcm	0
+王岗镇	jww ucsi ogjk	0
+环村路	jvuw akcm ptlv	0
+瑶族自治县	jujf tgji qii nnlv jnaq	0
+瓜沥镇	ugg nvsl ogjk	0
+瓦店镇	rww mulv ogjk	0
+甘井镇	siro ikar ogjk	0
+甘溪镇	siro nuno ogjk	0
+田坝村	vtt hcbt akcm	0
+田安路	vtt icnm ptlv	0
+田湾村	vtt ntbg akcm	0
+留余堂	kvtm rfam ihts	0
+留耕堂	kvtm dkik ihts	0
+白塔村	dbb hsrh akcm	0
+白塘镇	dbb hmbl ogjk	0
+白岩村	dbb uvss akcm	0
+白水镇	dbb nss ogjk	0
+白沟镇	dbb nwna ogjk	0
+监管区	ugum gibb hsif	0
+真州镇	gjka nlcs ogjk	0
+石佛镇	vss ebka ogjk	0
+石宝镇	vss ijkd ogjk	0
+石杨路	vss aycp ptlv	0
+石梁镇	vss nmka ogjk	0
+石湾镇	vss ntbg ogjk	0
+石溪村	vss nuno akcm	0
+石碌镇	vss vbns ogjk	0
+石铜路	vss ocfl ptlv	0
+碧桂路	jdvs ahht ptlv	0
+礼嘉镇	jeis hslv ogjk	0
+神头岭	jdss iodr urkb	0
+祥芝镇	jqys sozo ogjk	0
+祥谦镇	jqys dqbk ogjk	0
+福元路	jflv flwi ptlv	0
+福圆美里	jflv wlcb qody vll	0
+科丰路	migi dff ptlv	0
+秦庄村	omhd mhtg akcm	0
+程庄村	mljw mhtg akcm	0
+程江镇	mljw npgs ogjk	0
+章水镇	kjzl nss ogjk	0
+竹园镇	gzz wflw ogjk	0
+竹林镇	gzz aamm ogjk	0
+第六团	gbug akat wkgp	0
+简支梁桥	gtjr gboi nmka amka	0
+红二军团	kpgj irr xxjm wkgp	0
+红六军团	kpgj akat xxjm wkgp	0
+红军总政治部	kpgj xxjm qlri fptu nnlv klyf	0
+红卫村	kpgj afij akcm	0
+红星村	kpgj jpsr akcm	0
+纳瑟里	kcre jjrg vll	0
+练塘镇	kxyk hmbl ogjk	0
+经四路	kbpg wwrw ptlv	0
+结古镇	khlv jgg ogjk	0
+统景镇	kanw jaiv ogjk	0
+绥安镇	kucn icnm ogjk	0
+维尔港	kehj xivm nsko	0
+维拉港	kehj fkls nsko	0
+绿华镇	kbns engi ogjk	0
+绿城队	kbns hkyi yref	0
+罗家镇	uxxw itsm ogjk	0
+罗泾镇	uxxw nbpg ogjk	0
+罗溪镇	uxxw nuno ogjk	0
+翁丁村	knvv jdd akcm	0
+翔凤镇	qvvx eboj ogjk	0
+翟庄村	vveh mhtg akcm	0
+老寨村	hnbt iska akcm	0
+老虎沟	hnbt uhh nwna	0
+老隆镇	hnbt ytfp ogjk	0
+耿庄村	lihe mhtg akcm	0
+联组会	lqod kjqj rina	0
+聚贤堂	lbei ubcb ihts	0
+肖庄村	iwyv mhtg akcm	0
+胡埭镇	jwyg hbdt ogjk	0
+胡庄村	jwyg mhtg akcm	0
+胪岗镇	wubs ucsi ogjk	0
+舜华路	uxxa engi ptlv	0
+良德县	kggd cgur jnaq	0
+艾日克村	ssio jrr jwrg akcm	0
+芝罘岛	sozo uvuw musn	0
+芦溪镇	shho nuno ogjk	0
+芦苞镇	shho swos ogjk	0
+英州镇	scod nlcs ogjk	0
+英林镇	scod aamm ogjk	0
+英红镇	scod kpgj ogjk	0
+范庄村	snaj mhtg akcm	0
+莱法州	sfqm nhna nlcs	0
+莲麻村	sxoc maa akcm	0
+菊花岛	swqm senb musn	0
+萨福克郡	sykg jflv jwrg bgly	0
+葛沽镇	sjwe njgs ogjk	0
+董塘镇	smvl hmbl ogjk	0
+蒋庄村	sqxk mhtg akcm	0
+蒙古政府	sxft jgg fptu mekc	0
+蕉溪镇	seib nuno ogjk	0
+藤州镇	swqn nlcs ogjk	0
+虞山镇	ulfo uss ogjk	0
+袁庄村	hlgy mhtg akcm	0
+裕溪路	xkrl nuno ptlv	0
+西丽站	pxx fcck kulv	0
+西五路	pxx fbwi ptlv	0
+西庄村	pxx mhtg akcm	0
+西枝江	pxx agbo npgs	0
+西簧乡	pxx gsdk kgpj	0
+西营镇	pxx sxll ogjk	0
+角美镇	xsym qody ogjk	0
+解放军总政治部	xsmp ttuf xxjm qlri fptu nnlv klyf	0
+诸葛村	dhjr sjwe akcm	0
+诺希山	dsel seuj uss	0
+谢岗镇	dqkc ucsi ogjk	0
+谷陇镇	krlv yfgp ogjk	0
+赤溪镇	hkka nuno ogjk	0
+跃进桥	pmyz ikoc amka	0
+辛庄村	kxx mhtg akcm	0
+辛庄镇	kxx mhtg ogjk	0
+辛店镇	kxx mulv ogjk	0
+逍林镇	iwoc aamm ogjk	0
+通安镇	bsoc icnm ogjk	0
+通泰路	bsoc onsd ptlv	0
+邢庄村	fsyf mhtg akcm	0
+那吉镇	yayf hlvs ogjk	0
+邵伯镇	mlyf edbr ogjk	0
+郑陆镇	qoyf yawk ogjk	0
+郭家镇	akyf itsm ogjk	0
+郭庄镇	akyf mhtg ogjk	0
+鄞江镇	siyf npgs ogjk	0
+酒埠江	npys hdgi npgs	0
+酿溪镇	pkgg nuno ogjk	0
+采育镇	uamz anwy ogjk	0
+里仁村	vll eirr akcm	0
+金塘镇	tjj hmbl ogjk	0
+金瑞镇	tjj jusr ogjk	0
+铁佛镇	ogof ebka ogjk	0
+铭功路	oxlv pslg ptlv	0
+铺集镇	onfj eamh ogjk	0
+锡澄路	ojwc nbfq ptlv	0
+锦尚镇	oduj iss ogjk	0
+锦秋路	oduj mihh ptlv	0
+镇嵩军	ogjk uags xxjm	0
+镇淮楼	ogjk nehs aqcn	0
+镇隆镇	ogjk ytfp ogjk	0
+闫夜桥	tlam aexk amka	0
+闫希军	tlam seuj xxjm	0
+闫庄村	tlam mhtg akcm	0
+闸口镇	tvjm lvv ogjk	0
+阁皂山	ttlv dxib uss	0
+阜沙镇	dgid nigp ogjk	0
+阿依河	yjlv eagy njlv	0
+附城镇	yekc hkyi ogjk	0
+陆埠镇	yawk hdgi ogjk	0
+陆家嘴金融贸易区	yawk itsm lpns tjj flcq kcbm jwcp hsif	0
+陈村镇	yxiv akcm ogjk	0
+陶家镇	ywjf itsm ogjk	0
+隆雪华堂	ytfp cbjv engi ihts	0
+雁洋镇	veeh nqys ogjk	0
+雄州镇	eneh nlcs ogjk	0
+雅瑶镇	heha jujf ogjk	0
+集士港	eamh hss nsko	0
+霞美镇	cbib qody ogjk	0
+青创会	hwys ramd rina	0
+青剑湖	hwys rfnm njwy	0
+青溪镇	hwys nuno ogjk	0
+青莲镇	hwys sxoc ogjk	0
+青衣楼	hwys agyt aqcn	0
+颜集镇	kgcc eamh ogjk	0
+马兰村	bmm qirk akcm	0
+马塘镇	bmm hmbl ogjk	0
+马头镇	bmm iodr ogjk	0
+马安镇	bmm icnm ogjk	0
+驻澳门部队	bkjw ndqo tmm klyf yref	0
+骑龙村	bojl fgpo akcm	0
+高埔镇	agg hnft ogjk	0
+高塘镇	agg hmbl ogjk	0
+高平镇	agg nqkg ogjk	0
+魏庄村	mcdg mhtg akcm	0
+鲤景湾	xvlv jaiv ntbg	0
+鸣翠湖	lmnv vvag njwy	0
+鸦鸿桥	hmna npmn amka	0
+麻柳村	maa akmm akcm	0
+黄华镇	sdka engi ogjk	0
+黄埭镇	sdka hbdt ogjk	0
+黄岗镇	sdka ucsi ogjk	0
+黄桥镇	sdka amka ogjk	0
+黄湾村	sdka ntbg akcm	0
+黄湾镇	sdka ntbg ogjk	0
+黄龙镇	sdka fgpo ogjk	0
+黎明村	mwgn jwyr akcm	0
+龙仙镇	fgpo eusr ogjk	0
+龙归镇	fgpo qbjk ogjk	0
+龙隐镇	fgpo yxbr ogjk	0
+丁庄村	jdd mhtg akcm	0
+红塘湾	kpgj hmbl ntbg	0
+花博园	senb gnkc wflw	0
+武烈河	fkpi fxmi njlv	0
+红六军	kpgj akat xxjm	0
+红八军	kpgj kaa xxjm	0
+国旅总社	wjkd tggy qlri jhts	0
+客运处	itlv inoc tubu	0
+东荆河	xivi sfsm njlv	0
+龚家湾	fgsk itsm ntbg	0
+何毅亭	ejlv ktes ajdg	0
+俄塔社	egfk hsrh jhts	0
+全公社	rjwe knaa jhts	0
+利丰港	mmdh dff nsko	0
+劳改队	sxsl otuj yref	0
+双桂堂	bboo ahht ihts	0
+哈通社	lrhv bsoc jhts	0
+唐官屯	mblv ibbo xwki	0
+宗峰岩	ijsm utdf uvss	0
+富力队	iflv sll yref	0
+山海城	uss ngem hkyi	0
+广鹿岛	mgg mll musn	0
+戴征社	gkvk cfpi jhts	0
+文工队	tee pgg yref	0
+昌岗站	jjrr ucsi kulv	0
+权健队	abom ebag yref	0
+李坤城	akzm hdst hkyi	0
+李岷城	akzm uoxi hkyi	0
+林小楼	aamm ivv aqcn	0
+柳鹤亭	akmm xemn ajdg	0
+毕庆堂	nngi modg ihts	0
+水保局	nss elam bylv	0
+池峰城	noes utdf hkyi	0
+沙巴岛	nigp obb musn	0
+浙江女排	nfdj npgs cnn fufs	0
+激辛道	ndtt kxx qqoc	0
+炼虚合道	ixyk uueh rhh qqoc	0
+焦家湾	eibh itsm ntbg	0
+申鑫队	dss tttj yref	0
+纸品厂	kkxi lllv vhh	0
+美新社	qody kadj jhts	0
+胡玉亭	jwyg jkdw ajdg	0
+花水湾	senb nss ntbg	0
+袁占亭	hlgy ulvb ajdg	0
+财华社	ckgp engi jhts	0
+赵家堡	hsiz itsm elah	0
+郑蒲港	qoyf snnf nsko	0
+金月湾	tjj wyy ntbg	0
+金茂湾	tjj skwo ntbg	0
+金茂逸墅	tjj skwo xlwo vkht	0
+韩松洞	gjay akna ncfl	0
+高虎城	agg uhh hkyi	0
+龙洲湾	fgpo nnlc ntbg	0
+丁字湾	jdd ikzm ntbg	0
+晋冀豫	fujr qnvk kxlt	0
+科森扎	migi aaam feis	0
+星罗班	jpsr uxxw jqjw	0
+景忠山	jaiv luri uss	0
+尼美根	bnbs qody aggm	0
+阿夫林	yjlv off aamm	0
+特侦组	phkc eucb kjqj	0
+法马利康	nhna bmm mmdh mbdg	0
+马鬃岭	bmm uijs urkb	0
+钟公庙	olus knaa mdog	0
+桂芳园	ahht stfo wflw	0
+张吉怀	bncg hlvs rvux	0
+中共广东	lusv skao mgg xivi	0
+纳希切万	kcre seuj xmdi fwbi	0
+湿骨林	njue rgg aamm	0
+
+# 2026-12-06 新增：腾讯词库分词校验词（地名/机构 3 词）
+日本大学	jrr afim odd nxkz	0
+牛贺洲	pnn slcb nnlc	0
+英国大学	scod wjkd odd nxkz	0
