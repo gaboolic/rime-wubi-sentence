@@ -5753,3 +5753,112 @@ sort: by_weight
 陶博会	pi,wf ra,hc ua,dm	0
 体博会	ea,fi ra,hc ua,dm	0
 
+# 2026-12-05 新增：腾讯词库清理（词条 69 词）
+中共中央台办	kl,s0 dm,b0 kl,s0 qm,d0 dk,v0 sm,b0	0
+中共中央纪委	kl,s0 dm,b0 kl,s0 qm,d0 ow,j0 gw,n0	0
+为泰党	is,id mn,s0 ge,e0	0
+伸展台	ei,s0 td,lv dk,v0	0
+倡棋杯	ej,jr ar,q0 an,b0	0
+共青团中央书记处	dm,b0 hy,v0 be,wp kl,s0 qm,d0 oo,li cw,j0 tu,b0	0
+北京市委教育工委	ob,b0 di,x0 rr,j0 gw,n0 hl,tp rd,yv ng,00 gw,n0	0
+南京路上好八连	rq,lr di,x0 xt,kv os,00 wl,z0 mb,00 gu,c0	0
+变叶木	yd,i0 kr,s0 am,00	0
+可倾式	ck,v0 eb,vf kn,g0	0
+哈尼人	ks,h0 tb,b0 ur,00	0
+四巫日	be,e0 nu,ur jr,00	0
+国民党中常委	by,id og,q0 ge,e0 kl,s0 gr,j0 gw,n0	0
+大型软件	md,00 fd,oh gh,q0 ep,n0	0
+大自在天	md,00 cz,00 xl,ht fm,d0	0
+太瓦时	mi,d0 nw,00 jh,c0	0
+导光条	oh,c0 io,w0 ta,m0	0
+抱鼓石	fi,os vr,di qs,00	0
+撒尼人	fd,yt tb,b0 ur,00	0
+无锡市委	fq,i0 vj,iw rr,j0 gw,n0	0
+欲界天	mu,kh su,rj fm,d0	0
+气控阀	iq,00 fb,ng re,kg	0
+海扶刀	ng,qm fm,f0 jd,00	0
+爪脚兽	vz,00 yh,de ls,fk	0
+猝倒病	qr,ur eu,od lf,qu	0
+纯血种	og,jk wx,m0 gk,ls	0
+纯质阳炎	og,jk hr,fb pj,r0 mm,h0	0
+美人草	mm,d0 ur,00 dj,z0	0
+美菱电器	mm,d0 dh,mt hd,00 kk,qk	0
+老挝人民革命党	hb,b0 fh,uc ur,00 og,q0 pg,00 se,j0 ge,e0	0
+菲仕兰	df,f0 eh,s0 la,e0	0
+萨珊人	dp,ww yi,if ur,00	0
+葡联杯	di,af ll,md an,b0	0
+裂腹鱼	fy,os yg,jt tv,00	0
+西水股份	lx,00 ns,00 ys,s0 em,jd	0
+赶黄草	ha,g0 du,mb dj,z0	0
+输稿器	gu,fo gd,g0 kk,qk	0
+过货量	hu,c0 eb,fb jf,el	0
+野樱莓	el,v0 af,fw dg,qm	0
+隔震层	pf,kl sl,c0 ta,dm	0
+鞍山人	pi,wn js,00 ur,00	0
+风之刀	sc,i0 kz,00 jd,00	0
+横置式	ad,um xr,eq kn,g0	0
+印海军	jf,ej ng,qm og,c0	0
+伏魔剑	eq,q0 vm,g0 uf,io	0
+扩繁场	fu,g0 gq,tu ho,ws	0
+印空军	jf,ej bn,g0 og,c0	0
+南男北女	rq,lr ss,l0 ob,b0 wn,00	0
+印陆军	jf,ej pa,jk og,c0	0
+正官格	fn,z0 it,ek at,kv	0
+鲁苏界	tj,r0 ds,mb su,rj	0
+茧居族	di,c0 to,g0 ig,ms	0
+极点五笔	ar,id uk,mb fa,w0 gg,m0	0
+幸福花	hl,rs cf,ks de,bb	0
+张应力	jk,c0 ui,x0 sl,00	0
+泵浦源	qn,s0 na,f0 nv,di	0
+反莱猪	hd,i0 df,tm qh,jr	0
+坎高犬	hh,q0 dg,00 qq,00	0
+真姬菇	re,mb wj,c0 dw,og	0
+红凤菜	on,g0 sd,i0 dv,am	0
+余仁生	uf,am ea,e0 ps,00	0
+屏里狐	tl,dn el,00 qv,g0	0
+宗镜录	ic,s0 vw,je vn,s0	0
+愿检尽检	vd,in au,fi ti,ae au,fi	0
+寿全斋	qh,c0 uy,w0 ek,e0	0
+北京翻译	ob,b0 di,x0 wt,sk cd,ak	0
+山丁子	js,00 cd,00 lz,00	0
+中国高科	kl,s0 by,id dg,00 ga,rs	0
+梅赛德	ag,qm id,mf wr,xn	0
+
+# 2026-12-06 新增：腾讯词库分词校验词（词条 26 词）
+东方公司	gi,x0 if,00 md,m0 of,kv	0
+个人艺术	ul,s0 ur,00 do,i0 ai,d0	0
+产品图片	ww,p0 kk,kv bt,ae tp,00	0
+产品软件	ww,p0 kk,kv gh,q0 ep,n0	0
+仙魔录	ej,s0 vm,g0 vn,s0	0
+公司版权	md,m0 of,kv th,di ad,i0	0
+关于软件	lm,d0 fe,m0 gh,q0 ep,n0	0
+南方人才	rq,lr if,00 ur,00 ew,p0	0
+回收公司	bk,v0 jt,p0 md,m0 of,kv	0
+安全软件	iw,n0 uy,w0 gh,q0 ep,n0	0
+宝来车	iy,id ft,m0 gc,00	0
+家具公司	ik,s0 em,b0 md,m0 of,kv	0
+小说作品	ix,00 cl,ke eg,ub kk,kv	0
+手机软件	ks,00 as,j0 gh,q0 ep,n0	0
+测试软件	nf,od ck,ng gh,q0 ep,n0	0
+漫威史	nj,xd kf,wn kc,i0	0
+瑞典公司	yj,ke qd,mb md,m0 of,kv	0
+股票软件	ys,s0 lc,s0 gh,q0 ep,n0	0
+英国公司	dq,md by,id md,m0 of,kv	0
+视频产品	cd,j0 ni,vf ww,p0 kk,kv	0
+视频工具	cd,j0 ni,vf ng,00 em,b0	0
+计算机相关	cr,s0 gs,dn as,j0 as,m0 lm,d0	0
+软件世界	gh,q0 ep,n0 ls,00 su,rj	0
+酵菌酸	lh,lz db,gh ld,mt	0
+阳上亢	pj,r0 os,00 rs,j0	0
+黄金世界	du,mb tj,00 ls,00 su,rj	0
+
+# 2026-12-06 新增：知乎热榜缺词（8 词）
+弃疗	rd,dn ll,l0	72
+楷化	ab,bd eb,b0	70
+流审	nr,de ii,s0	0
+离轴	ej,qd gu,i0	24
+紫波	nb,us ng,p0	0
+纯雪	og,jk sv,j0	0
+扇飞	qk,kx oa,e0	17
+峰学蔚来	jt,qf io,lz dt,ch ft,m0	0
+
