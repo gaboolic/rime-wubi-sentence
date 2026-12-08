@@ -151876,3 +151876,6 @@ use_preset_vocabulary: false
 黑色马铃薯皮	xh oob bm vuid dxhj gp	0
 黑色马铃薯皮方块	xh oob bm vuid dxhj gp if heur	0
 龙息攻击	qwp cnx ntp ajk	0
+
+# 2026-12-08 新增：知乎热榜缺词游戏角色名（1 词）
+云果	adm jam	0
