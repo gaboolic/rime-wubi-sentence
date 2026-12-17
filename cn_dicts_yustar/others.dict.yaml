@@ -6175,4 +6175,44 @@ sort: by_weight
 硅基流动	vh,ht uh,tq na,nw in,sl	0
 灵波	bi,hj nb,ps	5
 蚂蚁灵波	qb,mc qk,si bi,hj nb,ps	0
+# 2026-12-17 新增：知乎热榜缺词（1 词）
+水分亏缺	ns,s0 km,da fh,ki jb,re	0
+
+# 2026-12-17 新增：AIHOT 开放接口语料挖词（26 词）
+词错率	dy,fl os,jr an,ig	0
+高噪耳语	ag,g0 ll,la le,e0 df,bl	0
+涉黄案	np,iv sd,ka ic,am	0
+稀宇科技	ms,eu if,kc mi,gi fg,bo	0
+亚秒级	fu,ei mi,gp kg,kd	9
+词级	dy,fl kg,kd	4
+裸片	xj,am dp,p0	12
+财季	ck,gp mk,zh	17
+归母	qb,jk em,m0	9
+共置	sk,ao ug,jq	1
+矿商	vm,gs aq,cl	5
+二改	ir,r0 ot,uj	22
+声画	hb,ss fv,wk	65
+首包	qq,ik wo,sb	0
+日榜	jr,r0 aa,qt	35
+削峰	iw,md ut,df	15
+长会话	nc,c0 ri,na dl,sy	0
+扩画	fm,gs fv,wk	0
+蓝潮	su,gu ng,jw	0
+数据摄取	qc,tu fb,jg fl,bb lb,oe	0
+受限模式	ux,bo yg,gf as,jo kp,gi	0
+身份感知	qs,s0 ek,md kf,lr jl,vi	0
+推理钩子	fe,hs jv,lw ow,na kz,z0	0
+弹幕翻译	bq,jg sj,ou gq,vv db,ak	0
+禾赛	mh,h0 is,kc	6
+近失	do,cj go,fp	0
+
+# 2026-12-17 补充：手动补词（5 词）
+对敲	bk,co au,bo	0
+扩列	fm,gs fx,md	50
+闻味	tl,em lf,wv	13
+闻闻味	tl,em tl,em lf,wv	0
+装糖	qh,ag qm,bl	1
+
+# 2026-12-17 补充：手动补词（1 词）
+检疫区	ar,fn me,sb hs,if	0
 
