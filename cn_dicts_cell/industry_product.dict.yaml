@@ -1,0 +1,2991 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 行业产品
+
+---
+name: alibaba_product
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+版材	ddbo akgp	4
+包装薄膜	wosb qhag snnk wsjo	2
+包装防伪	wosb qhag ytff eksk	0
+包装印刷加工	wosb qhag kfaj bumd slvl pgg	0
+标识防伪	ajsm dlka ytff eksk	0
+玻璃类印刷	jbpw jtwn qodm kfaj bumd	0
+玻璃油墨	jbpw jtwn ndos ghth	0
+不干胶印刷	vuu ngg waks kfaj bumd	0
+产品防伪	kgpl lllv ytff eksk	1
+打样机	fjds aqym aejm	0
+电晕笔	ddd jxxj gmmz	0
+镀锡板卷马口铁	omsb ojwc adbo qoaj bmm lvv ogof	0
+二手印刷设备	irr fss kfaj bumd desy tvtu	0
+防伪技术产品	ytff eksk fgbo akdm kgpl lllv	0
+纺织及皮革类印刷	ktfj klka gkdn bpp sgg qodm kfaj bumd	0
+分离薄膜	kmda twcn snnk wsjo	0
+复合类印刷	gjtu rhh qodm kfaj bumd	0
+覆膜机	pcgt wsjo aejm	0
+功能薄膜	pslg nwnn snnk wsjo	1
+挂历印刷	fhht vslh kfaj bumd	0
+刮墨刀	lmds ghth mdd	0
+瓜米石	ugg qmm vss	0
+海报印刷	ngem fabo kfaj bumd	6
+降解薄膜	ytak xsmp snnk wsjo	0
+胶辊	waks xjnn	1
+搅墨棒	fnxc ghth aoak	0
+胶印机	waks kfaj aejm	1
+金属类印刷	tjj bglj qodm kfaj bumd	0
+开槽机	fsoi acjr aejm	0
+名片印刷	xlvx dpp kfaj bumd	0
+模切机	asjo xmdi aejm	0
+农用薄膜	xgym syy snnk wsjo	1
+票据印刷	pjsx fbjg kfaj bumd	0
+其他包装印刷加工	uqq eoer wosb qhag kfaj bumd slvl pgg	0
+其他防伪技术产品	uqq eoer ytff eksk fgbo akdm kgpl lllv	0
+其他商业印刷加工	uqq eoer aqcl uee kfaj bumd slvl pgg	0
+其他塑料薄膜	uqq eoer qwwh qigi snnk wsjo	0
+其他文化	uqq eoer tee enbr	0
+其他印后加工设备	uqq eoer kfaj dflv slvl pgg desy tvtu	0
+其他印前处理设备	uqq eoer kfaj qwmd tubu jvlw desy tvtu	0
+其他印刷机	uqq eoer kfaj bumd aejm	0
+其他印刷机械专用配件	uqq eoer kfaj bumd aejm akso iekd syy pojy epnr	0
+其他油墨	uqq eoer ndos ghth	0
+柔印机	kgam kfaj aejm	0
+晒版机	jpxr ddbo aejm	0
+商标防伪	aqcl ajsm ytff eksk	0
+上光机	jvv ilwv aejm	0
+商业印刷加工	aqcl uee kfaj bumd slvl pgg	0
+书刊印刷加工	yyuk nmdg kfaj bumd slvl pgg	0
+书刊纸	yyuk nmdg kkxi	0
+数码印刷机	qctu vbms kfaj bumd aejm	1
+水辊	nss xjnn	0
+水印纸	nss kfaj kkxi	3
+丝印机	kkfi kfaj aejm	1
+塑料类印刷	qwwh qigi qodm kfaj bumd	0
+塑料油墨	qwwh qigi ndos ghth	0
+台历印刷	nlva vslh kfaj bumd	0
+烫金机	nyci tjj aejm	0
+陶瓷类印刷	ywjf ixrw qodm kfaj bumd	0
+陶瓷油墨	ywjf ixrw ndos ghth	0
+文件防伪	tee epnr ytff eksk	0
+橡皮布	axlt bpp eujz	0
+信封印刷	ebyr hhkc kfaj bumd	0
+信息用化学品	ebyr qrii syy enbr nxkz lllv	0
+压痕机	vhkd mggb aejm	0
+压纹机	vhkd ktej aejm	0
+压纸轮	vhkd kkxi xrnb	0
+艺术纸	syio akdm kkxi	17
+移印机	mxxx kfaj aejm	0
+印布油墨	kfaj eujz ndos ghth	0
+印后加工设备	kfaj dflv slvl pgg desy tvtu	0
+印前处理设备	kfaj qwmd tubu jvlw desy tvtu	0
+印刷材料	kfaj bumd akgp qigi	25
+印刷服务	kfaj bumd wabo tslu	3
+印刷耗材代理	kfaj bumd dkmm akgp ekir jvlw	0
+印刷机械专用配件	kfaj bumd aejm akso iekd syy pojy epnr	0
+印刷检测仪器	kfaj bumd arfn ncmd eksi llhl	0
+印刷配套设备	kfaj bumd pojy oucd desy tvtu	0
+印刷项目合作	kfaj bumd pvcb jmm rhh egub	0
+印刷用纸	kfaj bumd syy kkxi	8
+印铁油墨	kfaj ogof ndos ghth	0
+印章防伪	kfaj kjzl ytff eksk	0
+印纸油墨	kfaj kkxi ndos ghth	0
+有价证券防伪	ewyz erka dfpi qomd ytff eksk	0
+邮票纸	dyfo pjsx kkxi	1
+折页机	fdjs vcbh aejm	0
+制版机	pcmd ddbo aejm	0
+纸类印刷	kkxi qodm kfaj bumd	2
+竹木类印刷	gzz amm qodm kfaj bumd	0
+字典纸	ikzm cska kkxi	1
+薄膜拉丝机	snnk wsjo fkls kkfi aejm	0
+标胶	ajsm waks	3
+吹膜机	lxqv wsjo aejm	0
+吹塑加工	lxqv qwwh slvl pgg	0
+发泡设备	wbkd nwos desy tvtu	0
+工程机械轮胎	pgg mljw aejm akso xrnb wnlv	0
+工农业用塑料制品	pgg xgym uee syy qwwh qigi pcmd lllv	0
+工业用橡胶制品	pgg uee syy axlt waks pcmd lllv	1
+光稳定剂	ilwv mxbr ifpi tkmd	0
+合成材料抗氧化剂	rhh kyiw akgp qigi faej gqyq enbr tkmd	0
+合成材料助剂	rhh kyiw akgp qigi jslq tkmd	0
+合成材料阻燃剂	rhh kyiw akgp qigi yjqf iwhi tkmd	0
+混炼机	njnn ixyk aejm	0
+挤塑加工	ftka qwwh slvl pgg	0
+加料再生破碎机	slvl qigi fcht pss vbps varg aejm	0
+家用塑料制品	itsm syy qwwh qigi pcmd lllv	0
+聚氨酯橡胶	lbei gicn pnjr axlt waks	1
+抗冲击剂	faej ilus awkk tkmd	0
+硫化罐	vanw enbr jsle	0
+硫化机	vanw enbr aejm	1
+摩托车轮胎	mfsa fgxi xjj xrnb wnlv	3
+农业用橡胶制品	xgym uee syy axlt waks pcmd lllv	0
+农用车轮胎	xgym syy xjj xrnb wnlv	0
+普通塑料工艺品	qujr bsoc qwwh qigi pgg syio lllv	0
+其他工程塑料	uqq eoer pgg mljw qwwh qigi	1
+其他合成材料助剂	uqq eoer rhh kyiw akgp qigi jslq tkmd	0
+其他合成橡胶	uqq eoer rhh kyiw axlt waks	0
+其他轮胎	uqq eoer xrnb wnlv	0
+其他热塑性弹性体	uqq eoer frki qwwh rpsx bqjg rpsx eafi	0
+其他塑料包装制品	uqq eoer qwwh qigi wosb qhag pcmd lllv	0
+其他塑料工艺品	uqq eoer qwwh qigi pgg syio lllv	0
+其他塑料管	uqq eoer qwwh qigi gibb	0
+其他塑料机械	uqq eoer qwwh qigi aejm akso	0
+其他塑料加工	uqq eoer qwwh qigi slvl pgg	0
+其他塑料制品	uqq eoer qwwh qigi pcmd lllv	0
+其他天然橡胶	uqq eoer fodi whib axlt waks	0
+其他通用塑料	uqq eoer bsoc syy qwwh qigi	0
+其他橡胶机械	uqq eoer axlt waks aejm akso	0
+其他橡胶加工	uqq eoer axlt waks slvl pgg	0
+其他橡胶制品	uqq eoer axlt waks pcmd lllv	0
+其他再生塑料	uqq eoer fcht pss qwwh qigi	0
+切胶机	xmdi waks aejm	0
+热稳定剂	frki mxbr ifpi tkmd	7
+生活日用橡胶制品	pss nlss jrr syy axlt waks pcmd lllv	0
+塑机辅机	qwwh aejm xnfj aejm	0
+塑胶工艺品	qwwh waks pgg syio lllv	0
+塑料棒	qwwh qigi aoak	7
+塑料包装制品	qwwh qigi wosb qhag pcmd lllv	1
+塑料表面处理	qwwh qigi hgys smm tubu jvlw	0
+塑料成型机	qwwh qigi kyiw fsmh aejm	0
+塑料工艺品	qwwh qigi pgg syio lllv	0
+塑料挤出机	qwwh qigi ftka wwkc aejm	0
+塑料桶罐	qwwh qigi absy jsle	0
+塑料压延机	qwwh qigi vhkd gpgy aejm	0
+塑料造粒机	qwwh qigi ploc qklm aejm	0
+特种塑料	phkc mlus qwwh qigi	1
+通用塑料	bsoc syy qwwh qigi	5
+脱硫机	wqlw vanw aejm	0
+脱模剂	wqlw asjo tkmd	1
+文教用橡胶制品	tee hktu syy axlt waks pcmd lllv	0
+吸塑加工	lgkd qwwh slvl pgg	0
+橡胶裁断机	axlt waks gkag qedj aejm	0
+橡胶成型机	axlt waks kyiw fsmh aejm	0
+橡胶成型加工	axlt waks kyiw fsmh slvl pgg	0
+橡胶定型机	axlt waks ifpi fsmh aejm	0
+橡胶后处理加工	axlt waks dflv tubu jvlw slvl pgg	0
+橡胶挤出机	axlt waks ftka wwkc aejm	0
+橡胶机械	axlt waks aejm akso	0
+橡胶加工	axlt waks slvl pgg	0
+橡胶接头机	axlt waks fkcn iodr aejm	0
+橡胶贴合机	axlt waks culv rhh aejm	0
+橡胶压延机	axlt waks vhkd gpgy aejm	0
+橡胶压延加工	axlt waks vhkd gpgy slvl pgg	0
+橡胶原料	axlt waks vdiv qigi	2
+橡胶造粒机	axlt waks ploc qklm aejm	0
+压克力工艺品	vhkd jwrg sll pgg syio lllv	0
+压塑加工	vhkd qwwh slvl pgg	0
+烟胶	iwod waks	1
+乙丙橡胶	yii fcre axlt waks	0
+医用橡胶制品	hjif syy axlt waks pcmd lllv	0
+再生料	fcht pss qigi	7
+制袋机	pcmd ekag aejm	0
+中空吹塑机	lusv ipgx lxqv qwwh aejm	0
+铸塑加工	odkc qwwh slvl pgg	0
+半金属	qakk tjj bglj	52
+半金属矿产	qakk tjj bglj vmgs kgpl	0
+板卷材	adbo qoaj akgp	0
+板坯	adbo hvfi	6
+爆破设备	ijsn vbps desy tvtu	1
+不锈钢板卷	vuu omgn ocsi adbo qoaj	0
+不锈钢棒材	vuu omgn ocsi aoak akgp	0
+不锈钢坯	vuu omgn ocsi hvfi	1
+不锈钢线材不锈钢圆钢	vuu omgn ocsi kfkg akgp vuu omgn ocsi wlcb ocsi	0
+彩涂板卷	uacp nrfa adbo qoaj	0
+长石	ncc vss	66
+齿轮钢	prwk xrnb ocsi	0
+磁选设备	vqnn pwoc desy tvtu	0
+碲锭	vaqu oifp	1
+低合金管	ekxk rhh tjj gibb	0
+地矿勘测设备	hoet vmgs uesl ncmd desy tvtu	0
+低中压锅炉管	ekxk lusv vhkd olcr ihhh gibb	0
+镀铬板卷	omsb otlv adbo qoaj	0
+镀铝锌	omsb ollv okxj	0
+镀锌板卷	omsb okxj adbo qoaj	0
+二手矿业设备	irr fss vmgs uee desy tvtu	0
+二手冶炼设备	irr fss inlv ixyk desy tvtu	0
+防火材料	ytff ihh akgp qigi	11
+方矩管	tff jhbo gibb	0
+方坯	tff hvfi	2
+非金属粉末	uff tjj bglj qkmd fmm	0
+非金属矿产	uff tjj bglj vmgs kgpl	4
+非金属矿物制品	uff tjj bglj vmgs pwcp pcmd lllv	0
+废铝	mwbk ollv	7
+废镁	mwbk oqod	0
+废镍	mwbk oqam	0
+废锡	mwbk ojwc	0
+废锌	mwbk okxj	0
+分级设备	kmda kgkd desy tvtu	0
+浮选设备	nukz pwoc desy tvtu	0
+高压锅炉管	agg vhkd olcr ihhh gibb	0
+高压合金管	agg vhkd rhh tjj gibb	0
+工业炉	pgg uee ihhh	0
+钴及钴锭	ojgj gkdn ojgj oifp	0
+管坯	gibb hvfi	0
+贵金属合金	ljcb tjj bglj rhh tjj	7
+贵金属矿产	ljcb tjj bglj vmgs kgpl	0
+锅炉板	olcr ihhh adbo	0
+合结钢	rhh khlv ocsi	0
+合金板	rhh tjj adbo	5
+合金粉末	rhh tjj qkmd fmm	3
+合金钢管	rhh tjj ocsi gibb	1
+黑色金属矿产	ghh xobm tjj bglj vmgs kgpl	0
+花纹板卷	senb ktej adbo qoaj	0
+焦化设备	eibh enbr desy tvtu	0
+结构钢管	khlv awna ocsi gibb	0
+金属板网	tjj bglj adbo cssi	0
+金属材料代理	tjj bglj akgp qigi ekir jvlw	0
+金属成型设备	tjj bglj kyiw fsmh desy tvtu	0
+金属丝绳	tjj bglj kkfi kldd	0
+库存及废料	mxjg eukz gkdn mwbk qigi	0
+库存金属材料	mxjg eukz tjj bglj akgp qigi	0
+矿山施工设备	vmgs uss tgoe pgg desy tvtu	0
+矿物代理	vmgs pwcp ekir jvlw	0
+矿业测量仪器	vmgs uee ncmd jfvl eksi llhl	0
+矿业输送设备	vmgs uee xrfm qooc desy tvtu	0
+矿业物探仪器	vmgs uee pwcp fxka eksi llhl	0
+矿业项目合作	vmgs uee pvcb jmm rhh egub	0
+矿业装卸设备	vmgs uee qhag gfpa desy tvtu	0
+矿用提升设备	vmgs syy fjfp gsop desy tvtu	0
+蓝晶石	sugu jjjr vss	5
+冷拔钢	irkb febk ocsi	0
+冷墩钢	irkb hakt ocsi	0
+冷拉钢	irkb fkls ocsi	0
+冷弯型钢	irkb tbgi fsmh ocsi	1
+冷轧板卷	irkb xeij adbo qoaj	0
+炼钢设备	ixyk ocsi desy tvtu	4
+炼铁设备	ixyk ogof desy tvtu	0
+硫矿	vanw vmgs	0
+流体管	nanw eafi gibb	0
+铝及铝锭	ollv gkdn ollv oifp	0
+铝丝网	ollv kkfi cssi	0
+镁及镁锭	oqod gkdn oqod oifp	0
+耐腐蚀钢	skcr mekr xqcs ocsi	0
+耐侯钢	skcr ebji ocsi	0
+耐热钢	skcr frki ocsi	0
+镍及镍锭	oqam gkdn oqam oifp	0
+破碎设备	vbps varg desy tvtu	9
+普通圆钢	qujr bsoc wlcb ocsi	0
+普中板	qujr lusv adbo	0
+其他半金属	uqq eoer qakk tjj bglj	0
+其他板卷材	uqq eoer adbo qoaj akgp	0
+其他不锈钢材	uqq eoer vuu omgn ocsi akgp	0
+其他磁性材料	uqq eoer vqnn rpsx akgp qigi	0
+其他地矿勘测设备	uqq eoer hoet vmgs uesl ncmd desy tvtu	0
+其他废金属	uqq eoer mwbk tjj bglj	0
+其他非金属矿产	uqq eoer uff tjj bglj vmgs kgpl	0
+其他非金属矿物制品	uqq eoer uff tjj bglj vmgs pwcp pcmd lllv	0
+其他粉末冶金	uqq eoer qkmd fmm inlv tjj	0
+其他钢坯	uqq eoer ocsi hvfi	0
+其他管材	uqq eoer gibb akgp	1
+其他黑色金属矿产	uqq eoer ghh xobm tjj bglj vmgs kgpl	0
+其他建筑钢材	uqq eoer bagy gpek ocsi akgp	0
+其他金属丝	uqq eoer tjj bglj kkfi	0
+其他金属网	uqq eoer tjj bglj cssi	0
+其他矿山施工设备	uqq eoer vmgs uss tgoe pgg desy tvtu	0
+其他炉料	uqq eoer ihhh qigi	0
+其他轻有色金属	uqq eoer xbpg ewyz xobm tjj bglj	0
+其他涂镀产品	uqq eoer nrfa omsb kgpl lllv	0
+其他型材	uqq eoer fsmh akgp	0
+其他选矿设备	uqq eoer pwoc vmgs desy tvtu	0
+其他冶炼设备	uqq eoer inlv ixyk desy tvtu	0
+其他有色金属合金	uqq eoer ewyz xobm tjj bglj rhh tjj	0
+其他有色金属加工材	uqq eoer ewyz xobm tjj bglj slvl pgg akgp	0
+其他有色金属矿产	uqq eoer ewyz xobm tjj bglj vmgs kgpl	0
+其他优特钢	uqq eoer efor phkc ocsi	0
+其他重有色金属	uqq eoer mvlq ewyz xobm tjj bglj	0
+其他铸造及热处理设备	uqq eoer odkc ploc gkdn frki tubu jvlw desy tvtu	0
+铅及铅锭	oelv gkdn oelv oifp	0
+切断设备	xmdi qedj desy tvtu	0
+轻有色金属	xbpg ewyz xobm tjj bglj	0
+轻有色金属矿产	xbpg ewyz xobm tjj bglj vmgs kgpl	0
+燃气管道	iwhi gqq gibb qqoc	30
+热轧板卷	frki xeij adbo qoaj	0
+容器板	irlv llhl adbo	0
+筛分设备	gqfu kmda desy tvtu	0
+石墨及碳素产品	vss ghth gkdn vuei hoss kgpl lllv	0
+水力选矿设备	nss sll pwoc vmgs desy tvtu	0
+酸洗板卷	pnkt npwr adbo qoaj	0
+碳结钢	vuei khlv ocsi	0
+铜及铜锭	ocfl gkdn ocfl oifp	0
+铜丝网	ocfl kkfi cssi	0
+涂镀产品	nrfa omsb kgpl lllv	0
+无缝管	ffoi ktdo gibb	1
+锡及锡锭	ojwc gkdn ojwc oifp	0
+稀有金属合金	mseu ewyz tjj bglj rhh tjj	0
+稀有金属矿产	mseu ewyz tjj bglj vmgs kgpl	0
+稀有色金属	mseu ewyz xobm tjj bglj	0
+相关服务	ajmm qodk wabo tslu	0
+锌及锌锭	okxj gkdn okxj oifp	0
+冶金设备	inlv tjj desy tvtu	6
+冶金项目合作	inlv tjj pvcb jmm rhh egub	0
+冶炼成套设备	inlv ixyk kyiw oucd desy tvtu	0
+冶炼加工	inlv ixyk slvl pgg	4
+异型钢	osos fsmh ocsi	0
+永奇昱祥	knsd ojlv jklr jqys	0
+有色金属板材	ewyz xobm tjj bglj adbo akgp	0
+有色金属棒材	ewyz xobm tjj bglj aoak akgp	0
+有色金属带材	ewyz xobm tjj bglj sxuj akgp	0
+有色金属管材	ewyz xobm tjj bglj gibb akgp	0
+有色金属合金	ewyz xobm tjj bglj rhh tjj	0
+有色金属及加工材	ewyz xobm tjj bglj gkdn slvl pgg akgp	0
+有色金属加工材	ewyz xobm tjj bglj slvl pgg akgp	0
+有色金属矿产	ewyz xobm tjj bglj vmgs kgpl	1
+有色金属线材	ewyz xobm tjj bglj kfkg akgp	0
+优特钢	efor phkc ocsi	0
+优质线材	efor dgcb kfkg akgp	0
+造船板	ploc uelv adbo	0
+凿岩机械	uqgw uvss aejm akso	0
+轧钢设备	xeij ocsi desy tvtu	0
+蛭石	qdzc vss	180
+中频电源	lusv pivc ddd nvdi	0
+重有色金属	mvlq ewyz xobm tjj bglj	0
+重有色金属矿产	mvlq ewyz xobm tjj bglj vmgs kgpl	0
+铸造及热处理设备	odkc ploc gkdn frki tubu jvlw desy tvtu	0
+铸造设备	odkc ploc desy tvtu	1
+钻采设备	oulv uamz desy tvtu	0
+白灵菇	dbb bihj scjg	1
+鳖类	qukx qodm	4
+饼干糕点	xqso ngg qqib ulib	2
+炒货类	iigp encb qodm	0
+冲饮品	ilus xxqs lllv	1
+炊事设备	ixqh klbj desy tvtu	0
+粗加工水产品	qjqm slvl pgg nss kgpl lllv	0
+豆荚类	flqk soqk qodm	4
+二手食品机械	irr fss kss lllv aejm akso	0
+改善记忆	otuj qqlv dojy ryix	0
+改善视力	otuj qqlv jcjs sll	35
+改善胃肠	otuj qqlv vwyt wycp	3
+干果类	ngg jamr qodm	20
+柑桔	asir ahlv	34
+干制水产品	ngg pcmd nss kgpl lllv	0
+瓜果类	ugg jamr qodm	8
+罐头食品加工设备	jsle iodr kss lllv slvl pgg desy tvtu	0
+果冻类	jamr ixiv qodm	1
+果露酒	jamr cptl npys	1
+果蔬加工设备	jamr sypw slvl pgg desy tvtu	0
+护色剂	fhhs xobm tkmd	2
+花菜类	senb suam qodm	4
+灰树花	eihz abkc senb	1
+即冲汤料	bnaj ilus nycp qigi	0
+简加工类	gtjr slvl pgg qodm	0
+酒及饮料生产设备	npys gkdn xxqs qigi pss kgpl desy tvtu	0
+库存食品	mxjg eukz kss lllv	1
+块茎类	hbre sbpg qodm	14
+冷冻粗加工水产品	irkb ixiv qjqm slvl pgg nss kgpl lllv	0
+冷冻食品加工设备	irkb ixiv kss lllv slvl pgg desy tvtu	0
+冷冻蔬菜	irkb ixiv sypw suam	12
+麦类	htus qodm	25
+蜜饯类	irgq xfkg qodm	6
+米面类	qmm smm qodm	8
+蜜制品	irgq pcmd lllv	0
+免疫抗疲劳	xlwr mesb faej mbpb sxsl	0
+农牧渔类	xgym ptun nxvs qodm	0
+其他保健食品	uqq eoer elam ebag kss lllv	0
+其他茶叶	uqq eoer sram lgiv	0
+其他冲饮品	uqq eoer ilus xxqs lllv	0
+其他粗加工水产品	uqq eoer qjqm slvl pgg nss kgpl lllv	0
+其他方便食品	uqq eoer tff efjs kss lllv	0
+其他罐头食品	uqq eoer jsle iodr kss lllv	1
+其他酒类	uqq eoer npys qodm	24
+其他粮食	uqq eoer qkgg kss	0
+其他米面类	uqq eoer qmm smm qodm	0
+其他禽类	uqq eoer rtwn qodm	0
+其他肉类	uqq eoer crre qodm	0
+其他肉制品	uqq eoer crre pcmd lllv	0
+其他软饮料	uqq eoer xxqj xxqs qigi	1
+其他生鲜水果	uqq eoer pss xqyv nss jamr	0
+其他食品添加剂	uqq eoer kss lllv nfok slvl tkmd	1
+其他食用菌	uqq eoer kss syy swmh	0
+其他食用油	uqq eoer kss syy ndos	5
+其他蔬菜制品	uqq eoer sypw suam pcmd lllv	0
+其他糖类	uqq eoer qmbl qodm	3
+其他鲜活水产品	uqq eoer xqyv nlss nss kgpl lllv	0
+其他新鲜蔬菜	uqq eoer kadj xqyv sypw suam	1
+其他休闲食品	uqq eoer eamr tamm kss lllv	0
+肉干肉脯	crre ngg crre wnfy	0
+肉制品加工设备	crre pcmd lllv slvl pgg desy tvtu	0
+乳制品加工设备	ukei pcmd lllv slvl pgg desy tvtu	1
+深加工类	nxka slvl pgg qodm	0
+生鲜水果	pss xqyv nss jamr	23
+食品储运设备	kss lllv edhj inoc desy tvtu	0
+食品烘焙设备	kss lllv iska iklv desy tvtu	0
+食品饮料代理	kss lllv xxqs qigi ekir jvlw	0
+食品饮料加工	kss lllv xxqs qigi slvl pgg	1
+食品饮料项目合作	kss lllv xxqs qigi pvcb jmm rhh egub	0
+食用菌罐头	kss syy swmh jsle iodr	0
+蔬菜罐头	sypw suam jsle iodr	4
+水产罐头	nss kgpl jsle iodr	0
+水生菜类	nss pss suam qodm	0
+速冻面点	aloc ixiv smm ulib	0
+速溶茶	aloc nirl sram	3
+碳酸饮料	vuei pnkt xxqs qigi	439
+调味品加工设备	dwhl lfwv lllv slvl pgg desy tvtu	0
+鲜活水产品	xqyv nlss nss kgpl lllv	0
+蟹类	xsmq qodm	14
+休闲食品	eamr tamm kss lllv	102
+休闲食品加工设备	eamr tamm kss lllv slvl pgg desy tvtu	0
+腌制水产品	wodd pcmd nss kgpl lllv	0
+养肾	qoka ubwy	71
+野生菜类	vkvl pss suam qodm	0
+饮料加工设备	xxqs qigi slvl pgg desy tvtu	0
+营养饮品	sxll qoka xxqs lllv	2
+鱼干鱼丝	xvv ngg xvv kkfi	0
+竹笋类	gzz gbgp qodm	1
+安全仪器	icnm rjwe eksi llhl	0
+百分表	vjrh kmda hgys	1
+包装件试验机	wosb qhag epnr dkpg brfn aejm	0
+玻璃温度计	jbpw jtwn njum msfb dgiy	0
+测厚仪	ncmd vjkz eksi	4
+测力仪表	ncmd sll eksi hgys	0
+车用仪表	xjj syy eksi hgys	0
+冲击试验机	ilus awkk dkpg brfn aejm	0
+船用仪器仪表	uelv syy eksi llhl eksi hgys	0
+地上衡	hoet jvv cxri	0
+地震仪器	hoet cmcv eksi llhl	2
+电磁学计量标准器具	ddd vqnn nxkz dgiy jfvl ajsm iehr llhl jkaq	0
+电导仪器	ddd okcs eksi llhl	0
+电动单元组合仪表	ddd insl qjgi flwi kjqj rhh eksi hgys	0
+电工仪器仪表	ddd pgg eksi llhl eksi hgys	2
+电离辐射计量标准器具	ddd twcn xflv qkcs dgiy jfvl ajsm iehr llhl jkaq	0
+电流测量仪表	ddd nanw ncmd jfvl eksi hgys	0
+电能仪表	ddd nwnn eksi hgys	0
+电位差计	ddd eklr qpgy dgiy	0
+电压测量仪表	ddd vhkd ncmd jfvl eksi hgys	0
+电阻测量仪表	ddd yjqf ncmd jfvl eksi hgys	0
+吊秤	lujv mnqk	0
+定量秤	ifpi jfvl mnqk	0
+定硫仪	ifpi vanw eksi	0
+二手仪器仪表	irr fss eksi llhl eksi hgys	0
+纺织用仪器	ktfj klka syy eksi llhl	0
+非接触式温度计	uff fkcn xsqc kpgi njum msfb dgiy	0
+非金属材料试验机	uff tjj bglj akgp qigi dkpg brfn aejm	0
+腐蚀试验箱	mekr xqcs dkpg brfn gajm	0
+功率测量仪表	pslg anig ncmd jfvl eksi hgys	0
+工业计时器	pgg uee dgiy jkcr llhl	0
+工艺试验机	pgg syio dkpg brfn aejm	0
+光学计量标准器具	ilwv nxkz dgiy jfvl ajsm iehr llhl jkaq	0
+轨道衡	xrjj qqoc cxri	1
+恒温试验设备	rfjf njum dkpg brfn desy tvtu	0
+化工仪表	enbr pgg eksi hgys	1
+化学计量标准器具	enbr nxkz dgiy jfvl ajsm iehr llhl jkaq	0
+基地式仪表	uhtq hoet kpgi eksi hgys	0
+激光器件	ndtt ilwv llhl epnr	3
+计价秤	dgiy erka mnqk	0
+计量标准器具	dgiy jfvl ajsm iehr llhl jkaq	0
+机械量仪表	aejm akso jfvl eksi hgys	0
+集中控制装置	eamh lusv fipg pcmd qhag ugjq	0
+控制调节仪表	fipg pcmd dwhl sajo eksi hgys	0
+拉力试验机	fkls sll dkpg brfn aejm	0
+沥青试验仪器	nvsl hwys dkpg brfn eksi llhl	0
+力学计量标准器具	sll nxkz dgiy jfvl ajsm iehr llhl jkaq	0
+力与变形检测仪	sll hfik tboi fscp arfn ncmd eksi	0
+量热仪	jfvl frki eksi	1
+量仪	jfvl eksi	0
+流量变送器	nanw jfvl tboi qooc llhl	0
+流量仪表	nanw jfvl eksi hgys	1
+粘度计	qulv msfb dgiy	0
+扭转试验机	fbcs xiek dkpg brfn aejm	0
+配料秤	pojy qigi mnqk	0
+皮带秤	bpp sxuj mnqk	0
+疲劳试验机	mbpb sxsl dkpg brfn aejm	8
+频率测量仪表	pivc anig ncmd jfvl eksi hgys	0
+汽车试验设备	ngqs xjj dkpg brfn desy tvtu	0
+气动单元组合仪表	gqq insl qjgi flwi kjqj rhh eksi hgys	0
+气动量仪	gqq insl jfvl eksi	0
+其他电工仪器仪表	uqq eoer ddd pgg eksi llhl eksi hgys	0
+其他分析仪器	uqq eoer kmda adjm eksi llhl	0
+其他光学仪器	uqq eoer ilwv nxkz eksi llhl	1
+其他计量标准器具	uqq eoer dgiy jfvl ajsm iehr llhl jkaq	0
+其他机械量仪表	uqq eoer aejm akso jfvl eksi hgys	0
+其他量具	uqq eoer jfvl jkaq	0
+其他量仪	uqq eoer jfvl eksi	0
+其他流量仪表	uqq eoer nanw jfvl eksi hgys	0
+其他试验机	uqq eoer dkpg brfn aejm	0
+其他实验仪器装置	uqq eoer iiod brfn eksi llhl qhag ugjq	0
+其他未分类	uqq eoer fww kmda qodm	0
+其他压力仪表	uqq eoer vhkd sll eksi hgys	0
+其他仪器仪表配附件	uqq eoer eksi llhl eksi hgys pojy yekc epnr	0
+其他专用仪器仪表	uqq eoer iekd syy eksi llhl eksi hgys	0
+气象仪器	gqq xlts eksi llhl	1
+千分表	mqq kmda hgys	1
+钳型表	osir fsmh hgys	0
+强度试验机	blqc msfb dkpg brfn aejm	0
+热量计	frki jfvl dgiy	1
+热学计量标准器具	frki nxkz dgiy jfvl ajsm iehr llhl jkaq	0
+三坐标测量机	laa rrht ajsm ncmd jfvl aejm	3
+色差计	xobm qpgy dgiy	1
+时间频率计量标准器具	jkcr tjrm pivc anig dgiy jfvl ajsm iehr llhl jkaq	0
+实验仪器装置	iiod brfn eksi llhl qhag ugjq	0
+双金属温度计	bboo tjj bglj njum msfb dgiy	0
+水分计	nss kmda dgiy	0
+水文仪器	nss tee eksi llhl	0
+水质分析仪	nss dgcb kmda adjm eksi	0
+速度测量仪表	aloc msfb ncmd jfvl eksi hgys	0
+天平仪器	fodi nqkg eksi llhl	0
+通讯检测仪器	bsoc dygi arfn ncmd eksi llhl	0
+万能试验机	fwbi nwnn dkpg brfn aejm	0
+弯曲试验机	tbgi dqq dkpg brfn aejm	0
+温度变送器	njum msfb tboi qooc llhl	0
+温度校验仪表	njum msfb aaks brfn eksi hgys	0
+温度控制调节器	njum msfb fipg pcmd dwhl sajo llhl	0
+温度仪表	njum msfb eksi hgys	1
+无损检测仪器	ffoi flcb arfn ncmd eksi llhl	1
+物位仪表	pwcp eklr eksi hgys	1
+显示仪表	juer jss eksi hgys	3
+压力校验仪表	vhkd sll aaks brfn eksi hgys	0
+压力式温度计	vhkd sll kpgi njum msfb dgiy	0
+压力试验机	vhkd sll dkpg brfn aejm	0
+压力仪表	vhkd sll eksi hgys	0
+仪表盒	eksi hgys rumh	0
+仪表壳体	eksi hgys hxej eafi	0
+仪器仪表配附件	eksi llhl eksi hgys pojy yekc epnr	0
+仪用电源	eksi syy ddd nvdi	0
+圆度仪	wlcb msfb eksi	0
+造纸检测仪器	ploc kkxi arfn ncmd eksi llhl	0
+折射仪	fdjs qkcs eksi	1
+真空测量仪器	gjka ipgx ncmd jfvl eksi llhl	0
+专用仪器仪表	iekd syy eksi llhl eksi hgys	0
+浊度计	nqcs msfb dgiy	0
+自动化成套控制系统	qii insl enbr kyiw oucd fipg pcmd gosp kanw	0
+保龄球用品	elam prwb jfnk syy lllv	0
+蹦极用品	puww agkd syy lllv	0
+宾馆服务	idfk xibb wabo tslu	0
+宾馆酒店用品	idfk xibb npys mulv syy lllv	0
+裁判教练用具	gkag qamd hktu kxyk syy jkaq	0
+餐饮设备	uxbk xxqs desy tvtu	1
+场地铺设器材	hycp hoet onfj desy llhl akgp	0
+充气沙发	anwr gqq nigp wbkd	13
+宠物服装	ifgp pwcp wabo qhag	2
+宠物链圈	ifgp pwcp oxoc wqoa	0
+宠物清洁用品	ifgp pwcp nhwy nhlv syy lllv	0
+宠物食具	ifgp pwcp kss jkaq	0
+宠物玩具	ifgp pwcp jflw jkaq	13
+宠物窝	ifgp pwcp ilcr	3
+垂钓用品	msfi owkd syy lllv	0
+吹奏类乐器	lxqv ofod qodm kivm llhl	9
+打击类乐器	fjds awkk qodm kivm llhl	2
+大型游艺机	odd fsmh ntgk syio aejm	0
+电动滑板车	ddd insl nrgs adbo xjj	15
+钓鱼帽	owkd xvv ucij	0
+多功能鞋	xxxx pslg nwnn shht	0
+二手体育休闲设施	irr fss eafi anwy eamr tamm desy tgoe	0
+二手通用零部件	irr fss bsoc syy crkb klyf epnr	0
+飞行鞋	yiri cicc shht	1
+橄榄球帽	aylt augc jfnk ucij	0
+橄榄球用品	aylt augc jfnk syy lllv	0
+高尔夫练习器具	agg xivm off kxyk vxx llhl jkaq	0
+高尔夫球车	agg xivm off jfnk xjj	5
+高尔夫球袋	agg xivm off jfnk ekag	0
+高尔夫球钉	agg xivm off jfnk ojdj	0
+高尔夫球杆	agg xivm off jfnk angm	140
+高尔夫球帽	agg xivm off jfnk ucij	0
+高尔夫鞋	agg xivm off shht	0
+高尔夫用品	agg xivm off syy lllv	13
+高尔夫组合球具	agg xivm off kjqj rhh jfnk jkaq	0
+护踝	fhhs pjam	50
+护头	fhhs iodr	57
+户外运动服装	hhh xubx inoc insl wabo qhag	3
+滑板车配件	nrgs adbo xjj pojy epnr	0
+滑雪固定器	nrgs cbjv wjgw ifpi llhl	0
+滑雪靴	nrgs cbjv senb	4
+滑雪用品	nrgs cbjv syy lllv	4
+计时记分用具	dgiy jkcr dojy kmda syy jkaq	0
+极限运动用品	agkd yggf inoc insl syy lllv	0
+健腹器	ebag wgjt llhl	0
+键盘类乐器	obag uumo qodm kivm llhl	30
+健身路径	ebag qss ptlv cbpg	1
+脚踏滑板车	whna pnjr nrgs adbo xjj	0
+酒店茶几	npys mulv sram ejj	0
+酒店成套家具	npys mulv kyiw oucd itsm jkaq	0
+酒店床头柜	npys mulv mamg iodr ahbo	0
+酒店大堂用品	npys mulv odd ihts syy lllv	0
+酒店电视柜	npys mulv ddd jcjs ahbo	0
+酒店客房床	npys mulv itlv htfh mamg	0
+酒店客房用品	npys mulv itlv htfh syy lllv	1
+酒店沙发	npys mulv nigp wbkd	0
+酒店梳妆台	npys mulv aanw qcnq nlva	0
+酒店行李柜	npys mulv cicc akzm ahbo	0
+酒店椅	npys mulv aojl	0
+酒店桌	npys mulv ujam	0
+举重用品	nkak mvlq syy lllv	0
+空中运动用品	ipgx lusv inoc insl syy lllv	0
+库存体育运动产品	mxjg eukz eafi anwy inoc insl kgpl lllv	0
+库存娱乐休闲产品	mxjg eukz clfo kivm eamr tamm kgpl lllv	0
+拉弦类乐器	fkls bana qodm kivm llhl	3
+篮球用品	gugu jfnk syy lllv	0
+垒球用品	nnnh jfnk syy lllv	0
+练功鞋	kxyk pslg shht	0
+马术用具	bmm akdm syy jkaq	0
+排球用品	fufs jfnk syy lllv	0
+攀岩用品	assf uvss syy lllv	0
+漂流用品	npjs nanw syy lllv	0
+票务服务	pjsx tslu wabo tslu	2
+乒乓球用品	dfgp dfkd jfnk syy lllv	0
+汽动滑板车	ngqs insl nrgs adbo xjj	0
+棋牌桌	auqm ddgi ujam	5
+其他宠物用品	uqq eoer ifgp pwcp syy lllv	1
+其他高尔夫用品	uqq eoer agg xivm off syy lllv	0
+其他户外用品	uqq eoer hhh xubx syy lllv	0
+其他滑板车	uqq eoer nrgs adbo xjj	0
+其他极限运动用品	uqq eoer agkd yggf inoc insl syy lllv	0
+其他健身器材	uqq eoer ebag qss llhl akgp	19
+其他酒店家具	uqq eoer npys mulv itsm jkaq	0
+其他溜冰	uqq eoer nkvt insr	0
+其他棋牌	uqq eoer auqm ddgi	0
+其他烧烤用具	uqq eoer ixgl ihhk syy jkaq	0
+其他体育运动配套产品	uqq eoer eafi anwy inoc insl pojy oucd kgpl lllv	0
+其他休闲家具	uqq eoer eamr tamm itsm jkaq	0
+其他游艺设施	uqq eoer ntgk syio desy tgoe	0
+其他运动服装	uqq eoer inoc insl wabo qhag	0
+其他运动护具	uqq eoer inoc insl fhhs jkaq	0
+其他运动帽	uqq eoer inoc insl ucij	0
+其他运动鞋	uqq eoer inoc insl shht	0
+潜水用品	nooj nss syy lllv	0
+球裤	jfnk xmxj	27
+球类打气筒	jfnk qodm fjds gqq gcfl	0
+拳击器械	qofs awkk llhl akso	0
+赛车帽	iskc xjj ucij	0
+沙狐球用品	nigp hugq jfnk syy lllv	0
+沙滩席	nigp nbeh msfu	0
+烧烤叉	ixgl ihhk bkdo	1
+烧烤网	ixgl ihhk cssi	1
+烧烤用具	ixgl ihhk syy jkaq	1
+射箭用品	qkcs gqwm syy lllv	2
+室内健身服装	idzm crek ebag qss wabo qhag	0
+手球用品	fss jfnk syy lllv	0
+水上游艺设施	nss jvv ntgk syio desy tgoe	0
+水上运动用品	nss jvv inoc insl syy lllv	0
+水族器材	nss tgji llhl akgp	0
+台球用品	nlva jfnk syy lllv	0
+弹拨类乐器	bqjg fwbk qodm kivm llhl	8
+体操用品	eafi flla syy lllv	0
+体育运动产品代理	eafi anwy inoc insl kgpl lllv ekir jvlw	0
+体育运动产品加工	eafi anwy inoc insl kgpl lllv slvl pgg	0
+体育运动配套产品	eafi anwy inoc insl pojy oucd kgpl lllv	0
+体育运动项目合作	eafi anwy inoc insl pvcb jmm rhh egub	0
+田径用品	vtt cbpg syy lllv	0
+跳床	pwii mamg	3
+网球用品	cssi jfnk syy lllv	2
+网羽运动鞋	cssi vvxx inoc insl shht	0
+武术用品	fkpi akdm syy lllv	0
+戏剧用品	bkgo bjmd syy lllv	0
+休闲家具	eamr tamm itsm jkaq	3
+野营灯	vkvl sxll ijdh	0
+游戏棋	ntgk bkgo auqm	4
+游艺设施	ntgk syio desy tgoe	5
+娱乐休闲产品代理	clfo kivm eamr tamm kgpl lllv ekir jvlw	0
+娱乐休闲产品加工	clfo kivm eamr tamm kgpl lllv slvl pgg	0
+娱乐休闲项目合作	clfo kivm eamr tamm pvcb jmm rhh egub	0
+娱乐休闲用品	clfo kivm eamr tamm syy lllv	0
+羽毛球用品	vvxx mmm jfnk syy lllv	2
+乐器配件	kivm llhl pojy epnr	0
+运动测试仪器	inoc insl ncmd dkpg eksi llhl	0
+运动垫子	inoc insl frkh kzz	0
+运动服饰	inoc insl wabo xguj	27
+运动护具	inoc insl fhhs jkaq	12
+折叠床行军床	fdjs bbbj mamg cicc xxjm mamg	0
+中式武术服装	lusv kpgi fkpi akdm wabo qhag	0
+自行车帽	qii cicc xjj ucij	0
+组合滑梯	kjqj rhh nrgs aqbg	0
+组合健身器械	kjqj rhh ebag qss llhl akso	0
+组合烤具	kjqj rhh ihhk jkaq	0
+组合运动护具	kjqj rhh inoc insl fhhs jkaq	0
+足球用品	pzz jfnk syy lllv	1
+足浴设备	pzz nkrl desy tvtu	0
+补偿装置	xuby eiin qhag ugjq	1
+柴油发电机组	pnam ndos wbkd ddd aejm kjqj	5
+车用润滑油	xjj syy ntjw nrgs ndos	1
+灯用煤油	ijdh syy isia ndos	1
+电池组配件	ddd noes kjqj pojy epnr	0
+电源变压器	ddd nvdi tboi vhkd llhl	3
+电源柜	ddd nvdi ahbo	2
+发电机组零部件	wbkd ddd aejm kjqj crkb klyf epnr	0
+风力发电机组	esij sll wbkd ddd aejm kjqj	5
+风能设备	esij nwnn desy tvtu	2
+工业润滑油	pgg uee ntjw nrgs ndos	2
+恒压变压器	rfjf vhkd tboi vhkd llhl	0
+节电设备	sajo ddd desy tvtu	0
+节水设备	sajo nss desy tvtu	0
+节油设备	sajo ndos desy tvtu	0
+炼化设备	ixyk enbr desy tvtu	2
+脉冲变压器	wkns ilus tboi vhkd llhl	0
+煤制品	isia pcmd lllv	0
+能源产品代理	nwnn nvdi kgpl lllv ekir jvlw	0
+能源产品加工	nwnn nvdi kgpl lllv slvl pgg	0
+能源项目合作	nwnn nvdi pvcb jmm rhh egub	0
+耦合变压器	dkvv rhh tboi vhkd llhl	0
+配电屏	pojy ddd bqso	1
+配电器	pojy ddd llhl	0
+配电输电设备	pojy ddd xrfm ddd desy tvtu	0
+其他变压器	uqq eoer tboi vhkd llhl	0
+其他电池	uqq eoer ddd noes	0
+其他发电机	uqq eoer wbkd ddd aejm	0
+其他节能设备	uqq eoer sajo nwnn desy tvtu	0
+其他煤制品	uqq eoer isia pcmd lllv	0
+其他配电输电设备	uqq eoer pojy ddd xrfm ddd desy tvtu	0
+其他润滑油脂	uqq eoer ntjw nrgs ndos wnjr	0
+其他石油加工设备	uqq eoer vss ndos slvl pgg desy tvtu	0
+其他石油燃料	uqq eoer vss ndos iwhi qigi	0
+其他太阳能设备	uqq eoer okdd yjrf nwnn desy tvtu	0
+其他添加剂	uqq eoer nfok slvl tkmd	21
+其他原煤	uqq eoer vdiv isia	0
+汽油发电机组	ngqs ndos wbkd ddd aejm kjqj	0
+燃料油添加剂	iwhi qigi ndos nfok slvl tkmd	0
+燃煤发电机组	iwhi isia wbkd ddd aejm kjqj	2
+燃气发电机组	iwhi gqq wbkd ddd aejm kjqj	2
+燃气设备	iwhi gqq desy tvtu	0
+润滑油添加剂	ntjw nrgs ndos nfok slvl tkmd	1
+石油产品添加剂	vss ndos kgpl lllv nfok slvl tkmd	0
+石油和天然气	vss ndos mlvh fodi whib gqq	82
+石油加工设备	vss ndos slvl pgg desy tvtu	0
+石油蜡	vss ndos qsjr	0
+石油燃料	vss ndos iwhi qigi	2
+水力发电机组	nss sll wbkd ddd aejm kjqj	0
+太阳能发电机组	okdd yjrf nwnn wbkd ddd aejm kjqj	1
+太阳能设备	okdd yjrf nwnn desy tvtu	9
+网络变压器	cssi ktlv tboi vhkd llhl	1
+异步发电机	osos pivi wbkd ddd aejm	0
+音频变压器	kjrl pivc tboi vhkd llhl	0
+沼气设备	nmlv gqq desy tvtu	0
+自耦变压器	qii dkvv tboi vhkd llhl	1
+曝气设备	jjsn gqq desy tvtu	1
+滗水器	ngmm nss llhl	0
+超声波清洗设备	hmlv hbss nbps nhwy npwr desy tvtu	0
+除氧设备	yrfa gqyq desy tvtu	0
+道路清扫车	qqoc ptlv nhwy fbjs xjj	1
+电渗析设备	ddd nnoc adjm desy tvtu	0
+二手环保设备	irr fss jvuw elam desy tvtu	0
+反渗透设备	dboj nnoc mgoc desy tvtu	1
+芳香除臭化学品	stfo mjrh yrfa qhqi enbr nxkz lllv	0
+纺织废料	ktfj klka mwbk qigi	0
+废布	mwbk eujz	5
+废催化剂	mwbk eueh enbr tkmd	1
+废电子电器	mwbk ddd kzz ddd llhl	0
+废海绵	mwbk ngem kduj	0
+废化纤	mwbk enbr kmqj	0
+废料回收	mwbk qigi wlvw wtuj	15
+废麻	mwbk maa	0
+废毛绒	mwbk mmm kkez	0
+废尼龙	mwbk bnbs fgpo	0
+废气处理成套设备	mwbk gqq tubu jvlw kyiw oucd desy tvtu	0
+废气吸附装置	mwbk gqq lgkd yekc qhag ugjq	0
+风幕机	esij sjou aejm	0
+风叶	esij lgiv	71
+高纯水制取设备	agg kxwk nss pcmd lboe desy tvtu	0
+高压水流清洗机	agg vhkd nss nanw nhwy npwr aejm	0
+公共环卫设施	knaa skao jvuw afij desy tgoe	0
+供水设备	eska nss desy tvtu	7
+工业风扇	pgg uee esij hvvx	16
+工业吸尘设备	pgg uee lgkd ihtv desy tvtu	0
+工业噪声控制设备	pgg uee llla hbss fipg pcmd desy tvtu	0
+贵金属盐废料	ljcb tjj bglj huum mwbk qigi	0
+过滤材料	kocc nuri akgp qigi	8
+海水淡化设备	ngem nss niih enbr desy tvtu	5
+化工废料	enbr pgg mwbk qigi	3
+环保厕所	jvuw elam vcmd ddjh	0
+环保设备代理	jvuw elam desy tvtu ekir jvlw	0
+环保设备加工	jvuw elam desy tvtu slvl pgg	0
+环保项目合作	jvuw elam pvcb jmm rhh egub	0
+环保用品	jvuw elam syy lllv	1
+环卫垃圾桶	jvuw afij hklt hgkd absy	0
+家用净水器	itsm syy ixby nss llhl	8
+净水絮凝剂	ixby nss clos injp tkmd	0
+空气处理化学品	ipgx gqq tubu jvlw enbr nxkz lllv	0
+空气净化装置	ipgx gqq ixby enbr qhag ugjq	13
+垃圾处理机	hklt hgkd tubu jvlw aejm	7
+离子风机	twcn kzz esij aejm	0
+离子交换设备	twcn kzz aksi fxco desy tvtu	1
+滤板	nuri adbo	2
+滤片	nuri dpp	10
+滤油机	nuri ndos aejm	0
+美废	qody mwbk	2
+欧废	hsxq mwbk	0
+排风设备	fufs esij desy tvtu	1
+排风设备配件	fufs esij desy tvtu pojy epnr	0
+抛丸清理机	frsl rkdj nhwy jvlw aejm	0
+喷洒车	lgsc npxs xjj	1
+皮革废料	bpp sgg mwbk qigi	0
+汽车滤清器	ngqs xjj nuri nhwy llhl	0
+汽车消声器	ngqs xjj niwy hbss llhl	0
+气浮设备	gqq nukz desy tvtu	0
+其他纺织废料	uqq eoer ktfj klka mwbk qigi	0
+其他废纸	uqq eoer mwbk kkxi	0
+其他风机	uqq eoer esij aejm	0
+其他公共环卫设施	uqq eoer knaa skao jvuw afij desy tgoe	0
+其他过滤材料	uqq eoer kocc nuri akgp qigi	0
+其他过滤设备	uqq eoer kocc nuri desy tvtu	0
+其他化工废料	uqq eoer enbr pgg mwbk qigi	0
+其他空气处理化学品	uqq eoer ipgx gqq tubu jvlw enbr nxkz lllv	0
+其他空气净化装置	uqq eoer ipgx gqq ixby enbr qhag ugjq	0
+其他皮革废料	uqq eoer bpp sgg mwbk qigi	0
+其他清洗	uqq eoer nhwy npwr	0
+其他水处理化学品	uqq eoer nss tubu jvlw enbr nxkz lllv	0
+其他污水处理设备	uqq eoer nfhk nss tubu jvlw desy tvtu	0
+其他消音降噪设备	uqq eoer niwy kjrl ytak llla desy tvtu	0
+其他原水处理设备	uqq eoer vdiv nss tubu jvlw desy tvtu	0
+清理设备	nhwy jvlw desy tvtu	2
+人造皮革废料	ree ploc bpp sgg mwbk qigi	0
+日废	jrr mwbk	0
+软化水设备	xxqj enbr nss desy tvtu	0
+杀菌灭藻剂	sami swmh fihi snla tkmd	0
+生活饮用水处理设备	pss nlss xxqs syy nss tubu jvlw desy tvtu	0
+水处理化学品	nss tubu jvlw enbr nxkz lllv	0
+水杀菌消毒设备	nss sami swmh niwy hems desy tvtu	0
+酸雾净化器	pnkt ctsl ixby enbr llhl	0
+脱硫除尘设备	wqlw vanw yrfa ihtv desy tvtu	0
+尾气处理装置	bmms gqq tubu jvlw qhag ugjq	7
+污泥处理设备	nfhk nbnb tubu jvlw desy tvtu	0
+污水处理成套设备	nfhk nss tubu jvlw kyiw oucd desy tvtu	0
+污水处理设备	nfhk nss tubu jvlw desy tvtu	12
+消音降噪设备	niwy kjrl ytak llla desy tvtu	0
+压滤设备	vhkd nuri desy tvtu	0
+泳池水处理设备	nkns noes nss tubu jvlw desy tvtu	0
+油水分离设备	ndos nss kmda twcn desy tvtu	0
+油烟净化设备	ndos iwod ixby enbr desy tvtu	0
+原水处理设备	vdiv nss tubu jvlw desy tvtu	0
+杂质泵	ramj dgcb vnss	0
+真皮废料	gjka bpp mwbk qigi	0
+蒸汽清洗机	syni ngqs nhwy npwr aejm	1
+装修污染清除剂	qhag eutc nfhk nram nhwy yrfa tkmd	0
+安全绳	icnm rjwe kldd	127
+办公锁	skal knaa oicb	0
+板岩	adbo uvss	23
+报警器材及系统	fabo swlb llhl akgp gkdn gosp kanw	0
+杯架	avum slam	50
+铲土运输机械	okgp htt inoc xrfm aejm akso	0
+超市购物车	hmlv aujt cwna pwcp xjj	2
+厨卫设施	vflk afij desy tgoe	3
+窗轨	idtu xrjj	0
+窗锁	idtu oicb	1
+炊具挂盘	ixqh jkaq fhht uumo	0
+磁卡锁	vqnn jubv oicb	0
+瓷砖胶	ixrw viek waks	35
+地板料	hoet adbo qigi	0
+电梯及配件	ddd aqbg gkdn pojy epnr	0
+二手建材加工设备	irr fss bagy akgp slvl pgg desy tvtu	0
+法兰盘	nhna qirk uumo	5
+阀片	tekg dpp	11
+阀芯	tekg srio	19
+防潮材料	ytff ngjw akgp qigi	2
+防护耳塞耳罩	ytff fhhs lee iskh lee uujz	0
+防护面罩面具	ytff fhhs smm uujz smm jkaq	0
+防护鞋	ytff fhhs shht	0
+防护眼镜眼罩	ytff fhhs jggm okjw jggm uujz	0
+肥皂架	woby dxib slam	3
+复合窗	gjtu rhh idtu	0
+钢筋和预应力机械	ocsi gwsl mlvh kvcb mnsg sll aejm akso	0
+隔断与吊顶	yflu qedj hfik lujv jvcb	0
+格栅灯	atlv awwf ijdh	1
+工程机械配件	pgg mljw aejm akso pojy epnr	1
+工程与建筑机械	pgg mljw hfik bagy gpek aejm akso	0
+工地施工材料	pgg hoet tgoe pgg akgp qigi	0
+挂镜线	fhht okjw kfkg	2
+管道辅助材料	gibb qqoc xnfj jslq akgp qigi	0
+管件管材	gibb epnr gibb akgp	1
+焊接钢管	ijng fkcn ocsi gibb	2
+花洒及配件	senb npxs gkdn pojy epnr	0
+花洒软管	senb npxs xxqj gibb	2
+混凝土搅拌机械	njnn injp htt fnxc fqak aejm akso	0
+混水阀	njnn nss tekg	14
+机械门锁	aejm akso tmm oicb	1
+家具锁	itsm jkaq oicb	0
+建材机械及用具	bagy akgp aejm akso gkdn syy jkaq	0
+建材加工	bagy akgp slvl pgg	0
+建材类管材	bagy akgp qodm gibb akgp	0
+建材类管件	bagy akgp qodm gibb epnr	0
+建材生产加工机械	bagy akgp pss kgpl slvl pgg aejm akso	0
+监控器材及系统	ugum fipg llhl akgp gkdn gosp kanw	0
+建筑玻璃	bagy gpek jbpw jtwn	4
+建筑门窗及五金	bagy gpek tmm idtu gkdn fbwi tjj	0
+建筑配套设施及其他	bagy gpek pojy oucd desy tgoe gkdn uqq eoer	0
+建筑图纸	bagy gpek wtir kkxi	20
+建筑项目合作	bagy gpek pvcb jmm rhh egub	0
+建筑用粘合剂	bagy gpek syy qulv rhh tkmd	1
+建筑装潢工程承包	bagy gpek qhag nsdk pgg mljw ynla wosb	0
+匠作工具	hdjf egub pgg jkaq	0
+金属窗	tjj bglj idtu	0
+金属建材	tjj bglj bagy akgp	0
+金属胶	tjj bglj waks	0
+绝缘板	kxob kets adbo	0
+绝缘带	kxob kets sxuj	0
+绝缘垫片	kxob kets frkh dpp	0
+绝缘隔离柱	kxob kets yflu twcn akjw	0
+绝缘套管	kxob kets oucd gibb	0
+开门器	fsoi tmm llhl	1
+库存及相关服务	mxjg eukz gkdn ajmm qodk wabo tslu	0
+库存建材	mxjg eukz bagy akgp	0
+快开	rbre fsoi	46
+冷热水系统	irkb frki nss gosp kanw	0
+楼梯及配件	aqcn aqbg gkdn pojy epnr	0
+楼宇对讲设备	aqcn ifkc bkco dika desy tvtu	0
+楼宇设施	aqcn ifkc desy tgoe	0
+路面机械	ptlv smm aejm akso	0
+毛巾杆	mmm ujj angm	19
+门窗挂钩	tmm idtu fhht owna	0
+门夹	tmm oqkf	20
+门禁考勤器材及系统	tmm aajs hhkt sisl llhl akgp gkdn gosp kanw	0
+门碰	tmm vque	0
+门吸	tmm lgkd	27
+面盆及配件	smm kmum gkdn pojy epnr	0
+抹泥板	ffms nbnb adbo	0
+摩托车锁	mfsa fgxi xjj oicb	0
+木工胶	amm pgg waks	14
+木工铣刀	amm pgg opwr mdd	0
+木工油漆	amm pgg ndos narn	0
+幕墙胶	sjou hgql waks	0
+木质材料	amm dgcb akgp qigi	41
+木质片材	amm dgcb dpp akgp	0
+木质线材	amm dgcb kfkg akgp	0
+木质型材	amm dgcb fsmh akgp	0
+耐磨砖	skcr mvsa viek	3
+其他不动产	uqq eoer vuu insl kgpl	8
+其他厨房设施	uqq eoer vflk htfh desy tgoe	0
+其他窗	uqq eoer idtu	0
+其他地板	uqq eoer hoet adbo	0
+其他工程承包	uqq eoer pgg mljw ynla wosb	0
+其他工程与建筑机械	uqq eoer pgg mljw hfik bagy gpek aejm akso	0
+其他管道系统	uqq eoer gibb qqoc gosp kanw	0
+其他管件	uqq eoer gibb epnr	0
+其他建筑	uqq eoer bagy gpek	0
+其他建筑玻璃	uqq eoer bagy gpek jbpw jtwn	0
+其他建筑陶瓷	uqq eoer bagy gpek ywjf ixrw	0
+其他建筑涂料	uqq eoer bagy gpek nrfa qigi	0
+其他建筑用粘合剂	uqq eoer bagy gpek syy qulv rhh tkmd	0
+其他匠作工具	uqq eoer hdjf egub pgg jkaq	0
+其他绝缘材料	uqq eoer kxob kets akgp qigi	0
+其他楼宇设施	uqq eoer aqcn ifkc desy tgoe	0
+其他门	uqq eoer tmm	0
+其他门窗五金	uqq eoer tmm idtu fbwi tjj	0
+其他木质材料	uqq eoer amm dgcb akgp qigi	0
+其他石材石料	uqq eoer vss akgp vss qigi	0
+其他室内照明灯具	uqq eoer idzm crek jmli jwyr ijdh jkaq	0
+其他水暖五金	uqq eoer nss junb fbwi tjj	0
+其他锁具	uqq eoer oicb jkaq	0
+其他卫浴用五金件	uqq eoer afij nkrl syy fbwi tjj epnr	0
+其他装饰线板	uqq eoer qhag xguj kfkg adbo	0
+其他作业保护	uqq eoer egub uee elam fhhs	0
+墙纸胶	hgql kkxi waks	4
+燃气系统	iwhi gqq gosp kanw	1
+三角阀	laa xsym tekg	5
+上水系统	jvv nss gosp kanw	0
+深加工玻璃	nxka slvl pgg jbpw jtwn	0
+石材干挂胶	vss akgp ngg fhht waks	0
+石材加工	vss akgp slvl pgg	3
+石材石料	vss akgp vss qigi	0
+石材养护	vss akgp qoka fhhs	0
+室内涂料	idzm crek nrfa qigi	0
+室内照明灯具	idzm crek jmli jwyr ijdh jkaq	0
+室外涂料	idzm xubx nrfa qigi	0
+市政和环境卫生机械	aujt fptu mlvh jvuw hkjw afij pss aejm akso	0
+手工刨	fss pgg womd	1
+手纸架	fss kkxi slam	1
+水暖五金	nss junb fbwi tjj	0
+水嘴	nss lpns	0
+锁具配件	oicb jkaq pojy epnr	0
+陶瓷生产加工机械	ywjf ixrw pss kgpl slvl pgg aejm akso	0
+特种建材	phkc mlus bagy akgp	1
+筒灯	gcfl ijdh	156
+卫浴用五金件	afij nkrl syy fbwi tjj epnr	0
+污物桶	nfhk pwcp absy	2
+箱包锁	gajm wosb oicb	0
+信报箱	ebyr fabo gajm	0
+压实机械	vhkd iiod aejm akso	2
+檐口线脚	axvb lvv kfkg whna	0
+羊眼	qyy jggm	5
+营业房	sxll uee htfh	4
+油灰刀	ndos eihz mdd	2
+浴缸及配件	nkrl jpgf gkdn pojy epnr	0
+园林和高空作业机械	wflw aamm mlvh agg ipgx egub uee aejm akso	0
+原片玻璃	vdiv dpp jbpw jtwn	6
+砖瓦及砌块	viek rww gkdn vxmd hbre	0
+桩工机械	amht pgg aejm akso	1
+装饰建材代理	qhag xguj bagy akgp ekir jvlw	0
+装饰线板	qhag xguj kfkg adbo	0
+装修机械	qhag eutc aejm akso	0
+装载机械	qhag gkxj aejm akso	1
+座厕及配件	mrrh vcmd gkdn pojy epnr	0
+作业保护	egub uee elam fhhs	0
+保健品代理	elam ebag lllv ekir jvlw	0
+保健项目合作	elam ebag pvcb jmm rhh egub	0
+保健用品加工	elam ebag syy lllv slvl pgg	0
+畜用药	anvt syy skwk	0
+电子脉冲治疗仪	ddd kzz wkns ilus nnlv mkeb eksi	2
+动物原药材	insl pwcp vdiv skwk akgp	0
+儿科用药	wrr migi syy skwk	1
+二手医疗设备	irr fss hjif mkeb desy tvtu	0
+二手制药设备	irr fss pcmd skwk desy tvtu	0
+妇科用药	cbjn migi syy skwk	0
+骨及关节康复用品	rgg gkdn qodk sajo mbdg gjtu syy lllv	0
+骨伤科用药	rgg egsl migi syy skwk	0
+护创材料	fhhs ramd akgp qigi	0
+家用血糖仪	itsm syy gump qmbl eksi	8
+家用血压计	itsm syy gump vhkd dgiy	1
+减肥用品	ikfl woby syy lllv	0
+监护设备	ugum fhhs desy tvtu	6
+检验分析设备	arfn brfn kmda adjm desy tvtu	0
+矫正设备	jmka fpii desy tvtu	2
+介入性材料	rkae krr rpsx akgp qigi	0
+康复理疗设备	mbdg gjtu jvlw mkeb desy tvtu	0
+库存医药用品	mxjg eukz hjif skwk syy lllv	0
+矿物原药材	vmgs pwcp vdiv skwk akgp	0
+酶酵素制剂	pgem phkz hoss pcmd tkmd	0
+内科用药	crek migi syy skwk	3
+其他保健用品	uqq eoer elam ebag syy lllv	0
+其他生物制品	uqq eoer pss pwcp pcmd lllv	0
+其它未分类	uqq inbm fww kmda qodm	0
+其他医疗器具	uqq eoer hjif mkeb llhl jkaq	0
+其他医用材料	uqq eoer hjif syy akgp qigi	0
+其他制药设备	uqq eoer pcmd skwk desy tvtu	0
+其他中成药	uqq eoer lusv kyiw skwk	1
+气血循环机	gqq gump cdgj jvuw aejm	0
+人造器官及植入体	ree ploc llhl ibbo gkdn agjq krr eafi	0
+生物诊断试剂	pss pwcp drcp qedj dkpg tkmd	0
+视力保健用品	jcjs sll elam ebag syy lllv	0
+手术卫生用品	fss akdm afij pss syy lllv	0
+手术专用设备	fss akdm iekd syy desy tvtu	0
+睡眠保健用品	jmsf joxi elam ebag syy lllv	0
+通用医疗器具	bsoc syy hjif mkeb llhl jkaq	0
+外科用药	xubx migi syy skwk	0
+五官科用药	fbwi ibbo migi syy skwk	0
+消毒防腐药剂	niwy hems ytff mekr skwk tkmd	0
+消毒灭菌设备	niwy hems fihi swmh desy tvtu	1
+血压调节用品	gump vhkd dwhl sajo syy lllv	0
+药品包装机械	skwk lllv wosb qhag aejm akso	0
+药品加工	skwk lllv slvl pgg	0
+药用包装材料	skwk syy wosb qhag akgp qigi	0
+药用粉碎机械	skwk syy qkmd varg aejm akso	0
+一次性医用耗材	fii ixqr rpsx hjif syy dkmm akgp	0
+医护辅助设备	hjif fhhs xnfj jslq desy tvtu	0
+医疗保健服务	hjif mkeb elam ebag wabo tslu	19
+医疗器具	hjif mkeb llhl jkaq	7
+医疗器械代理	hjif mkeb llhl akso ekir jvlw	0
+医疗器械加工	hjif mkeb llhl akso slvl pgg	0
+医疗器械制造设备	hjif mkeb llhl akso pcmd ploc desy tvtu	0
+医药项目合作	hjif skwk pvcb jmm rhh egub	0
+医用材料	hjif syy akgp qigi	22
+医用车	hjif syy xjj	0
+医用器皿	hjif syy llhl umm	1
+饮片机械	xxqs dpp aejm akso	0
+原料药设备及机械	vdiv qigi skwk desy tvtu gkdn aejm akso	0
+诊察设备	drcp iwjs desy tvtu	0
+制剂机械	pcmd tkmd aejm akso	0
+治疗设备	nnlv mkeb desy tvtu	0
+植物提取物	agjq pwcp fjfp lboe pwcp	81
+植物原药材	agjq pwcp vdiv skwk akgp	0
+制药辅料	pcmd skwk xnfj qigi	0
+制药设备	pcmd skwk desy tvtu	6
+中医器械	lusv hjif llhl akso	0
+注射穿刺器械	nkjw qkcs ihax acmd llhl akso	0
+办公设备维修及安装	skal knaa desy tvtu kehj eutc gkdn icnm qhag	0
+保险服务	elam yrfn wabo tslu	0
+财务咨询	ckgp tslu ixlv dwjr	58
+餐饮娱乐加盟	uxbk xxqs clfo kivm slvl jwum	0
+仓储与配送	raje edhj hfik pojy qooc	3
+产权债权转让	kgpl abom ehcb abom xiek djvy	0
+超市加盟	hmlv aujt slvl jwum	0
+出版展	wwkc ddbo bsmc	0
+电器维修及安装	ddd llhl kehj eutc gkdn icnm qhag	0
+公关服务	knaa qodk wabo tslu	4
+公司注册服务	knaa yflv nkjw wwfi wabo tslu	2
+工艺品展	pgg syio lllv bsmc	0
+管理人员招聘	gibb jvlw ree lcbv fmlv ldhk	0
+广告发布	mgg plvn wbkd eujz	0
+国际陆运	wjkd yjsf yawk inoc	0
+国内空运	wjkd crek ipgx inoc	0
+国内陆运	wjkd crek yawk inoc	0
+国内水运	wjkd crek nss inoc	0
+环保展	jvuw elam bsmc	1
+会务及活动策划	rina tslu gkdn nlss insl gack kmdg	0
+技术人员招聘	fgbo akdm ree lcbv fmlv ldhk	1
+建筑及模型设计	bagy gpek gkdn asjo fsmh desy dgiy	0
+建筑展	bagy gpek bsmc	10
+教育培训加盟	hktu anwy hklv dlcy slvl jwum	3
+进出口代理	ikoc wwkc lvv ekir jvlw	1
+会计服务	rina dgiy wabo tslu	0
+美容健身加盟	qody irlv ebag qss slvl jwum	0
+农业展	xgym uee bsmc	2
+配件展	pojy epnr bsmc	0
+皮革展	bpp sgg bsmc	0
+其他创意设计	uqq eoer ramd kjri desy dgiy	1
+其他公关服务	uqq eoer knaa qodk wabo tslu	0
+其他广告服务	uqq eoer mgg plvn wabo tslu	0
+其他行业展会	uqq eoer cicc uee bsmc rina	0
+其他教育培训	uqq eoer hktu anwy hklv dlcy	0
+其他商务服务	uqq eoer aqcl tslu wabo tslu	1
+其他特许经营	uqq eoer phkc dggi kbpg sxll	0
+其他维修及安装	uqq eoer kehj eutc gkdn icnm qhag	0
+其他招聘	uqq eoer fmlv ldhk	0
+其他知识产权服务	uqq eoer jlvi dlka kgpl abom wabo tslu	0
+其他中介服务	uqq eoer lusv rkae wabo tslu	0
+其他咨询	uqq eoer ixlv dwjr	0
+其他租赁	uqq eoer mjqh emcb	1
+企业日常服务	rpie uee jrr iujs wabo tslu	0
+迁厂搬家	mocq vhh fues itsm	0
+清洗及保洁服务	nhwy npwr gkdn elam nhlv wabo tslu	0
+认证服务	drey dfpi wabo tslu	0
+商标注册申请	aqcl ajsm nkjw wwfi dss dhwy	70
+商旅服务	aqcl tggy wabo tslu	0
+设备展	desy tvtu bsmc	2
+摄影摄像服务	flbb jaic flbb exlt wabo tslu	0
+生产设备维修及安装	pss kgpl desy tvtu kehj eutc gkdn icnm qhag	0
+特种物流	phkc mlus pwcp nanw	0
+玩具展	jflw jkaq bsmc	16
+维修及安装服务	kehj eutc gkdn icnm qhag wabo tslu	0
+销售人员招聘	oiwy elvh ree lcbv fmlv ldhk	0
+信息展	ebyr qrii bsmc	1
+行政人员招聘	cicc fptu ree lcbv fmlv ldhk	0
+演出服务	nifk wwkc wabo tslu	0
+影视节目制作	jaic jcjs sajo jmm pcmd egub	4
+语言培训	dfbl byy hklv dlcy	0
+展会服务	bsmc rina wabo tslu	3
+展览设计制作	bsmc ugcj desy dgiy pcmd egub	0
+知识产权服务	jlvi dlka kgpl abom wabo tslu	49
+纸业展	kkxi uee bsmc	0
+中介服务加盟	lusv rkae wabo tslu slvl jwum	0
+专利版权申请	iekd mmdh ddbo abom dss dhwy	0
+专利版权转让	iekd mmdh ddbo abom xiek djvy	0
+资格考试培训	ixcb atlv hhkt dkpg hklv dlcy	2
+综合类展会	kijs rhh qodm bsmc rina	0
+租赁服务	mjqh emcb wabo tslu	53
+邦定加工	dyff ifpi slvl pgg	0
+杯灯	avum ijdh	1
+彩色灯泡	uacp xobm ijdh nwos	2
+草坪灯	sjzo hnqk ijdh	0
+插件加工	fmdi epnr slvl pgg	0
+充电手电筒	anwr ddd fss ddd gcfl	0
+触片	xsqc dpp	2
+道路照明灯	qqoc ptlv jmli jwyr ijdh	1
+灯具配附件	ijdh jkaq pojy yekc epnr	0
+灯柱灯杆	ijdh akjw ijdh angm	0
+电光源材料	ddd ilwv nvdi akgp qigi	1
+电子粉	ddd kzz qkmd	0
+电子加工	ddd kzz slvl pgg	0
+电子组装加工	ddd kzz kjqj qhag slvl pgg	0
+二手照明器材	irr fss jmli jwyr llhl akgp	0
+防爆灯具	ytff ijsn ijdh jkaq	0
+高杆灯	agg angm ijdh	0
+工矿灯具	pgg vmgs ijdh jkaq	0
+工艺装饰灯具	pgg syio qhag xguj ijdh jkaq	0
+广告灯具	mgg plvn ijdh jkaq	0
+光源器	ilwv nvdi llhl	0
+焊接加工	ijng fkcn slvl pgg	3
+航空障碍灯	uaej ipgx ykjz vjfk ijdh	0
+红外线灯泡	kpgj xubx kfkg ijdh nwos	2
+环型荧光灯管	jvuw fsmh sxih ilwv ijdh gibb	0
+机床灯具	aejm mamg ijdh jkaq	0
+检修灯	arfn eutc ijdh	0
+角灯	xsym ijdh	12
+交通警示灯	aksi bsoc swlb jss ijdh	1
+金卤灯	tjj uwsi ijdh	2
+聚光灯泡	lbei ilwv ijdh nwos	0
+库存照明器材	mxjg eukz jmli jwyr llhl akgp	0
+冷光片	irkb ilwv dpp	0
+冷阴极荧光灯	irkb ywyf agkd sxih ilwv ijdh	1
+两极电源插头	fcrr agkd ddd nvdi fmdi iodr	0
+两极电源插座	fcrr agkd ddd nvdi fmdi mrrh	0
+卤钨灯泡	uwsi omwj ijdh nwos	2
+螺旋型荧光灯管	qvos tgyp fsmh sxih ilwv ijdh gibb	0
+埋地灯	hvlt hoet ijdh	0
+霓虹灯管	cdwr qpgc ijdh gibb	2
+泡壳	nwos hxej	1
+普通手电筒	qujr bsoc fss ddd gcfl	1
+普通照明白炽灯	qujr bsoc jmli jwyr dbb ilka ijdh	1
+其他白炽灯	uqq eoer dbb ilka ijdh	0
+其他插头	uqq eoer fmdi iodr	0
+其他插座	uqq eoer fmdi mrrh	0
+其他车灯	uqq eoer xjj ijdh	0
+其他灯具配附件	uqq eoer ijdh jkaq pojy yekc epnr	0
+其他电光源材料	uqq eoer ddd ilwv nvdi akgp qigi	0
+其他电子加工	uqq eoer ddd kzz slvl pgg	0
+其他冷光源	uqq eoer irkb ilwv nvdi	0
+其他气体放电灯	uqq eoer gqq eafi ttuf ddd ijdh	0
+其他室外照明灯具	uqq eoer idzm xubx jmli jwyr ijdh jkaq	0
+其他手电筒	uqq eoer fss ddd gcfl	0
+其他指示灯具	uqq eoer fnjr jss ijdh jkaq	0
+其他专门用途灯具	uqq eoer iekd tmm syy rfao ijdh jkaq	0
+气体放电灯	gqq eafi ttuf ddd ijdh	5
+桥梁灯具	amka nmka ijdh jkaq	0
+三极电源插头	laa agkd ddd nvdi fmdi iodr	0
+三极电源插座	laa agkd ddd nvdi fmdi mrrh	0
+设备指示灯	desy tvtu fnjr jss ijdh	0
+摄影灯具	flbb jaic ijdh jkaq	0
+摄影灯泡	flbb jaic ijdh nwos	0
+视频插头	jcjs pivc fmdi iodr	0
+视频插座	jcjs pivc fmdi mrrh	0
+室外照明灯具	idzm xubx jmli jwyr ijdh jkaq	0
+水下灯具	nss jxx ijdh jkaq	0
+水下灯泡	nss jxx ijdh nwos	0
+隧道灯具	yqto qqoc ijdh jkaq	0
+太阳能手电筒	okdd yjrf nwnn fss ddd gcfl	0
+贴片加工	culv dpp slvl pgg	1
+微型灯泡	cfej fsmh ijdh nwos	0
+无电源手电筒	ffoi ddd nvdi fss ddd gcfl	0
+舞台灯具	gsfa nlva ijdh jkaq	0
+芯柱	srio akjw	2
+型荧光灯管	fsmh sxih ilwv ijdh gibb	0
+医疗灯具	hjif mkeb ijdh jkaq	0
+应急指示灯具	mnsg xbri fnjr jss ijdh jkaq	0
+运动场馆灯具	inoc insl hycp xibb ijdh jkaq	0
+照明配附件	jmli jwyr pojy yekc epnr	0
+照明器材代理	jmli jwyr llhl akgp ekir jvlw	0
+照明器材项目合作	jmli jwyr llhl akgp pvcb jmm rhh egub	0
+指示灯具	fnjr jss ijdh jkaq	0
+指示灯泡	fnjr jss ijdh nwos	0
+直型荧光灯管	gjqi fsmh sxih ilwv ijdh gibb	0
+转换插座	xiek fxco fmdi mrrh	3
+专门用途灯具	iekd tmm syy rfao ijdh jkaq	0
+装饰灯串	qhag xguj ijdh llus	0
+按摩鞋	ficn mfsa shht	2
+棒球运动手套	aoak jfnk inoc insl fss oucd	0
+保安帽	elam icnm ucij	1
+保暖鞋	elam junb shht	2
+布拖鞋	eujz fgoe shht	0
+布制工作手套	eujz pcmd pgg egub fss oucd	0
+裁断机	gkag qedj aejm	0
+长统袜	ncc kanw xfmy	7
+成品鞋	kyiw lllv shht	0
+成品鞋代理	kyiw lllv shht ekir jvlw	0
+成品鞋加工	kyiw lllv shht slvl pgg	0
+厨师帽	vflk qfuj ucij	9
+穿刺饰	ihax acmd xguj	0
+打钉机	fjds ojdj aejm	0
+袋鼠皮革	ekag dlsi bpp sgg	0
+涤丝提花领带	ntam kkfi fjfp senb rkbc sxuj	0
+涤丝印花领带	ntam kkfi kfaj senb rkbc sxuj	0
+电工作鞋	ddd pgg egub shht	0
+钉跟机	ojdj pggz aejm	0
+多功能擦地拖鞋	xxxx pslg nwnn fiwj hoet fgoe shht	0
+二手制鞋设备	irr fss pcmd shht desy tvtu	0
+儿童短袜	wrr kvll jflq xfmy	0
+儿童连裤袜	wrr kvll xocj xmxj xfmy	0
+儿童腰带	wrr kvll wpcn sxuj	0
+防尘帽	ytff ihtv ucij	1
+防静电工作鞋	ytff hwxy ddd pgg egub shht	0
+仿皮带	etfr bpp sxuj	0
+仿丝长巾	etfr kkfi ncc ujj	0
+仿丝大方巾	etfr kkfi odd tff ujj	0
+仿丝小方巾	etfr kkfi ivv tff ujj	0
+仿羊绒围巾	etfr qyy kkez wayi ujj	0
+服饰代理	wabo xguj ekir jvlw	0
+服饰加工	wabo xguj slvl pgg	0
+服饰手套	wabo xguj fss oucd	0
+服饰项目合作	wabo xguj pvcb jmm rhh egub	0
+钢包头工作鞋	ocsi wosb iodr pgg egub shht	0
+高尔夫运动手套	agg xivm off inoc insl fss oucd	0
+工艺鞋	pgg syio shht	0
+工作手套	pgg egub fss oucd	0
+鼓乐队帽	hgbo kivm yref ucij	0
+合成胶粘剂	rhh kyiw waks qulv tkmd	1
+后帮机	dflv dyuj aejm	0
+护士帽	fhhs hss ucij	5
+滑雪运动手套	nrgs cbjv inoc insl fss oucd	0
+混纺围巾	njnn ktfj wayi ujj	0
+挤水机	ftka nss aejm	0
+加脂剂	slvl wnjr tkmd	0
+减肥鞋	ikfl woby shht	0
+脚饰	whna xguj	0
+结帮机	khlv dyuj aejm	0
+浸灰剂	nbxb eihz tkmd	0
+金属腰带	tjj bglj wpcn sxuj	4
+浸水助剂	nbxb nss jslq tkmd	0
+浸酸剂	nbxb pnkt tkmd	0
+刻楦机	tmdh aiff aejm	0
+扣饰	flvs xguj	2
+库存服饰	mxjg eukz wabo xguj	1
+库存领带	mxjg eukz rkbc sxuj	0
+库存帽子	mxjg eukz ucij kzz	0
+库存手套	mxjg eukz fss oucd	0
+库存袜子	mxjg eukz xfmy kzz	0
+库存围巾	mxjg eukz wayi ujj	0
+库存鞋材	mxjg eukz shht akgp	0
+库存腰带	mxjg eukz wpcn sxuj	0
+烂花绒围巾	iqir senb kkez wayi ujj	0
+礼仪手套	jeis eksi fss oucd	0
+量革机	jfvl sgg aejm	0
+驴皮革	bhhm bpp sgg	0
+马皮革	bmm bpp sgg	0
+毛呢帽	mmm lbnb ucij	0
+毛绒拖鞋	mmm kkez fgoe shht	6
+帽子手套二件套	ucij kzz fss oucd irr epnr oucd	0
+帽子围巾二件套	ucij kzz wayi ujj irr epnr oucd	0
+帽子围巾手套三件套	ucij kzz wayi ujj fss oucd laa epnr oucd	0
+门童帽	tmm kvll ucij	0
+民族帽	oxis tgji ucij	0
+木拖鞋	amm fgoe shht	0
+耐酸碱鞋	skcr pnkt vkfl shht	0
+男包系列	vslt wosb gosp fxmd	0
+男棉袜	vslt aduj xfmy	0
+男式凉拖鞋	vslt kpgi iaiv fgoe shht	0
+男式凉鞋	vslt kpgi iaiv shht	0
+男式休闲布鞋	vslt kpgi eamr tamm eujz shht	0
+男式休闲仿皮鞋	vslt kpgi eamr tamm etfr bpp shht	0
+男式休闲皮鞋	vslt kpgi eamr tamm bpp shht	0
+男式正装仿皮鞋	vslt kpgi fpii qhag etfr bpp shht	0
+男式正装皮鞋	vslt kpgi fpii qhag bpp shht	0
+男丝袜	vslt kkfi xfmy	0
+男靴	vslt senb	3
+尼龙手套	bnbs fgpo fss oucd	1
+牛皮革	pnn bpp sgg	17
+女包系列	cnn wosb gosp fxmd	0
+女短丝袜	cnn jflq kkfi xfmy	0
+女棉袜	cnn aduj xfmy	0
+女式低靴	cnn kpgi ekxk senb	0
+女式高靴	cnn kpgi agg senb	0
+女式凉拖鞋	cnn kpgi iaiv fgoe shht	0
+女式凉鞋	cnn kpgi iaiv shht	1
+女式休闲布鞋	cnn kpgi eamr tamm eujz shht	0
+女式休闲仿皮鞋	cnn kpgi eamr tamm etfr bpp shht	0
+女式休闲皮鞋	cnn kpgi eamr tamm bpp shht	0
+女式正装仿皮鞋	cnn kpgi fpii qhag etfr bpp shht	0
+女式正装皮鞋	cnn kpgi fpii qhag bpp shht	0
+女式中靴	cnn kpgi lusv senb	0
+皮包头工作鞋	bpp wosb iodr pgg egub shht	0
+皮革服饰手套	bpp sgg wabo xguj fss oucd	0
+皮革化学品	bpp sgg enbr nxkz lllv	0
+皮革加工设备	bpp sgg slvl pgg desy tvtu	0
+皮拖鞋	bpp fgoe shht	0
+皮制工作手套	bpp pcmd pgg egub fss oucd	0
+片皮机	dpp bpp aejm	0
+剖层机	klmd bina aejm	0
+普通针织手套	qujr bsoc ogij klka fss oucd	0
+其他服饰手套	uqq eoer wabo xguj fss oucd	0
+其他功能鞋	uqq eoer pslg nwnn shht	0
+其他工作手套	uqq eoer pgg egub fss oucd	0
+其他工作鞋	uqq eoer pgg egub shht	0
+其他库存服饰	uqq eoer mxjg eukz wabo xguj	0
+其他类型功能鞋	uqq eoer qodm fsmh pslg nwnn shht	0
+其他凉鞋	uqq eoer iaiv shht	0
+其他领带	uqq eoer rkbc sxuj	0
+其他皮革	uqq eoer bpp sgg	0
+其他皮革化学品	uqq eoer bpp sgg enbr nxkz lllv	0
+其他皮革加工设备	uqq eoer bpp sgg slvl pgg desy tvtu	0
+其他生活帽	uqq eoer pss nlss ucij	0
+其他时尚配饰	uqq eoer jkcr iss pojy xguj	0
+其他时装帽	uqq eoer jkcr qhag ucij	0
+其他丝巾	uqq eoer kkfi ujj	0
+其他童鞋	uqq eoer kvll shht	0
+其他拖鞋	uqq eoer fgoe shht	0
+其他袜子	uqq eoer xfmy kzz	2
+其他围巾	uqq eoer wayi ujj	1
+其他围巾帽子手套套件	uqq eoer wayi ujj ucij kzz fss oucd oucd epnr	0
+其他鞋材化工	uqq eoer shht akgp enbr pgg	0
+其他鞋底	uqq eoer shht mkxk	0
+其他鞋辅件	uqq eoer shht xnfj epnr	0
+其他休闲鞋	uqq eoer eamr tamm shht	0
+其他靴子	uqq eoer senb kzz	0
+其他腰带	uqq eoer wpcn sxuj	0
+其他运动手套	uqq eoer inoc insl fss oucd	0
+其他正装鞋	uqq eoer fpii qhag shht	0
+其他制鞋机械	uqq eoer pcmd shht aejm akso	0
+其他职业帽	uqq eoer llka uee ucij	0
+前帮机	qwmd dyuj aejm	0
+乾祥	gjgy jqys	1
+乾祥服饰	gjgy jqys wabo xguj	0
+乾祥服饰旗舰店	gjgy jqys wabo xguj tguq ucjo mulv	0
+乔丹篮球鞋	mkay watb gugu jfnk shht	2
+晴纶围巾	jhwy krnb wayi ujj	0
+情侣手套	rhwy ellv fss oucd	0
+裘皮围巾	fnkg bpp wayi ujj	0
+全棉围巾	rjwe aduj wayi ujj	0
+人棉围巾	ree aduj wayi ujj	0
+绒帽	kkez ucij	8
+乳胶工作手套	ukei waks pgg egub fss oucd	0
+赛车手套	iskc xjj fss oucd	4
+三角丝巾	laa xsym kkfi ujj	0
+裳尚芊	iagy iss smqo	0
+生活帽	pss nlss ucij	0
+时尚配饰	jkcr iss pojy xguj	11
+时装帽	jkcr qhag ucij	0
+手饰	fss xguj	8
+首饰包装	qqik xguj wosb qhag	0
+丝绒手套	kkfi kkez fss oucd	0
+丝绒围巾	kkfi kkez wayi ujj	0
+丝袜裤	kkfi xfmy xmxj	0
+塑料拖鞋	qwwh qigi fgoe shht	18
+塑料腰带	qwwh qigi wpcn sxuj	0
+特种工作手套	phkc mlus pgg egub fss oucd	0
+童凉鞋	kvll iaiv shht	0
+童帽	kvll ucij	0
+童皮鞋	kvll bpp shht	1
+童拖鞋	kvll fgoe shht	0
+童靴	kvll senb	51
+童运动鞋	kvll inoc insl shht	0
+涂层工作手套	nrfa bina pgg egub fss oucd	0
+涂饰剂	nrfa xguj tkmd	0
+脱灰剂	wqlw eihz tkmd	0
+围巾帽子手套套件	wayi ujj ucij kzz fss oucd oucd epnr	0
+围巾手套二件套	wayi ujj fss oucd irr epnr oucd	0
+橡胶鞋底	axlt waks shht mkxk	14
+鞋材化工	shht akgp enbr pgg	0
+鞋材鞋件	shht akgp shht epnr	0
+鞋撑	shht fifs	7
+鞋成型机	shht kyiw fsmh aejm	0
+鞋辅件	shht xnfj epnr	0
+鞋花	shht senb	0
+鞋机配件	shht aejm pojy epnr	0
+鞋件	shht epnr	0
+鞋件代理	shht epnr ekir jvlw	0
+鞋件加工	shht epnr slvl pgg	0
+鞋蜡	shht qsjr	2
+鞋乳	shht ukei	0
+鞋眼机	shht jggm aejm	0
+修鞋设备	eutc shht desy tvtu	0
+雪纺围巾	cbjv ktfj wayi ujj	0
+压底机	vhkd mkxk aejm	0
+压合机	vhkd rhh aejm	0
+炎焱妖	iihh iiih cmyn	0
+炎焱妖服饰	iihh iiih cmyn wabo xguj	0
+羊毛围巾	qyy mmm wayi ujj	10
+羊皮革	qyy bpp sgg	0
+羊绒手套	qyy kkez fss oucd	0
+羊绒围巾	qyy kkez wayi ujj	9
+腰带配件	wpcn sxuj pojy epnr	0
+摇立绒手套	fujf kll kkez fss oucd	0
+鱼皮革	xvv bpp sgg	1
+运动手套	inoc insl fss oucd	4
+真皮带	gjka bpp sxuj	2
+真皮女靴	gjka bpp cnn senb	0
+真丝长巾	gjka kkfi ncc ujj	0
+真丝大方巾	gjka kkfi odd tff ujj	0
+真丝提花领带	gjka kkfi fjfp senb rkbc sxuj	0
+真丝小方巾	gjka kkfi ivv tff ujj	0
+真丝印花领带	gjka kkfi kfaj senb rkbc sxuj	0
+针织工作手套	ogij klka pgg egub fss oucd	0
+针织线帽	ogij klka kfkg ucij	0
+织布腰带	klka eujz wpcn sxuj	0
+制鞋机械	pcmd shht aejm akso	0
+制鞋设备	pcmd shht desy tvtu	0
+职业帽	llka uee ucij	0
+中统袜	lusv kanw xfmy	0
+自行车手套	qii cicc xjj fss oucd	0
+场上作业机械	hycp jvv egub uee aejm akso	0
+除草剂混剂	yrfa sjzo tkmd njnn tkmd	0
+动物毛鬃	insl pwcp mmm uijs	0
+动物提取物	insl pwcp fjfp lboe pwcp	0
+动物种苗	insl pwcp mlus svto	0
+二手农业机械	irr fss xgym uee aejm akso	0
+肥料加工设备	woby qigi slvl pgg desy tvtu	0
+工业用动植物油	pgg uee syy insl agjq pwcp ndos	0
+灌溉工具	nsle nbnw pgg jkaq	0
+含油子仁	rkyl ndos kzz eirr	0
+花草盆景	senb sjzo kmum jaiv	0
+花盆容器	senb kmum irlv llhl	0
+库存农产品	mxjg eukz xgym kgpl lllv	0
+粮食加工设备	qkgg kss slvl pgg desy tvtu	0
+林业机械	aamm uee aejm akso	0
+绿化苗木	kbns enbr svto amm	0
+棉麻毛初加工设备	aduj maa mmm xmdy slvl pgg desy tvtu	0
+农产品代理	xgym kgpl lllv ekir jvlw	0
+农副产品加工	xgym flvm kgpl lllv slvl pgg	2
+农机配件	xgym aejm pojy epnr	0
+农林牧渔项目合作	xgym aamm ptun nxvs pvcb jmm rhh egub	0
+农药制剂	xgym skwk pcmd tkmd	2
+农业实验设备	xgym uee iiod brfn desy tvtu	0
+农业用具	xgym uee syy jkaq	2
+农用工具	xgym syy pgg jkaq	4
+农作物种子	xgym egub pwcp mlus kzz	7
+排灌机械	fufs nsle aejm akso	1
+攀援植物	assf funb agjq pwcp	3
+其他含油子仁	uqq eoer rkyl ndos kzz eirr	0
+其他化肥	uqq eoer enbr woby	0
+其他花卉	uqq eoer senb gsoi	6
+其他坚果	uqq eoer ubht jamr	7
+其他绿化苗木	uqq eoer kbns enbr svto amm	0
+其他农药原药	uqq eoer xgym skwk vdiv skwk	0
+其他农药制剂	uqq eoer xgym skwk pcmd tkmd	0
+其他农业机械	uqq eoer xgym uee aejm akso	0
+其他农业用具	uqq eoer xgym uee syy jkaq	0
+其他牲畜	uqq eoer ppsn anvt	3
+其他生皮	uqq eoer pss bpp	0
+其他饲料	uqq eoer xyfl qigi	0
+其他饲料添加剂	uqq eoer xyfl qigi nfok slvl tkmd	0
+其他辛辣蔬菜	uqq eoer kxx kalv sypw suam	0
+其他园艺用具	uqq eoer wflw syio syy jkaq	0
+其他种子	uqq eoer mlus kzz	0
+球类植物	jfnk qodm agjq pwcp	0
+杀菌剂混剂	sami swmh tkmd njnn tkmd	0
+杀螨混剂	sami qsfr njnn tkmd	0
+生白果	pss dbb jamr	0
+生板栗	pss adbo pamx	10
+生瓜子	pss ugg kzz	1
+生核桃	pss athm awii	2
+生开心果	pss fsoi rii jamr	0
+生榛子	pss aomh kzz	1
+施肥机械	tgoe woby aejm akso	0
+室内观果植物	idzm crek bcjo jamr agjq pwcp	0
+室内观花植物	idzm crek bcjo senb agjq pwcp	0
+室内观叶植物	idzm crek bcjo lgiv agjq pwcp	3
+食用菌菌种	kss syy swmh swmh mlus	0
+食用油加工设备	kss syy ndos slvl pgg desy tvtu	0
+收获机械	wtuj shhq aejm akso	0
+树木盆景	abkc amm kmum jaiv	0
+饲料保藏剂	xyfl qigi elam skdh tkmd	0
+饲料加工设备	xyfl qigi slvl pgg desy tvtu	0
+特种养殖动物	phkc mlus qoka fxgj insl pwcp	0
+藤苇	swqn sayi	0
+土壤耕整机械	htt hasg dkik altp aejm akso	0
+屠宰及肉类初加工设备	bhjr ikxm gkdn crre qodm xmdy slvl pgg desy tvtu	0
+辛辣蔬菜	kxx kalv sypw suam	0
+养殖业机械	qoka fxgj uee aejm akso	0
+药物性添加剂	skwk pwcp rpsx nfok slvl tkmd	0
+一二年生草花	fii irr gakz pss sjzo senb	0
+营养性添加剂	sxll qoka rpsx nfok slvl tkmd	0
+渔业机械	nxvs uee aejm akso	1
+渔业用具	nxvs uee syy jkaq	0
+园林石工艺品	wflw aamm vss pgg syio lllv	0
+园艺护栏	wflw syio fhhs aqir	0
+园艺剪	wflw syio qwmm	3
+园艺用具	wflw syio syy jkaq	1
+栽培基质	gkam hklv uhtq dgcb	8
+植保机械	agjq elam aejm akso	0
+植物性饲料	agjq pwcp rpsx xyfl qigi	2
+种植机械	mlus agjq aejm akso	0
+竹类植物	gzz qodm agjq pwcp	2
+棕榈类植物	aijs atll qodm agjq pwcp	0
+安检探测器	icnm arfn fxka ncmd llhl	0
+安全防护产品项目合作	icnm rjwe ytff fhhs kgpl lllv pvcb jmm rhh egub	0
+安全检查设备	icnm rjwe arfn ajfi desy tvtu	0
+安全凸面镜	icnm rjwe ufuf smm okjw	0
+报警设备	fabo swlb desy tvtu	3
+窗磁	idtu vqnn	1
+道路减速设备	qqoc ptlv ikfl aloc desy tvtu	0
+电话报警设备	ddd dlsy fabo swlb desy tvtu	0
+二手安防设备	irr fss icnm ytff desy tvtu	0
+反窃听器材	dboj ixmd ldjv llhl akgp	0
+反偷拍	dboj erfm fdbs	4
+防暴器材	ytff jskn llhl akgp	0
+防护用品代理	ytff fhhs syy lllv ekir jvlw	0
+防护用品加工	ytff fhhs syy lllv slvl pgg	0
+防静电产品	ytff hwxy ddd kgpl lllv	0
+防静电工具	ytff hwxy ddd pgg jkaq	0
+防静电用品	ytff hwxy ddd syy lllv	0
+防雷避雷产品	ytff cvtv blko cvtv kgpl lllv	0
+防身用具	ytff qss syy jkaq	0
+防撞设施	ytff fkvl desy tgoe	0
+非可视对讲	uff jlvd jcjs bkco dika	0
+隔离栅	yflu twcn awwf	0
+个人报警器	ruse ree fabo swlb llhl	0
+公共广播系统	knaa skao mgg fgqv gosp kanw	0
+画面处理器	fvwk smm tubu jvlw llhl	0
+火警探测	ihh swlb fxka ncmd	0
+集成防盗报警系统	eamh kyiw ytff ixum fabo swlb gosp kanw	0
+集成监控系统	eamh kyiw ugum fipg gosp kanw	0
+记录设备	dojy bnsj desy tvtu	0
+监控器支架	ugum fipg llhl gboi slam	0
+监控摄像机	ugum fipg flbb exlt aejm	9
+监控主机	ugum fipg kjwd aejm	10
+交通安全标志	aksi bsoc icnm rjwe ajsm hris	0
+交通安全服装	aksi bsoc icnm rjwe wabo qhag	0
+交通安全设备	aksi bsoc icnm rjwe desy tvtu	0
+交通指挥设备	aksi bsoc fnjr fxxj desy tvtu	0
+救生器材	fnkt pss llhl akgp	0
+军需用品	xxjm csrv syy lllv	9
+库存安全防护产品	mxjg eukz icnm rjwe ytff fhhs kgpl lllv	0
+离子风棒	twcn kzz esij aoak	0
+离子风枪	twcn kzz esij araj	0
+门禁读卡器	tmm aajs dgyo jubv llhl	1
+门禁考勤系统	tmm aajs hhkt sisl gosp kanw	0
+门禁控制器	tmm aajs fipg pcmd llhl	1
+灭火器材	fihi ihh llhl akgp	2
+其他安全检查设备	uqq eoer icnm rjwe arfn ajfi desy tvtu	0
+其他防盗	uqq eoer ytff ixum	0
+其他防静电产品	uqq eoer ytff hwxy ddd kgpl lllv	0
+其他监控器材及系统	uqq eoer ugum fipg llhl akgp gkdn gosp kanw	0
+其他交通安全设备	uqq eoer aksi bsoc icnm rjwe desy tvtu	0
+其他楼宇对讲设备	uqq eoer aqcn ifkc bkco dika desy tvtu	0
+其他门禁考勤器材及系统	uqq eoer tmm aajs hhkt sisl llhl akgp gkdn gosp kanw	0
+其他消防设备	uqq eoer niwy ytff desy tvtu	0
+其他智能卡	uqq eoer jljr nwnn jubv	0
+球罩	jfnk uujz	1
+条码卡	tamu vbms jubv	0
+消防警示标志	niwy ytff swlb jss ajsm hris	0
+一卡通管理系统	fii jubv bsoc gibb jvlw gosp kanw	0
+指纹采集仪	fnjr ktej uamz eamh eksi	0
+自然灾害防护产品	qii whib iihm idlv ytff fhhs kgpl lllv	0
+豹纹面料	mwkd ktej smm qigi	0
+编结工艺品	khce khlv pgg syio lllv	0
+变色布	tboi xobm eujz	0
+冰袋布	insr ekag eujz	0
+朝阳格	gjwy yjrf atlv	0
+车用面料	xjj syy smm qigi	0
+绸类	kwhl qodm	0
+厨房用纺织品	vflk htfh syy ktfj klka lllv	0
+春秋丁	ojrd mihh jdd	0
+春亚纺	ojrd fuei ktfj	0
+刺绣面料	acmd kmgn smm qigi	0
+大豆纤维	odd flqk kmqj kehj	21
+大麻系列面料	odd maa gosp fxmd smm qigi	0
+地巾	hoet ujj	5
+涤美丽	ntam qody fcck	0
+涤丝纺	ntam kkfi ktfj	0
+滴塑布	naqj qwwh eujz	0
+涤塔夫	ntam hsrh off	1
+地毯面料	hoet miih smm qigi	0
+电热水袋布	ddd frki nss ekag eujz	0
+点塑布	ulib qwwh eujz	0
+缎类	kele qodm	0
+多款供选	xxxx hjxq eska pwoc	0
+二手纺织加工设备	irr fss ktfj klka slvl pgg desy tvtu	0
+二手皮革加工设备	irr fss bpp sgg slvl pgg desy tvtu	0
+仿动物毛皮	etfr insl pwcp mmm bpp	0
+防辐射面料	ytff xflv qkcs smm qigi	0
+防静电面料	ytff hwxy ddd smm qigi	0
+纺类	ktfj qodm	0
+仿皮面料	etfr bpp smm qigi	0
+纺纱加工	ktfj kigp slvl pgg	0
+防酸面料	ytff pnkt smm qigi	0
+纺织辅料	ktfj klka xnfj qigi	0
+纺织加工	ktfj klka slvl pgg	1
+纺织皮革相关项目合作	ktfj klka bpp sgg ajmm qodk pvcb jmm rhh egub	0
+纺织品加工	ktfj klka lllv slvl pgg	5
+纺织染整助剂	ktfj klka nram altp jslq tkmd	0
+纺织设备和器材	ktfj klka desy tvtu mlvh llhl akgp	0
+防紫外线面料	ytff pnos xubx kfkg smm qigi	0
+废料与库存	mwbk qigi hfik mxjg eukz	0
+非织造及工业用布	uff klka ploc gkdn pgg uee syy eujz	0
+高丝宝	agg kkfi ijkd	0
+功能纤维	pslg nwnn kmqj kehj	1
+功能性面料	pslg nwnn rpsx smm qigi	5
+工艺布料	pgg syio eujz qigi	0
+工装面料	pgg qhag smm qigi	0
+工作服面料	pgg egub wabo smm qigi	0
+绗缝加工	kcic ktdo slvl pgg	0
+绗缝面料	kcic ktdo smm qigi	0
+虎纹面料	uhh ktej smm qigi	0
+花色布	senb xobm eujz	0
+花色纱线	senb xobm kigp kfkg	0
+化纤类混纺	enbr kmqj qodm njnn ktfj	0
+化纤坯布	enbr kmqj hvfi eujz	0
+化纤系列纱线	enbr kmqj gosp fxmd kigp kfkg	0
+花瑶	senb jujf	2
+环保布	jvuw elam eujz	0
+黄麻系列面料	sdka maa gosp fxmd smm qigi	0
+混纺坯布	njnn ktfj hvfi eujz	0
+混纺系列纱线	njnn ktfj gosp fxmd kigp kfkg	0
+婚纱面料	ckxj kigp smm qigi	0
+麂皮绒	mejl bpp kkez	9
+佳绩布	ehht khcb eujz	0
+甲壳素纤维	vjj hxej hoss kmqj kehj	1
+剪花布	qwmm senb eujz	0
+剑麻系列面料	rfnm maa gosp fxmd smm qigi	0
+胶点布	waks ulib eujz	0
+交织类	aksi klka qodm	0
+交织类面料	aksi klka qodm smm qigi	0
+锦涤纺	oduj ntam ktfj	0
+锦类	oduj qodm	1
+锦棉绸	oduj aduj kwhl	0
+绢类	klwy qodm	0
+卡丹绒	jubv watb kkez	0
+库存纺织品	mxjg eukz ktfj klka lllv	0
+库存皮革及制品	mxjg eukz bpp sgg gkdn pcmd lllv	0
+烂花布	iqir senb eujz	0
+劳保面料	sxsl elam smm qigi	0
+粒点布	qklm ulib eujz	0
+丽新布	fcck kadj eujz	1
+凉液垫布	iaiv naek frkh eujz	0
+领带面料	rkbc sxuj smm qigi	0
+绫类	khkt qodm	0
+麻纺系列纱线	maa ktfj gosp fxmd kigp kfkg	0
+麻类系列面料	maa qodm gosp fxmd smm qigi	0
+毛纺系列面料	mmm ktfj gosp fxmd smm qigi	0
+毛纺系列纱线	mmm ktfj gosp fxmd kigp kfkg	0
+美佳布	qody ehht eujz	0
+美丽绸	qody fcck kwhl	0
+米通面料	qmm bsoc smm qigi	0
+棉类系列面料	aduj qodm gosp fxmd smm qigi	0
+棉麻混纺	aduj maa njnn ktfj	12
+棉毛混纺	aduj mmm njnn ktfj	0
+棉坯布	aduj hvfi eujz	1
+莫代尔纤维	sjod ekir xivm kmqj kehj	2
+磨毛布	mvsa mmm eujz	0
+纳米面料	kcre qmm smm qigi	0
+呢类系列	lbnb qodm gosp fxmd	0
+尼丝纺	bnbs kkfi ktfj	0
+牛奶纤维	pnn cgnn kmqj kehj	0
+皮革加工	bpp sgg slvl pgg	1
+皮革制品代理	bpp sgg pcmd lllv ekir jvlw	0
+漂白布	npjs dbb eujz	0
+平纹呢	nqkg ktej lbnb	0
+其他纺织辅料	uqq eoer ktfj klka xnfj qigi	0
+其他纺织加工	uqq eoer ktfj klka slvl pgg	0
+其他非织造及工业用布	uqq eoer uff klka ploc gkdn pgg uee syy eujz	0
+其他服装辅料	uqq eoer wabo qhag xnfj qigi	0
+其他合成革	uqq eoer rhh kyiw sgg	0
+其他化学纤维	uqq eoer enbr nxkz kmqj kehj	0
+其他混纺	uqq eoer njnn ktfj	0
+其他麻类系列面料	uqq eoer maa qodm gosp fxmd smm qigi	0
+其他毛纺系列面料	uqq eoer mmm ktfj gosp fxmd smm qigi	0
+其他毛巾	uqq eoer mmm ujj	1
+其他面料	uqq eoer smm qigi	0
+其他坯布	uqq eoer hvfi eujz	0
+其他人造革	uqq eoer ree ploc sgg	0
+其他纱线	uqq eoer kigp kfkg	0
+其他丝绸系列面料	uqq eoer kkfi kwhl gosp fxmd smm qigi	0
+其他毯子	uqq eoer miih kzz	0
+其他天然纺织原料	uqq eoer fodi whib ktfj klka vdiv qigi	0
+其他纬编	uqq eoer kayi khce	0
+青年布	hwys gakz eujz	2
+染整加工	nram altp slvl pgg	0
+色丁	xobm jdd	2
+沙滩巾	nigp nbeh ujj	0
+时装面料	jkcr qhag smm qigi	0
+手工编织加工	fss pgg khce klka slvl pgg	0
+手绘面料	fss krin smm qigi	0
+手套布	fss oucd eujz	0
+双色布	bboo xobm eujz	0
+水刺无纺布	nss acmd ffoi ktfj eujz	1
+水松胶	nss akna waks	0
+水洗绒	nss npwr kkez	0
+睡衣面料	jmsf agyt smm qigi	3
+丝绸系列面料	kkfi kwhl gosp fxmd smm qigi	0
+梭织布	ankt klka eujz	6
+塔丝隆	hsrh kkfi ytfp	0
+特斯林面料	phkc udjq aamm smm qigi	0
+天然纺织原料	fodi whib ktfj klka vdiv qigi	0
+天丝	fodi kkfi	40
+天丝面料	fodi kkfi smm qigi	7
+条花布	tamu senb eujz	0
+涂层布	nrfa bina eujz	0
+五枚缎	fbwi atum kele	0
+洗涤标	npwr ntam ajsm	0
+吸湿排汗面料	lgkd njue fufs nngs smm qigi	1
+箱包布	gajm wosb eujz	0
+箱包面料	gajm wosb smm qigi	0
+校服面料	aaks wabo smm qigi	0
+消光春亚纺	niwy ilwv ojrd fuei ktfj	0
+消光涤塔夫	niwy ilwv ntam hsrh off	0
+消光锦棉绸	niwy ilwv oduj aduj kwhl	0
+消光面料	niwy ilwv smm qigi	0
+消光尼丝纺	niwy ilwv bnbs kkfi ktfj	0
+消光塔丝隆	niwy ilwv hsrh kkfi ytfp	0
+新型功能性面料	kadj fsmh pslg nwnn rpsx smm qigi	0
+新型纤维	kadj fsmh kmqj kehj	1
+绣花加工	kmgn senb slvl pgg	0
+绣花面料	kmgn senb smm qigi	0
+休闲面料	eamr tamm smm qigi	0
+亚麻系列面料	fuei maa gosp fxmd smm qigi	0
+应墩布	mnsg hakt eujz	0
+泳装面料	nkns qhag smm qigi	0
+玉米纤维	jkdw qmm kmqj kehj	0
+雨衣布	cvv agyt eujz	1
+扎染布	feis nram eujz	1
+针刺无纺布	ogij acmd ffoi ktfj eujz	1
+真丝系列纱线	gjka kkfi gosp fxmd kigp kfkg	0
+珍珠纱	jrcp jpka kigp	0
+制服面料	pcmd wabo smm qigi	0
+止滑布	pii nrgs eujz	0
+植绒面料	agjq kkez smm qigi	2
+织造加工	klka ploc slvl pgg	0
+皱布	xbbp eujz	0
+绉类	kxbj qodm	0
+皱纹布	xbbp ktej eujz	0
+苎麻系列面料	sifi maa gosp fxmd smm qigi	0
+装饰用纺织品	qhag xguj syy ktfj klka lllv	0
+阻燃面料	yjqf iwhi smm qigi	6
+坐垫面料	rrht frkh smm qigi	1
+摆挂件饰品	fuhn fhht epnr xguj lllv	0
+办公挂摆饰	skal knaa fhht fuhn xguj	0
+宝石首饰	ijkd vss qqik xguj	1
+宝石玉石工艺品	ijkd vss jkdw vss pgg syio lllv	0
+编纺工艺品	khce ktfj pgg syio lllv	0
+编织工艺品	khce klka pgg syio lllv	0
+殡葬用品	fxik sfxs syy lllv	4
+铂金首饰	odbj tjj qqik xguj	29
+玻璃摆饰	jbpw jtwn fuhn xguj	0
+玻璃工艺品	jbpw jtwn pgg syio lllv	5
+博缘轩貔貅	gnkc kets xngj mdsn meam	0
+彩瓷工艺品	uacp ixrw pgg syio lllv	0
+彩陶工艺品	uacp ywjf pgg syio lllv	0
+草编工艺品	sjzo khce pgg syio lllv	0
+春节用品	ojrd sajo syy lllv	0
+纯银首饰	kxwk oggj qqik xguj	4
+刺绣工艺品	acmd kmgn pgg syio lllv	0
+大理石工艺品	odd jvlw vss pgg syio lllv	0
+雕刻工艺品	whle tmdh pgg syio lllv	3
+多功能匙扣	xxxx pslg nwnn jfpn flvs	0
+仿古工艺品	etfr jgg pgg syio lllv	0
+仿生仿真工艺品	etfr pss etfr gjka pgg syio lllv	0
+复活节用品	gjtu nlss sajo syy lllv	0
+钢艺品	ocsi syio lllv	0
+工艺画	pgg syio fvwk	0
+工艺蜡烛	pgg syio qsjr iqch	0
+工艺礼品代理	pgg syio jeis lllv ekir jvlw	0
+工艺礼品加工	pgg syio jeis lllv slvl pgg	0
+工艺礼品加工设备	pgg syio jeis lllv slvl pgg desy tvtu	0
+工艺礼品项目合作	pgg syio jeis lllv pvcb jmm rhh egub	0
+工艺伞	pgg syio rqgi	0
+工艺原料	pgg syio vdiv qigi	4
+工艺钟	pgg syio olus	0
+广告促销礼品	mgg plvn epzr oiwy jeis lllv	0
+鬼节用品	dgg sajo syy lllv	0
+航海模型	uaej ngem asjo fsmh	0
+合金艺品	rhh tjj syio lllv	0
+黑陶工艺品	ghh ywjf pgg syio lllv	0
+红陶工艺品	kpgj ywjf pgg syio lllv	0
+葫芦工艺品	sjwy shho pgg syio lllv	0
+花岗岩工艺品	senb ucsi uvss pgg syio lllv	0
+节庆用品	sajo modg syy lllv	0
+金属匙扣	tjj bglj jfpn flvs	0
+金属工艺品	tjj bglj pgg syio lllv	0
+金银珠宝首饰	tjj oggj jpka ijkd qqik xguj	0
+景泰蓝工艺品	jaiv onsd sugu pgg syio lllv	0
+卡通表	jubv bsoc hgys	1
+库存工艺礼品	mxjg eukz pgg syio jeis lllv	0
+框饰配件	ahjw xguj pojy epnr	0
+蜡烛及烛台	qsjr iqch gkdn iqch nlva	0
+蜡烛器皿及配件	qsjr iqch llhl umm gkdn pojy epnr	0
+柳编工艺品	akmm khce pgg syio lllv	0
+琉璃水晶玻璃工艺品	janw jtwn nss jjjr jbpw jtwn pgg syio lllv	0
+流苏工艺品	nanw sska pgg syio lllv	0
+铝艺品	ollv syio lllv	0
+民间工艺品	oxis tjrm pgg syio lllv	1
+木鱼石工艺品	amm xvv vss pgg syio lllv	0
+泥塑工艺品	nbnb qwwh pgg syio lllv	0
+皮质匙扣	bpp dgcb jfpn flvs	0
+汽车挂摆饰	ngqs xjj fhht fuhn xguj	0
+漆器工艺品	narn llhl pgg syio lllv	0
+其他摆挂件饰品	uqq eoer fuhn fhht epnr xguj lllv	0
+其他编纺工艺品	uqq eoer khce ktfj pgg syio lllv	0
+其他雕刻工艺品	uqq eoer whle tmdh pgg syio lllv	0
+其他节庆用品	uqq eoer sajo modg syy lllv	0
+其他金属工艺品	uqq eoer tjj bglj pgg syio lllv	0
+其他金银珠宝首饰	uqq eoer tjj oggj jpka ijkd qqik xguj	0
+其他蜡烛及烛台	uqq eoer qsjr iqch gkdn iqch nlva	0
+其他民间工艺品	uqq eoer oxis tjrm pgg syio lllv	0
+其他模型玩具	uqq eoer asjo fsmh jflw jkaq	0
+其他盆景	uqq eoer kmum jaiv	0
+其他石料工艺品	uqq eoer vss qigi pgg syio lllv	0
+其他手机饰品	uqq eoer fss aejm xguj lllv	0
+其他水晶工艺品	uqq eoer nss jjjr pgg syio lllv	0
+其他陶瓷工艺品	uqq eoer ywjf ixrw pgg syio lllv	0
+其他相框	uqq eoer ajmm ahjw	0
+其他钥匙扣	uqq eoer owyj jfpn flvs	0
+其他钟表	uqq eoer olus hgys	0
+其他字画	uqq eoer ikzm fvwk	0
+青瓷工艺品	hwys ixrw pgg syio lllv	0
+日用挂摆饰	jrr syy fhht fuhn xguj	0
+日用蜡烛	jrr syy qsjr iqch	0
+软陶工艺品	xxqj ywjf pgg syio lllv	0
+砂岩工艺品	vigp uvss pgg syio lllv	0
+闪光用品	trem ilwv syy lllv	0
+山水盆景	uss nss kmum jaiv	5
+绳带扣	kldd sxuj flvs	0
+石料工艺品	vss qigi pgg syio lllv	0
+饰品加工	xguj lllv slvl pgg	0
+手机保护膜	fss aejm elam fhhs wsjo	0
+手机挂件	fss aejm fhht epnr	10
+手机来电闪	fss aejm fqmi ddd trem	0
+手机饰品	fss aejm xguj lllv	0
+手机贴纸	fss aejm culv kkxi	2
+手机座	fss aejm mrrh	3
+树脂工艺品	abkc wnjr pgg syio lllv	0
+水晶摆饰	nss jjjr fuhn xguj	0
+水晶匙扣	nss jjjr jfpn flvs	0
+水晶工艺品	nss jjjr pgg syio lllv	0
+水晶内雕画	nss jjjr crek whle fvwk	0
+水晶器皿	nss jjjr llhl umm	2
+水晶首饰	nss jjjr qqik xguj	1
+塑料匙扣	qwwh qigi jfpn flvs	0
+陶瓷工艺品	ywjf ixrw pgg syio lllv	2
+藤编工艺品	swqn khce pgg syio lllv	0
+天然工艺品	fodi whib pgg syio lllv	0
+铁艺品	ogof syio lllv	0
+铜雕	ocfl whle	9
+铜艺品	ocfl syio lllv	0
+微型盆景	cfej fsmh kmum jaiv	0
+锡艺品	ojwc syio lllv	0
+熏香及熏香炉	mghq mjrh gkdn mghq mjrh ihhh	0
+烟花鞭炮	iwod senb sefs iwos	5
+玉石首饰	jkdw vss qqik xguj	0
+扎染工艺品	feis nram pgg syio lllv	0
+针钩工艺品	ogij owna pgg syio lllv	0
+纸制工艺品	kkxi pcmd pgg syio lllv	0
+钟表配件	olus hgys pojy epnr	0
+竹编工艺品	gzz khce pgg syio lllv	0
+竹木雕	gzz amm whle	0
+竹木工艺品	gzz amm pgg syio lllv	0
+装饰盒	qhag xguj rumh	2
+紫砂工艺品	pnos vigp pgg syio lllv	0
+宗教工艺品	ijsm hktu pgg syio lllv	0
+钻石首饰	oulv vss qqik xguj	11
+拨号器	fwbk lhkv llhl	0
+布线产品	eujz kfkg kgpl lllv	0
+插卡电话机	fmdi jubv ddd dlsy aejm	0
+触摸屏电话机	xsqc fsjo bqso ddd dlsy aejm	0
+电话管理器	ddd dlsy gibb jvlw llhl	0
+电话计费器	ddd dlsy dgiy bkcb llhl	0
+电话机配附件	ddd dlsy aejm pojy yekc epnr	0
+电缆接线盒	ddd kugc fkcn kfkg rumh	0
+电脑接口线	ddd wtwk fkcn lvv kfkg	0
+多功能电话机	xxxx pslg nwnn ddd dlsy aejm	0
+二手通信器材	irr fss bsoc ebyr llhl akgp	0
+二手通讯产品	irr fss bsoc dygi kgpl lllv	0
+复用设备	gjtu syy desy tvtu	0
+光发射机	ilwv wbkd qkcs aejm	0
+光接收机	ilwv fkcn wtuj aejm	0
+光缆接头盒	ilwv kugc fkcn iodr rumh	0
+光衰减器	ilwv afgy ikfl llhl	2
+光纤波分复用器	ilwv kmqj nbps kmda gjtu syy llhl	0
+光纤放大器	ilwv kmqj ttuf odd llhl	9
+光纤连接器	ilwv kmqj xocj fkcn llhl	0
+光纤跳线	ilwv kmqj pwii kfkg	7
+红外线适配器	kpgj xubx kfkg locs pojy llhl	0
+集团电话	eamh wkgp ddd dlsy	0
+接入设备	fkcn krr desy tvtu	34
+接续设备	fkcn kgyo desy tvtu	0
+卡备份器	jubv tvtu ekmd llhl	1
+可视电话机	jlvd jcjs ddd dlsy aejm	0
+库存通信器材	mxjg eukz bsoc ebyr llhl akgp	0
+库存通讯产品	mxjg eukz bsoc dygi kgpl lllv	0
+来电显示电话机	fqmi ddd juer jss ddd dlsy aejm	0
+来电显示器	fqmi ddd juer jss llhl	0
+理线架	jvlw kfkg slam	2
+录音电话机	bnsj kjrl ddd dlsy aejm	0
+迷你造型电话	qocm exiv ploc fsmh ddd dlsy	0
+普通电话机	qujr bsoc ddd dlsy aejm	1
+汽车天线	ngqs xjj fodi kfkg	0
+其他布线产品	uqq eoer eujz kfkg kgpl lllv	0
+其他传输	uqq eoer eiek xrfm	0
+其他电话机配附件	uqq eoer ddd dlsy aejm pojy yekc epnr	0
+其他电话卡	uqq eoer ddd dlsy jubv	0
+其他固定电话	uqq eoer wjgw ifpi ddd dlsy	0
+其他接续设备	uqq eoer fkcn kgyo desy tvtu	0
+其他频率元件	uqq eoer pivc anig flwi epnr	0
+其他天线	uqq eoer fodi kfkg	0
+其他通信线缆	uqq eoer bsoc ebyr kfkg kugc	0
+其他移动电话	uqq eoer mxxx insl ddd dlsy	0
+其他移动电话配附件	uqq eoer mxxx insl ddd dlsy pojy yekc epnr	0
+声讯系统	hbss dygi gosp kanw	0
+手机按键	fss aejm ficn obag	8
+手机充电器	fss aejm anwr ddd llhl	60
+手机读卡器	fss aejm dgyo jubv llhl	5
+手机耳机	fss aejm lee aejm	0
+手机连接器	fss aejm xocj fkcn llhl	1
+手机免提设备	fss aejm xlwr fjfp desy tvtu	0
+手机模型	fss aejm asjo fsmh	0
+手机双卡通	fss aejm bboo jubv bsoc	0
+手机天线	fss aejm fodi kfkg	13
+手机外壳	fss aejm xubx hxej	20
+手机显示屏	fss aejm juer jss bqso	9
+手机转接头	fss aejm xiek fkcn iodr	0
+收音机天线	wtuj kjrl aejm fodi kfkg	3
+跳线架	pwii kfkg slam	0
+通信器材代理	bsoc ebyr llhl akgp ekir jvlw	0
+通信天线	bsoc ebyr fodi kfkg	20
+通信线缆	bsoc ebyr kfkg kugc	2
+通讯产品代理	bsoc dygi kgpl lllv ekir jvlw	0
+通讯产品加工	bsoc dygi kgpl lllv slvl pgg	0
+通讯电缆	bsoc dygi ddd kugc	3
+通讯终端	bsoc dygi ktir kusr	7
+投币电话机	fess gujp ddd dlsy aejm	1
+网络测试设备	cssi ktlv ncmd dkpg desy tvtu	0
+网络电话机	cssi ktlv ddd dlsy aejm	0
+网络机柜	cssi ktlv aejm ahbo	5
+卫星移动电话	afij jpsr mxxx insl ddd dlsy	0
+无线固话	ffoi kfkg wjgw dlsy	0
+无线网络设备	ffoi kfkg cssi ktlv desy tvtu	3
+线扣	kfkg flvs	1
+信息面板	ebyr qrii smm adbo	16
+移动电话配附件	mxxx insl ddd dlsy pojy yekc epnr	0
+语音传真网关	dfbl kjrl eiek gjka cssi qodk	0
+中框	lusv ahjw	132
+半挂牵引车	qakk fhht oxpn busg xjj	5
+保温车	elam njum xjj	0
+边三轮摩托车	socl laa xrnb mfsa fgxi xjj	2
+仓储货架	raje edhj encb slam	1
+仓储笼	raje edhj gfgp	0
+船舶专用配件	uelv udbo iekd syy pojy epnr	0
+船用发动机配件	uelv syy wbkd insl aejm pojy epnr	0
+船用五金配件	uelv syy fbwi tjj pojy epnr	0
+登车桥	bflq xjj amka	0
+电动车电机	ddd insl xjj ddd aejm	8
+电动车控制器	ddd insl xjj fipg pcmd llhl	5
+堆高车	heht agg xjj	0
+二手船舶	irr fss uelv udbo	0
+二手交通工具	irr fss aksi bsoc pgg jkaq	0
+二手摩托车	irr fss mfsa fgxi xjj	6
+二手物流设备	irr fss pwcp nanw desy tvtu	0
+非机动车配件	uff aejm insl xjj pojy epnr	0
+飞机及配件	yiri aejm gkdn pojy epnr	0
+粉粒物料运输车	qkmd qklm pwcp qigi inoc xrfm xjj	0
+轨道交通设备器材	xrjj qqoc aksi bsoc desy tvtu llhl akgp	0
+航道设施	uaej qqoc desy tgoe	0
+护角	fhhs xsym	4
+混凝土搅拌车	njnn injp htt fnxc fqak xjj	5
+集装袋	eamh qhag ekag	0
+集装桶	eamh qhag absy	0
+集装整理设备	eamh qhag altp jvlw desy tvtu	0
+加油站设备	slvl ndos kulv desy tvtu	0
+交通工具代理	aksi bsoc pgg jkaq ekir jvlw	0
+交通工具项目合作	aksi bsoc pgg jkaq pvcb jmm rhh egub	0
+交通配套设施	aksi bsoc pojy oucd desy tgoe	0
+交通运输产品加工	aksi bsoc inoc xrfm kgpl lllv slvl pgg	0
+交通运输工具	aksi bsoc inoc xrfm pgg jkaq	14
+库存交通工具	mxjg eukz aksi bsoc pgg jkaq	0
+两轮摩托车	fcrr xrnb mfsa fgxi xjj	2
+旅居车	tggy bjgs xjj	11
+锚绳	osvt kldd	2
+其他仓储设备	uqq eoer raje edhj desy tvtu	0
+其他船舶专用配件	uqq eoer uelv udbo iekd syy pojy epnr	0
+其他二手交通工具	uqq eoer irr fss aksi bsoc pgg jkaq	0
+其他非机动车	uqq eoer uff aejm insl xjj	0
+其他非机动车配件	uqq eoer uff aejm insl xjj pojy epnr	0
+其他集装整理设备	uqq eoer eamh qhag altp jvlw desy tvtu	0
+其他类型专用汽车	uqq eoer qodm fsmh iekd syy ngqs xjj	0
+其他摩托车	uqq eoer mfsa fgxi xjj	0
+其他起重装卸设备	uqq eoer hojz mvlq qhag gfpa desy tvtu	0
+其他商用车	uqq eoer aqcl syy xjj	0
+其他通用输送设备	uqq eoer bsoc syy xrfm qooc desy tvtu	0
+其他物流辅助器材	uqq eoer pwcp nanw xnfj jslq llhl akgp	0
+其他运输搬运设备	uqq eoer inoc xrfm fues inoc desy tvtu	0
+其他专用汽车	uqq eoer iekd syy ngqs xjj	0
+起重装卸设备	hojz mvlq qhag gfpa desy tvtu	0
+轻便摩托车	xbpg efjs mfsa fgxi xjj	9
+调速转把	dwhl aloc xiek fobs	0
+停车场设备	eajd xjj hycp desy tvtu	2
+通用输送设备	bsoc syy xrfm qooc desy tvtu	0
+物流辅助器材	pwcp nanw xnfj jslq llhl akgp	0
+物流管理软件	pwcp nanw gibb jvlw xxqj epnr	2
+物流手推车	pwcp nanw fss fehs xjj	0
+物流台车	pwcp nanw nlva xjj	0
+液罐车	naek jsle xjj	0
+液化气运输车	naek enbr gqq inoc xrfm xjj	0
+运输搬运设备	inoc xrfm fues inoc desy tvtu	0
+闸把	tvjm fobs	1
+正三轮摩托车	fpii laa xrnb mfsa fgxi xjj	0
+办公用纸	skal knaa syy kkxi	3
+板纸	adbo kkxi	3
+包装用纸	wosb qhag syy kkxi	1
+杯纸	avum kkxi	1
+草浆	sjzo qxns	16
+抄纸助剂	figp kkxi jslq tkmd	0
+电容器纸	ddd irlv llhl kkxi	0
+二手造纸设备	irr fss ploc kkxi desy tvtu	0
+二手纸加工设备	irr fss kkxi slvl pgg desy tvtu	0
+防锈纸	ytff omgn kkxi	0
+废纸浆	mwbk kkxi qxns	2
+分纸机	kmda kkxi aejm	0
+工业用纸	pgg uee syy kkxi	0
+硅油纸	vhht ndos kkxi	21
+鸡皮纸	bmno bpp kkxi	0
+卷烟用纸	qoaj iwod syy kkxi	0
+绝缘纸	kxob kets kkxi	3
+淋膜纸	naam wsjo kkxi	0
+其他办公用纸	uqq eoer skal knaa syy kkxi	0
+其他包装用纸	uqq eoer wosb qhag syy kkxi	0
+其他工业用纸	uqq eoer pgg uee syy kkxi	0
+其他生活用纸	uqq eoer pss nlss syy kkxi	0
+其他用途纸	uqq eoer syy rfao kkxi	0
+其他造纸化学品	uqq eoer ploc kkxi enbr nxkz lllv	0
+其他纸加工机械	uqq eoer kkxi slvl pgg aejm akso	0
+其他纸浆	uqq eoer kkxi qxns	0
+生活用纸	pss nlss syy kkxi	25
+收银纸	wtuj oggj kkxi	0
+碳素纸	vuei hoss kkxi	0
+涂布剂	nrfa eujz tkmd	0
+涂布助剂	nrfa eujz jslq tkmd	0
+瓦楞原纸	rww autf vdiv kkxi	0
+造纸化学品	ploc kkxi enbr nxkz lllv	1
+造纸设备及配件	ploc kkxi desy tvtu gkdn pojy epnr	0
+造纸原料及助剂	ploc kkxi vdiv qigi gkdn jslq tkmd	0
+纸成型机械	kkxi kyiw fsmh aejm akso	0
+纸袋纸	kkxi ekag kkxi	3
+纸及纸品代理	kkxi gkdn kkxi lllv ekir jvlw	0
+纸及纸品项目合作	kkxi gkdn kkxi lllv pvcb jmm rhh egub	0
+纸加工	kkxi slvl pgg	0
+纸加工机械	kkxi slvl pgg aejm akso	0
+制浆助剂	pcmd qxns jslq tkmd	0
+纸类设备及服务	kkxi qodm desy tvtu gkdn wabo tslu	0
+纸品加工	kkxi lllv slvl pgg	1
+板弹簧	adbo bqjg gsdk	0
+抱箍	fwos gfhu	0
+扁嘴钳	hceh lpns osir	0
+剥线钳	bnmd kfkg osir	5
+布轮	eujz xrnb	1
+裁缝剪	gkag ktdo qwmm	0
+插齿刀	fmdi prwk mdd	0
+成型模	kyiw fsmh asjo	0
+齿轮刀具	prwk xrnb mdd jkaq	2
+齿轮加工	prwk xrnb slvl pgg	2
+冲压模	ilus vhkd asjo	1
+厨用刀	vflk syy mdd	2
+伺服阀	eyfl wabo tekg	1
+打孔钳	fjds keiz osir	0
+大力钳	odd sll osir	0
+单头呆扳手	qjgi iodr lamv fdbo fss	0
+刀带	mdd sxuj	0
+刀杆	mdd angm	11
+导套	okcs oucd	0
+电池钳	ddd noes osir	0
+电动扳手	ddd insl fdbo fss	2
+电动雕刻机	ddd insl whle tmdh aejm	0
+电动坡口机	ddd insl hbpt lvv aejm	0
+电动砂轮机	ddd insl vigp xrnb aejm	0
+电动套丝机	ddd insl oucd kkfi aejm	0
+电工刀	ddd pgg mdd	1
+电工钳	ddd pgg osir	2
+电焊钳	ddd ijng osir	0
+电剪刀	ddd qwmm mdd	0
+电缆钳	ddd kugc osir	0
+电子五金件	ddd kzz fbwi tjj epnr	0
+碟形弹簧	vsam fscp bqjg gsdk	0
+斗齿	igir prwk	1
+断线钳	qedj kfkg osir	0
+锻造模	oele ploc asjo	0
+多功能刀钳	xxxx pslg nwnn mdd osir	0
+多用扳手	xxxx syy fdbo fss	0
+多用螺丝刀	xxxx syy qvos kkfi mdd	0
+二手电动工具	irr fss ddd insl pgg jkaq	0
+防爆工具	ytff ijsn pgg jkaq	0
+非标零件加工	uff ajsm crkb epnr slvl pgg	0
+分度盘	kmda msfb uumo	0
+分度头	kmda msfb iodr	0
+粉末冶金模	qkmd fmm inlv tjj asjo	0
+钢锉	ocsi orrh	9
+钢镐	ocsi oagj	0
+钢号码	ocsi lhkv vbms	0
+钢锯架	ocsi objg slam	0
+钢丝轮	ocsi kkfi xrnb	1
+割炬	idlm ihbo	0
+工装夹具	pgg qhag oqkf jkaq	5
+钩形扳手	owna fscp fdbo fss	0
+管类加工	gibb qodm slvl pgg	0
+管螺纹丝锥	gibb qvos ktej kkfi oehj	0
+观赏刀具	bcjo icbs mdd jkaq	0
+管子扳手	gibb kzz fdbo fss	0
+管子割刀	gibb kzz idlm mdd	0
+光饰机	ilwv xguj aejm	0
+滚筒刷	nakg gcfl bumd	7
+海绵轮	ngem kduj xrnb	0
+海绵刷	ngem kduj bumd	4
+焊接材料与附件	ijng fkcn akgp qigi hfik yekc epnr	0
+焊炬	ijng ihbo	2
+胡桃钳	jwyg awii osir	0
+划线器	kmdg kfkg llhl	1
+回火防止器	wlvw ihh ytff pii llhl	0
+机床刀架	aejm mamg mdd slam	0
+机床垫铁	aejm mamg frkh ogof	0
+机床附件	aejm mamg yekc epnr	1
+机床护罩	aejm mamg fhhs uujz	0
+机床减震装置	aejm mamg ikfl cmcv qhag ugjq	0
+机床接杆	aejm mamg fkcn angm	0
+机床丝杆	aejm mamg kkfi angm	0
+机床用虎钳	aejm mamg syy uhh osir	0
+机床主轴	aejm mamg kjwd xdoj	1
+机械零部件加工	aejm akso crkb klyf epnr slvl pgg	0
+机械密封件	aejm akso irgu hhkc epnr	0
+机械五金件	aejm akso fbwi tjj epnr	0
+机用刀片	aejm syy mdd dpp	0
+机用锯片	aejm syy objg dpp	0
+机用锯条	aejm syy objg tamu	0
+家用剪	itsm syy qwmm	0
+剪切类气动工具	qwmm xmdi qodm gqq insl pgg jkaq	0
+建筑装饰五金	bagy gpek qhag xguj fbwi tjj	0
+铰板	oaks adbo	0
+角磨机	xsym mvsa aejm	21
+紧线钳	ubos kfkg osir	0
+锯锉	objg orrh	3
+卡簧钳	jubv gsdk osir	0
+卡圈	jubv wqoa	17
+孔加工	keiz slvl pgg	2
+库存五金	mxjg eukz fbwi tjj	0
+快速经济模具	rbre aloc kbpg ntka asjo jkaq	0
+拉刀	fkls mdd	4
+拉铆枪	fkls okmj araj	0
+拉丝模	fkls kkfi asjo	0
+烙铁咀	itlv ogof ljqv	0
+冷压接钳	irkb vhkd fkcn osir	0
+冷轧线钳	irkb xeij kfkg osir	0
+理发剪	jvlw wbkd qwmm	4
+鲤鱼钳	xvlv xvv osir	0
+螺纹刀具	qvos ktej mdd jkaq	0
+密封垫圈	irgu hhkc frkh wqoa	6
+密封垫片	irgu hhkc frkh dpp	4
+磨块	mvsa hbre	3
+磨抛光电动工具	mvsa frsl ilwv ddd insl pgg jkaq	0
+磨片	mvsa dpp	11
+木工锉	amm pgg orrh	1
+木工雕刻机	amm pgg whle tmdh aejm	0
+木工锯	amm pgg objg	1
+木工修边机	amm pgg eutc socl aejm	0
+模具标准件	asjo jkaq ajsm iehr epnr	0
+模具设备	asjo jkaq desy tvtu	0
+内四方扳手	crek wwrw tff fdbo fss	0
+扭力扳手	fbcs sll fdbo fss	9
+扭转弹簧	fbcs xiek bqjg gsdk	0
+抛光刷	frsl ilwv bumd	1
+喷涂工具	lgsc nrfa pgg jkaq	2
+片弹簧	dpp bqjg gsdk	0
+瓶阀	qsrw tekg	1
+普通螺纹丝锥	qujr bsoc qvos ktej kkfi oehj	0
+气动铲	gqq insl okgp	0
+气动接头	gqq insl fkcn iodr	0
+气割器材	gqq idlm llhl akgp	0
+其他扳手	uqq eoer fdbo fss	0
+其他锉	uqq eoer orrh	0
+其他刀	uqq eoer mdd	0
+其他刀具	uqq eoer mdd jkaq	0
+其他电子五金件	uqq eoer ddd kzz fbwi tjj epnr	0
+其他焊接材料与附件	uqq eoer ijng fkcn akgp qigi hfik yekc epnr	0
+其他机床附件	uqq eoer aejm mamg yekc epnr	0
+其他机械零部件加工	uqq eoer aejm akso crkb klyf epnr slvl pgg	0
+其他剪	uqq eoer qwmm	0
+其他紧固件	uqq eoer ubos wjgw epnr	0
+其他锯	uqq eoer objg	0
+其他类型钳工工具	uqq eoer qodm fsmh osir pgg pgg jkaq	0
+其他螺丝刀	uqq eoer qvos kkfi mdd	0
+其他密封件	uqq eoer irgu hhkc epnr	0
+其他磨具	uqq eoer mvsa jkaq	0
+其他磨料	uqq eoer mvsa qigi	1
+其他磨抛光电动工具	uqq eoer mvsa frsl ilwv ddd insl pgg jkaq	0
+其他农用工具	uqq eoer xgym syy pgg jkaq	0
+其他气动工具	uqq eoer gqq insl pgg jkaq	0
+其他气动元件	uqq eoer gqq insl flwi epnr	0
+其他气焊	uqq eoer gqq ijng	0
+其他钳工工具	uqq eoer osir pgg pgg jkaq	0
+其他钳子	uqq eoer osir kzz	0
+其他切削电动工具	uqq eoer xmdi iwmd ddd insl pgg jkaq	0
+其他刷	uqq eoer bumd	0
+其他丝锥	uqq eoer kkfi oehj	0
+其他弹簧	uqq eoer bqjg gsdk	0
+其他通用五金配件	uqq eoer bsoc syy fbwi tjj pojy epnr	0
+其他液压元件	uqq eoer naek vhkd flwi epnr	0
+其他轴承	uqq eoer xdoj ynla	0
+其他装配电动工具	uqq eoer qhag pojy ddd insl pgg jkaq	0
+气源处理器	gqq nvdi tubu jvlw llhl	0
+铅封钳	oelv hhkc osir	0
+壳体加工	hxej eafi slvl pgg	0
+切刀	xmdi mdd	192
+切割片	xmdi idlm dpp	0
+切削电动工具	xmdi iwmd ddd insl pgg jkaq	0
+曲线锯条	dqq kfkg objg tamu	0
+人造磨料	ree ploc mvsa qigi	0
+砂带	vigp sxuj	6
+砂带机	vigp sxuj aejm	4
+石材切割机	vss akgp xmdi idlm aejm	0
+十字扳手	gii ikzm fdbo fss	0
+十字螺丝刀	gii ikzm qvos kkfi mdd	15
+手动工具	fss insl pgg jkaq	10
+手用锯条	fss syy objg tamu	0
+数控刀具	qctu fipg mdd jkaq	2
+双头呆扳手	bboo iodr lamv fdbo fss	0
+水泵钳	nss vnss osir	0
+丝锥扳手	kkfi oehj fdbo fss	0
+丝锥板牙套装	kkfi oehj adbo haa oucd qhag	0
+台钻	nlva oulv	5
+镗刀	oiht mdd	0
+套筒扳手	oucd gcfl fdbo fss	3
+套装电动工具	oucd qhag ddd insl pgg jkaq	0
+剃齿刀	qbum prwk mdd	0
+天然磨料	fodi whib mvsa qigi	0
+铁皮剪	ogof bpp qwmm	0
+通用五金配件	bsoc syy fbwi tjj pojy epnr	0
+推力滚子轴承	fehs sll nakg kzz xdoj ynla	0
+推力球轴承	fehs sll jfnk xdoj ynla	0
+托辊	fgxi xjnn	0
+拖链	fgoe oxoc	1
+弯管器	tbgi gibb llhl	1
+弯嘴钳	tbgi lpns osir	0
+涡卷弹簧	nlcr qoaj bqjg gsdk	0
+五金工具代理	fbwi tjj pgg jkaq ekir jvlw	0
+五金工具加工	fbwi tjj pgg jkaq slvl pgg	0
+五金工具项目合作	fbwi tjj pgg jkaq pvcb jmm rhh egub	0
+五金配附件	fbwi tjj pojy yekc epnr	0
+橡胶模	axlt waks asjo	0
+向心滚子轴承	dxx rii nakg kzz xdoj ynla	0
+向心球轴承	dxx rii jfnk xdoj ynla	0
+斜嘴钳	rfag lpns osir	0
+型扳手	fsmh fdbo fss	1
+型材切割机	fsmh akgp xmdi idlm aejm	0
+鸭嘴钳	vmnj lpns osir	2
+页轮	vcbh xrnb	0
+页片	vcbh dpp	13
+液压管件	naek vhkd gibb epnr	0
+液压接头	naek vhkd fkcn iodr	0
+野营刀具	vkvl sxll mdd jkaq	0
+乙炔发生器	yii ibre wbkd pss llhl	1
+异形锉	osos fscp orrh	0
+一字螺丝刀	fii ikzm qvos kkfi mdd	8
+圆盘刷	wlcb uumo bumd	0
+圆嘴钳	wlcb lpns osir	0
+直线运动轴承	gjqi kfkg inoc insl xdoj ynla	0
+轴承附属件	xdoj ynla yekc bglj epnr	0
+轴承加工	xdoj ynla slvl pgg	0
+轴类加工	xdoj qodm slvl pgg	0
+铸造模	odkc ploc asjo	0
+抓钩	fuzs owna	76
+装配电动工具	qhag pojy ddd insl pgg jkaq	0
+装配类气动工具	qhag pojy qodm gqq insl pgg jkaq	0
+组合扳手	kjqj rhh fdbo fss	0
+组合工具	kjqj rhh pgg jkaq	0
+组合螺丝刀	kjqj rhh qvos kkfi mdd	0
+钻套	oulv oucd	17
+座钻	mrrh oulv	0
+伴热设备	eqak frki desy tvtu	0
+波段开关	nbps eles fsoi qodk	0
+触控产品	xsqc fipg kgpl lllv	0
+船型开关	uelv fsmh fsoi qodk	0
+伺服定位系统	eyfl wabo ifpi eklr gosp kanw	0
+倒顺开关	edmd lvcb fsoi qodk	1
+低压接触器	ekxk vhkd fkcn xsqc llhl	0
+低压开关柜	ekxk vhkd fsoi qodk ahbo	23
+低压控制器	ekxk vhkd fipg pcmd llhl	0
+低压熔断器	ekxk vhkd iirl qedj llhl	0
+电池充电器	ddd noes anwr ddd llhl	8
+电动车充电器	ddd insl xjj anwr ddd llhl	23
+电动车用电动机	ddd insl xjj syy ddd insl aejm	0
+电动工具开关	ddd insl pgg jkaq fsoi qodk	0
+电动工具用电动机	ddd insl pgg jkaq syy ddd insl aejm	0
+电动机保护器	ddd insl aejm elam fhhs llhl	1
+电工电气产品代理	ddd pgg ddd gqq kgpl lllv ekir jvlw	0
+电工电气产品加工	ddd pgg ddd gqq kgpl lllv slvl pgg	0
+电工电气项目合作	ddd pgg ddd gqq pvcb jmm rhh egub	0
+电工设备	ddd pgg desy tvtu	0
+电缆连接器	ddd kugc xocj fkcn llhl	0
+电脑连接器	ddd wtwk xocj fkcn llhl	0
+电气设备用电缆	ddd gqq desy tvtu syy ddd kugc	0
+电热带	ddd frki sxuj	0
+电热盘	ddd frki uumo	8
+电热片	ddd frki dpp	0
+电热圈	ddd frki wqoa	0
+电热设备	ddd frki desy tvtu	0
+电热线	ddd frki kfkg	1
+电源连接器	ddd nvdi xocj fkcn llhl	0
+电子工业用助剂	ddd kzz pgg uee syy jslq tkmd	0
+端子台	kusr kzz nlva	0
+二手电工电气产品	irr fss ddd pgg ddd gqq kgpl lllv	0
+发热盘	wbkd frki uumo	35
+发热芯	wbkd frki srio	0
+浮球开关	nukz jfnk fsoi qodk	0
+高压成套电器	agg vhkd kyiw oucd ddd llhl	0
+高压断路器	agg vhkd qedj ptlv llhl	6
+高压接触器	agg vhkd fkcn xsqc llhl	0
+高压开关柜	agg vhkd fsoi qodk ahbo	3
+高压熔断器	agg vhkd iirl qedj llhl	0
+工控系统及装备	pgg fipg gosp kanw gkdn qhag tvtu	0
+工业电气	pgg uee ddd gqq	1
+工业烤箱	pgg uee ihhk gajm	0
+光电开关	ilwv ddd fsoi qodk	0
+硅碳棒	vhht vuei aoak	0
+机械设备用电动机	aejm akso desy tvtu syy ddd insl aejm	0
+家电用电动机	itsm ddd syy ddd insl aejm	0
+接线座	fkcn kfkg mrrh	0
+矩形连接器	jhbo fscp xocj fkcn llhl	0
+绝缘导线	kxob kets okcs kfkg	11
+库存电工电气产品	mxjg eukz ddd pgg ddd gqq kgpl lllv	0
+流量开关	nanw jfvl fsoi qodk	1
+裸电线	xjam ddd kfkg	0
+钮子开关	obcj kzz fsoi qodk	0
+排母	fufs emm	0
+排针	fufs ogij	7
+汽车连接器	ngqs xjj xocj fkcn llhl	0
+起动器	hojz insl llhl	2
+其他充电器	uqq eoer anwr ddd llhl	0
+其他低压电器	uqq eoer ekxk vhkd ddd llhl	0
+其他电动机	uqq eoer ddd insl aejm	0
+其他电热设备	uqq eoer ddd frki desy tvtu	0
+其他电线	uqq eoer ddd kfkg	7
+其他高压电器	uqq eoer agg vhkd ddd llhl	0
+其他工控系统及装备	uqq eoer pgg fipg gosp kanw gkdn qhag tvtu	0
+其他开关	uqq eoer fsoi qodk	0
+其他连接器	uqq eoer xocj fkcn llhl	0
+墙壁开关	hgql blkh fsoi qodk	34
+熔锡炉	iirl ojwc ihhh	0
+射频同轴连接器	qkcs pivc cflv xdoj xocj fkcn llhl	0
+视频连接器	jcjs pivc xocj fkcn llhl	0
+实验电炉	iiod brfn ddd ihhh	0
+特殊电机	phkc fxpk ddd aejm	0
+调速开关	dwhl aloc fsoi qodk	0
+条形连接器	tamu fscp xocj fkcn llhl	0
+微型电动机	cfej fsmh ddd insl aejm	0
+压力开关	vhkd sll fsoi qodk	3
+印刷板连接器	kfaj bumd adbo xocj fkcn llhl	0
+应急充电器	mnsg xbri anwr ddd llhl	1
+圆形连接器	wlcb fscp xocj fkcn llhl	0
+振动盘	fmcs insl uumo	1
+主令电器	kjwd rkbo ddd llhl	0
+按摩用品	ficn mfsa syy lllv	1
+办公沙发	skal knaa nigp wbkd	2
+办公台	skal knaa nlva	1
+抱带	fwos sxuj	0
+保温壶	elam njum hxue	52
+保温容器	elam njum irlv llhl	1
+彩妆化学品	uacp qcnq enbr nxkz lllv	0
+餐具附件	uxbk jkaq yekc epnr	0
+餐厅家具	uxbk vjdh itsm jkaq	6
+厕所刷	vcmd ddjh bumd	1
+厨房清洁剂	vflk htfh nhwy nhlv tkmd	2
+除毛	yrfa mmm	26
+炊具配件	ixqh jkaq pojy epnr	0
+打火机及烟具	fjds ihh aejm gkdn iwod jkaq	0
+打火机配件	fjds ihh aejm pojy epnr	0
+地柜	hoet ahbo	185
+电灶具	ddd ihth jkaq	0
+定型水	ifpi fsmh nss	1
+儿童护肤品	wrr kvll fhhs wofy lllv	0
+儿童家具	wrr kvll itsm jkaq	98
+防蛀用品	ytff qkjw syy lllv	0
+缝纫编织	ktdo kmkd khce klka	0
+丰胸化学品	dff wwsw enbr nxkz lllv	0
+个人护理用具	ruse ree fhhs jvlw syy jkaq	0
+公共场所家具	knaa skao hycp ddjh itsm jkaq	0
+锅刷	olcr bumd	14
+护肤膏霜	fhhs wofy awyg cajm	0
+护肤乳液	fhhs wofy ukei naek	3
+会客椅	rina itlv aojl	0
+家具配件附件	itsm jkaq pojy epnr yekc epnr	0
+家居清洗用品	itsm bjgs nhwy npwr syy lllv	0
+家居用品代理	itsm bjgs syy lllv ekir jvlw	0
+家居用品加工	itsm bjgs syy lllv slvl pgg	0
+家居用品项目合作	itsm bjgs syy lllv pvcb jmm rhh egub	0
+家用玻璃制品	itsm syy jbpw jtwn pcmd lllv	0
+家用衡器	itsm syy cxri llhl	0
+家用金属制品	itsm syy tjj bglj pcmd lllv	0
+家用陶瓷	itsm syy ywjf ixrw	0
+家用竹	itsm syy gzz	0
+金属打火机	tjj bglj fjds ihh aejm	0
+揩布	fnnd eujz	0
+客厅茶几	itlv vjdh sram ejj	20
+口腔清爽剂	lvv wipg nhwy osss tkmd	0
+口腔用化学品	lvv wipg syy enbr nxkz lllv	0
+口腔用具	lvv wipg syy jkaq	0
+库存家居用品	mxjg eukz itsm bjgs syy lllv	0
+毛发用化学品	mmm wbkd syy enbr nxkz lllv	0
+美容材料及用具	qody irlv akgp qigi gkdn syy jkaq	0
+美容仪器	qody irlv eksi llhl	35
+门厅家具	tmm vjdh itsm jkaq	1
+内嵌式燃气灶具	crek usix kpgi iwhi gqq ihth jkaq	0
+尿垫	bnss frkh	16
+皮肤用化学品	bpp wofy syy enbr nxkz lllv	0
+瓶刷	qsrw bumd	0
+平台式燃气灶具	nqkg nlva kpgi iwhi gqq ihth jkaq	0
+其他办公家具	uqq eoer skal knaa itsm jkaq	1
+其他保温容器	uqq eoer elam njum irlv llhl	0
+其他彩妆化学品	uqq eoer uacp qcnq enbr nxkz lllv	0
+其他餐具	uqq eoer uxbk jkaq	1
+其他餐厅家具	uqq eoer uxbk vjdh itsm jkaq	0
+其他厨房用纺织品	uqq eoer vflk htfh syy ktfj klka lllv	0
+其他厨具	uqq eoer vflk jkaq	7
+其他床上用品	uqq eoer mamg jvv syy lllv	0
+其他炊具	uqq eoer ixqh jkaq	0
+其他打火机及烟具	uqq eoer fjds ihh aejm gkdn iwod jkaq	0
+其他儿童家具	uqq eoer wrr kvll itsm jkaq	0
+其他芳香除臭化学品	uqq eoer stfo mjrh yrfa qhqi enbr nxkz lllv	0
+其他个人护理用具	uqq eoer ruse ree fhhs jvlw syy jkaq	0
+其他家居清洗用品	uqq eoer itsm bjgs nhwy npwr syy lllv	0
+其他客厅家具	uqq eoer itlv vjdh itsm jkaq	0
+其他口腔用化学品	uqq eoer lvv wipg syy enbr nxkz lllv	0
+其他毛发用化学品	uqq eoer mmm wbkd syy enbr nxkz lllv	0
+其他门厅家具	uqq eoer tmm vjdh itsm jkaq	0
+其他皮肤用化学品	uqq eoer bpp wofy syy enbr nxkz lllv	0
+其他清洁用具	uqq eoer nhwy nhlv syy jkaq	0
+其他驱虫灭害化学品	uqq eoer bhsi qcc fihi idlv enbr nxkz lllv	0
+其他卧室家具	uqq eoer hubc idzm itsm jkaq	1
+其他箱包	uqq eoer gajm wosb	0
+其他学校家具	uqq eoer nxkz aaks itsm jkaq	0
+其他婴儿用品	uqq eoer cccn wrr syy lllv	0
+其他雨具	uqq eoer cvv jkaq	0
+其他灶具	uqq eoer ihth jkaq	0
+其他装饰用纺织品	uqq eoer qhag xguj syy ktfj klka lllv	0
+驱虫灭害化学品	bhsi qcc fihi idlv enbr nxkz lllv	0
+祛臭液	jhna qhqi naek	0
+驱蚊用品	bhsi qtec syy lllv	4
+驱蝇用品	bhsi qldd syy lllv	0
+日化用品	jrr enbr syy lllv	43
+乳房护理	ukei htfh fhhs jvlw	0
+伞附属品	rqgi yekc bglj lllv	0
+杀鼠用品	sami dlsi syy lllv	0
+杀蟑用品	sami qkjz syy lllv	0
+食堂餐桌椅	kss ihts uxbk ujam aojl	0
+视听柜	jcjs ldjv ahbo	1
+瘦身化学品	mdub qss enbr nxkz lllv	0
+书房家具	yyuk htfh itsm jkaq	4
+塑料打火机	qwwh qigi fjds ihh aejm	5
+烫发剂	nyci wbkd tkmd	8
+剃须膏	qbum cvcb awyg	89
+童椅	kvll aojl	3
+童桌	kvll ujam	0
+头发护理	iodr wbkd fhhs jvlw	35
+围兜	wayi dkbw	17
+卫生间清洁剂	afij pss tjrm nhwy nhlv tkmd	0
+卫浴用具	afij nkrl syy jkaq	4
+西餐刀叉	pxx uxbk mdd bkdo	4
+洗衣刷	npwr agyt bumd	0
+箱包配件	gajm wosb pojy epnr	0
+鞋套机	shht oucd aejm	3
+学生床	nxkz pss mamg	0
+学校家具	nxkz aaks itsm jkaq	0
+烟灰缸袋	iwod eihz jpgf ekag	0
+衣帽刷	agyt ucij bumd	0
+衣物柔顺剂	agyt pwcp kgam lvcb tkmd	4
+婴儿睡袋	cccn wrr jmsf ekag	14
+浴缸刷	nkrl jpgf bumd	0
+阅览室桌椅	tqlw ugcj idzm ujam aojl	0
+灶具配件	ihth jkaq pojy epnr	0
+指甲修护	fnjr vjj eutc fhhs	0
+职员椅	llka lcbv aojl	2
+组合产品	kjqj rhh kgpl lllv	0
+坐具套	rrht jkaq oucd	0
+安全相关软件	icnm rjwe ajmm qodk xxqj epnr	1
+编程开发软件	khce mljw fsoi wbkd xxqj epnr	2
+便携式碟机	efjs fegn kpgi vsam aejm	0
+财务管理软件	ckgp tslu gibb jvlw xxqj epnr	8
+插卡类	fmdi jubv qodm	0
+打印机耗材	fjds kfaj aejm dkmm akgp	7
+打印机配件	fjds kfaj aejm pojy epnr	0
+等离子显示器	ghkc twcn kzz juer jss llhl	1
+电脑产品代理	ddd wtwk kgpl lllv ekir jvlw	0
+电脑产品加工	ddd wtwk kgpl lllv slvl pgg	0
+电脑产品制造设备	ddd wtwk kgpl lllv pcmd ploc desy tvtu	0
+电脑读卡器	ddd wtwk dgyo jubv llhl	0
+电脑加密锁	ddd wtwk slvl irgu oicb	0
+电脑相关用品	ddd wtwk ajmm qodk syy lllv	0
+电脑项目合作	ddd wtwk pvcb jmm rhh egub	0
+电脑用品及外设	ddd wtwk syy lllv gkdn xubx desy	0
+电脑游戏周边产品	ddd wtwk ntgk bkgo whlv socl kgpl lllv	0
+二手电脑及配件	irr fss ddd wtwk gkdn pojy epnr	0
+二手电子加工设备	irr fss ddd kzz slvl pgg desy tvtu	0
+防辐用品	ytff xflv syy lllv	0
+工控电脑产品	pgg fipg ddd wtwk kgpl lllv	0
+光纤设备	ilwv kmqj desy tvtu	1
+轨迹球鼠标	xrjj toci jfnk dlsi ajsm	4
+行业专用软件	cicc uee iekd syy xxqj epnr	0
+绘图机	krin wtir aejm	0
+机械鼠标	aejm akso dlsi ajsm	5
+教育教学软件	hktu anwy hktu nxkz xxqj epnr	0
+客户管理软件	itlv hhh gibb jvlw xxqj epnr	7
+刻字机	tmdh ikzm aejm	0
+库存电脑产品	mxjg eukz ddd wtwk kgpl lllv	0
+墨盒水	ghth rumh nss	0
+其他插卡类	uqq eoer fmdi jubv qodm	0
+其他打印机	uqq eoer fjds kfaj aejm	0
+其他打印机耗材	uqq eoer fjds kfaj aejm dkmm akgp	0
+其他电脑相关用品	uqq eoer ddd wtwk ajmm qodk syy lllv	0
+其他工具软件	uqq eoer pgg jkaq xxqj epnr	0
+其他管理软件	uqq eoer gibb jvlw xxqj epnr	1
+其他光盘	uqq eoer ilwv uumo	0
+其他驱动器	uqq eoer bhsi insl llhl	0
+其他鼠标	uqq eoer dlsi ajsm	0
+其他网络设备	uqq eoer cssi ktlv desy tvtu	1
+其他显示器	uqq eoer juer jss llhl	0
+其他移动存储	uqq eoer mxxx insl eukz edhj	0
+企业管理软件	rpie uee gibb jvlw xxqj epnr	36
+热转印机	frki xiek kfaj aejm	0
+软件代理	xxqj epnr ekir jvlw	0
+视保屏	jcjs elam bqso	0
+视讯会议系统	jcjs dygi rina dksi gosp kanw	0
+数码录音笔	qctu vbms bnsj kjrl gmmz	2
+数码配件	qctu vbms pojy epnr	21
+数码摄像头	qctu vbms flbb exlt iodr	1
+条码设备	tamu vbms desy tvtu	0
+图文处理软件	wtir tee tubu jvlw xxqj epnr	0
+网络工具软件	cssi ktlv pgg jkaq xxqj epnr	0
+文件管理软件	tee epnr gibb jvlw xxqj epnr	11
+信息技术项目合作	ebyr qrii fgbo akdm pvcb jmm rhh egub	0
+游戏娱乐软件	ntgk bkgo clfo kivm xxqj epnr	0
+编辑控制器	khce xlle fipg pcmd llhl	0
+编辑制作设备	khce xlle pcmd egub desy tvtu	0
+充气模型	anwr gqq asjo fsmh	1
+冲印彩扩设备	ilus kfaj uacp fmgs desy tvtu	0
+出版项目合作	wwkc ddbo pvcb jmm rhh egub	0
+促销台	epzr oiwy nlva	0
+灯箱布	ijdh gajm eujz	6
+电影放映设备	ddd jaic ttuf jcod desy tvtu	1
+二手广电设备	irr fss mgg ddd desy tvtu	0
+放音设备	ttuf kjrl desy tvtu	3
+非线性编辑系统	uff kfkg rpsx khce xlle gosp kanw	3
+分配系统放大器	kmda pojy gosp kanw ttuf odd llhl	0
+分支器	kmda gboi llhl	1
+广播发射机	mgg fgqv wbkd qkcs aejm	0
+广电信号分配器	mgg ddd ebyr lhkv kmda pojy llhl	0
+广电信号混合器	mgg ddd ebyr lhkv njnn rhh llhl	0
+广电信号解调器	mgg ddd ebyr lhkv xsmp dwhl llhl	0
+广电信号滤波器	mgg ddd ebyr lhkv nuri nbps llhl	0
+广电信号调制器	mgg ddd ebyr lhkv dwhl pcmd llhl	0
+广告旗杆	mgg plvn tguq angm	0
+光学摄像机	ilwv nxkz flbb exlt aejm	1
+光学相机	ilwv nxkz ajmm aejm	8
+科学技术类	migi nxkz fgbo akdm qodm	3
+空白录像带	ipgx dbb bnsj exlt sxuj	2
+空白录音带	ipgx dbb bnsj kjrl sxuj	0
+库存图书	mxjg eukz wtir yyuk	1
+库存音像制品	mxjg eukz kjrl exlt pcmd lllv	0
+录音设备	bnsj kjrl desy tvtu	185
+频道转换器	pivc qqoc xiek fxco llhl	0
+其他编辑制作设备	uqq eoer khce xlle pcmd egub desy tvtu	0
+其他播出	uqq eoer fgqv wwkc	1
+其他广告	uqq eoer mgg plvn	0
+其他摄像器材	uqq eoer flbb exlt llhl akgp	0
+其他摄影器材	uqq eoer flbb jaic llhl akgp	0
+其他书籍	uqq eoer yyuk gdkj	0
+其他舞台设备	uqq eoer gsfa nlva desy tvtu	0
+其他无线微波设备	uqq eoer ffoi kfkg cfej nbps desy tvtu	0
+其他无线卫星设备	uqq eoer ffoi kfkg afij jpsr desy tvtu	0
+其他音像制品	uqq eoer kjrl exlt pcmd lllv	0
+其他有线光缆设备	uqq eoer ewyz kfkg ilwv kugc desy tvtu	0
+其他有线线缆设备	uqq eoer ewyz kfkg kfkg kugc desy tvtu	0
+其他专业录音	uqq eoer iekd uee bnsj kjrl	0
+前端设备	qwmd kusr desy tvtu	18
+社会科学类	jhts rina migi nxkz qodm	37
+摄录一体机	flbb bnsj fii eafi aejm	19
+摄像器材	flbb exlt llhl akgp	6
+摄影背景	flbb jaic qnwy jaiv	0
+生活时尚类	pss nlss jkcr iss qodm	0
+实时压缩系统	iiod jkcr vhkd kiej gosp kanw	0
+数字卫星接收机	qctu ikzm afij jpsr fkcn wtuj aejm	1
+特技机	phkc fgbo aejm	1
+特技切换台	phkc fgbo xmdi fxco nlva	0
+贴纸相机	culv kkxi ajmm aejm	3
+图书代理	wtir yyuk ekir jvlw	0
+卫星接收天线	afij jpsr fkcn wtuj fodi kfkg	1
+文学艺术类	tee nxkz syio akdm qodm	15
+舞台机械	gsfa nlva aejm akso	1
+舞台幕布	gsfa nlva sjou eujz	5
+舞台设备	gsfa nlva desy tvtu	10
+无线微波设备	ffoi kfkg cfej nbps desy tvtu	0
+无线卫星设备	ffoi kfkg afij jpsr desy tvtu	0
+学习教育类	nxkz vxx hktu anwy qodm	1
+音像制品代理	kjrl exlt pcmd lllv ekir jvlw	0
+音像制品加工	kjrl exlt pcmd lllv slvl pgg	0
+影视节目合作	jaic jcjs sajo jmm rhh egub	0
+有线光缆设备	ewyz kfkg ilwv kugc desy tvtu	0
+有线线缆设备	ewyz kfkg kfkg kugc desy tvtu	0
+展览器材	bsmc ugcj llhl akgp	0
+展览帐篷	bsmc ugcj uncj gtdo	0
+专业话筒	iekd uee dlsy gcfl	1
+专业录音	iekd uee bnsj kjrl	0
+包装产品代理	wosb qhag kgpl lllv ekir jvlw	0
+包装产品加工	wosb qhag kgpl lllv slvl pgg	0
+包装成型机械	wosb qhag kyiw fsmh aejm akso	0
+包装服务	wosb qhag wabo tslu	0
+包装检测设备	wosb qhag arfn ncmd desy tvtu	0
+包装胶带	wosb qhag waks sxuj	1
+包装生产线	wosb qhag pss kgpl kfkg	2
+包装相关设备	wosb qhag ajmm qodk desy tvtu	0
+包装项目合作	wosb qhag pvcb jmm rhh egub	0
+包装制品	wosb qhag pcmd lllv	0
+包装制品配附件	wosb qhag pcmd lllv pojy yekc epnr	0
+玻璃包装材料	jbpw jtwn wosb qhag akgp qigi	0
+玻璃包装制品	jbpw jtwn wosb qhag pcmd lllv	0
+不干胶标签	vuu ngg waks ajsm grfn	0
+布类包装材料	eujz qodm wosb qhag akgp qigi	0
+布料包装制品	eujz qigi wosb qhag pcmd lllv	0
+充填机械	anwr hgjk aejm akso	0
+多功能包装机	xxxx pslg nwnn wosb qhag aejm	0
+二手包装机械	irr fss wosb qhag aejm akso	0
+封口机械	hhkc lvv aejm akso	0
+复合包装材料	gjtu rhh wosb qhag akgp qigi	0
+复合材料包装制品	gjtu rhh akgp qigi wosb qhag pcmd lllv	0
+辅助包装材料	xnfj jslq wosb qhag akgp qigi	0
+辅助包装设备	xnfj jslq wosb qhag desy tvtu	0
+工业胶带	pgg uee waks sxuj	0
+灌装机械	nsle qhag aejm akso	0
+裹包机械	ajag wosb aejm akso	0
+集装机械	eamh qhag aejm akso	0
+金属包装材料	tjj bglj wosb qhag akgp qigi	0
+金属包装机械	tjj bglj wosb qhag aejm akso	0
+金属包装制品	tjj bglj wosb qhag pcmd lllv	0
+金属盖	tjj bglj qumy	6
+金属盒	tjj bglj rumh	20
+金属桶	tjj bglj absy	13
+金属托盘	tjj bglj fgxi uumo	1
+警示胶带	swlb jss waks sxuj	0
+捆扎机械	fwam feis aejm akso	0
+其他包装材料	uqq eoer wosb qhag akgp qigi	0
+其他包装成型机械	uqq eoer wosb qhag kyiw fsmh aejm akso	0
+其他包装相关设备	uqq eoer wosb qhag ajmm qodk desy tvtu	0
+其他标签	uqq eoer ajsm grfn	0
+其他玻璃包装制品	uqq eoer jbpw jtwn wosb qhag pcmd lllv	0
+其他胶带	uqq eoer waks sxuj	0
+其他金属包装制品	uqq eoer tjj bglj wosb qhag pcmd lllv	0
+其他托盘	uqq eoer fgxi uumo	0
+其他纸类包装制品	uqq eoer kkxi qodm wosb qhag pcmd lllv	0
+其他竹木包装制品	uqq eoer gzz amm wosb qhag pcmd lllv	0
+清洗机械	nhwy npwr aejm akso	0
+塑胶标签	qwwh waks ajsm grfn	0
+塑料包装材料	qwwh qigi wosb qhag akgp qigi	5
+塑料包装机械	qwwh qigi wosb qhag aejm akso	0
+贴标机械	culv ajsm aejm akso	0
+文具胶带	tee jkaq waks sxuj	0
+扎带	feis sxuj	48
+纸包装机械	kkxi wosb qhag aejm akso	0
+纸浆模塑	kkxi qxns asjo qwwh	1
+纸类包装制品	kkxi qodm wosb qhag pcmd lllv	0
+纸类标签	kkxi qodm ajsm grfn	0
+纸桶罐	kkxi absy jsle	0
+纸筒管	kkxi gcfl gibb	0
+竹木包装制品	gzz amm wosb qhag pcmd lllv	0
+氨基树脂	gicn uhtq abkc wnjr	0
+板式塔	adbo kpgi hsrh	0
+钡氧化物	ocbj gqyq enbr pwcp	0
+苯醌	safi pjnn	19
+玻璃机械	jbpw jtwn aejm akso	0
+玻璃加工	jbpw jtwn slvl pgg	0
+不饱和聚酯树脂	vuu xwos mlvh lbei pnjr abkc wnjr	0
+槽式反应器	acjr kpgi dboj mnsg llhl	0
+除沫器	yrfa nfms llhl	0
+储运容器	edhj inoc irlv llhl	0
+储运设备	edhj inoc desy tvtu	0
+传热设备	eiek frki desy tvtu	0
+传质设备	eiek dgcb desy tvtu	0
+萃取设备	sarg lboe desy tvtu	1
+带式干燥设备	sxuj kpgi ngg illa desy tvtu	0
+底阀	mkxk tekg	3
+蝶阀	qsam tekg	0
+二手化工设备	irr fss enbr pgg desy tvtu	0
+发酵提取设备	wbkd phkz fjfp lboe desy tvtu	0
+反应设备	dboj mnsg desy tvtu	0
+放料阀	ttuf qigi tekg	0
+沸腾干燥机	nbka wqob ngg illa aejm	0
+酚类	pkmd qodm	65
+分离设备	kmda twcn desy tvtu	2
+分凝器	kmda injp llhl	0
+分散机	kmda swtu aejm	0
+粉碎设备	qkmd varg desy tvtu	5
+分析试剂	kmda adjm dkpg tkmd	4
+砜类	vesi qodm	3
+呋喃树脂	lofv lgcg abkc wnjr	0
+钙氧化物	ojfe gqyq enbr pwcp	0
+隔膜阀	yflu wsjo tekg	0
+铬氧化物	otlv gqyq enbr pwcp	0
+工业淀粉	pgg uee nifp qkmd	0
+钴氧化物	ojgj gqyq enbr pwcp	1
+管式反应器	gibb kpgi dboj mnsg llhl	0
+硅氧化物	vhht gqyq enbr pwcp	1
+滚筒刮板干燥机	nakg gcfl lmds adbo ngg illa aejm	0
+化工产品加工	enbr pgg kgpl lllv slvl pgg	0
+化工成套设备	enbr pgg kyiw oucd desy tvtu	0
+化工成型设备	enbr pgg kyiw fsmh desy tvtu	0
+化工管道及配件	enbr pgg gibb qqoc gkdn pojy epnr	0
+化工设备	enbr pgg desy tvtu	14
+化工设备代理	enbr pgg desy tvtu ekir jvlw	0
+化工设备配件	enbr pgg desy tvtu pojy epnr	0
+化工实验设备	enbr pgg iiod brfn desy tvtu	0
+化工项目合作	enbr pgg pvcb jmm rhh egub	0
+化工原料代理	enbr pgg vdiv qigi ekir jvlw	0
+磺酸衍生物	vsdk pnkt cnic pss pwcp	0
+混流泵	njnn nanw vnss	0
+火工产品	ihh pgg kgpl lllv	1
+加料机	slvl qigi aejm	0
+角阀	xsym tekg	47
+脚踏阀	whna pnjr tekg	0
+结晶设备	khlv jjjr desy tvtu	0
+金属单质	tjj bglj qjgi dgcb	59
+腈类	whwy qodm	2
+聚氨酯树脂	lbei gicn pnjr abkc wnjr	2
+聚酰胺树脂	lbei ppwr wicn abkc wnjr	0
+均质设备	hwir dgcb desy tvtu	0
+氪气	gjwr gqq	14
+空心桨叶干燥机	ipgx rii qxam lgiv ngg illa aejm	0
+库存化工设备	mxjg eukz enbr pgg desy tvtu	0
+库存化工原料	mxjg eukz enbr pgg vdiv qigi	0
+醌类	pjnn qodm	16
+淋水装置	naam nss qhag ugjq	0
+磷氧化物	vqxa gqyq enbr pwcp	0
+流程泵	nanw mljw vnss	0
+流化床干燥设备	nanw enbr mamg ngg illa desy tvtu	0
+硫磺	vanw vsdk	471
+流量控制阀	nanw jfvl fipg pcmd tekg	1
+卤酸盐	uwsi pnkt huum	0
+铝氧化物	ollv gqyq enbr pwcp	1
+镁氧化物	oqod gqyq enbr pwcp	0
+锰氧化物	okum gqyq enbr pwcp	2
+醚类	pqoc qodm	18
+耐腐蚀泵	skcr mekr xqcs vnss	0
+萘醌	sojs pjnn	0
+氖气	ggnq gqq	29
+捏合机	fjht rhh aejm	0
+偶氮化合物	evvr giih enbr rhh pwcp	0
+盘式干燥机	uumo kpgi ngg illa aejm	0
+喷雾干燥机	lgsc ctsl ngg illa aejm	0
+屏蔽泵	bqso squt vnss	0
+瓶体	qsrw eafi	27
+普通玻璃	qujr bsoc jbpw jtwn	0
+气流干燥设备	gqq nanw ngg illa desy tvtu	0
+其他泵	uqq eoer vnss	0
+其他玻璃	uqq eoer jbpw jtwn	0
+其他储运设备	uqq eoer edhj inoc desy tvtu	0
+其他传热设备	uqq eoer eiek frki desy tvtu	0
+其他传质设备	uqq eoer eiek dgcb desy tvtu	0
+其他醇类	uqq eoer pakz qodm	0
+其他单质	uqq eoer qjgi dgcb	0
+其他阀门	uqq eoer tekg tmm	0
+其他反应设备	uqq eoer dboj mnsg desy tvtu	0
+其他分离设备	uqq eoer kmda twcn desy tvtu	0
+其他粉碎设备	uqq eoer qkmd varg desy tvtu	0
+其他干燥设备	uqq eoer ngg illa desy tvtu	0
+其他合成树脂	uqq eoer rhh kyiw abkc wnjr	0
+其他化学试剂	uqq eoer enbr nxkz dkpg tkmd	0
+其他混合设备	uqq eoer njnn rhh desy tvtu	0
+其他聚合物	uqq eoer lbei rhh pwcp	0
+其他醌类	uqq eoer pjnn qodm	0
+其他气体	uqq eoer gqq eafi	0
+其他实验室用品	uqq eoer iiod brfn idzm syy lllv	0
+其他输送设备	uqq eoer xrfm qooc desy tvtu	0
+其他羧酸衍生物	uqq eoer qnkt pnkt cnic pss pwcp	0
+其他碳水化合物	uqq eoer vuei nss enbr rhh pwcp	4
+其他烃类	uqq eoer ibpg qodm	0
+其他无机碱	uqq eoer ffoi aejm vkfl	0
+其他无机酸	uqq eoer ffoi aejm pnkt	0
+其他无机盐	uqq eoer ffoi aejm huum	0
+其他氧化物	uqq eoer gqyq enbr pwcp	3
+其他杂环化合物	uqq eoer ramj jvuw enbr rhh pwcp	0
+其他制冷设备	uqq eoer pcmd irkb desy tvtu	0
+铅氧化物	oelv gqyq enbr pwcp	0
+醛类	psrj qodm	97
+燃气阀	iwhi gqq tekg	3
+三元醇	laa flwi pakz	0
+砂磨机	vigp mvsa aejm	0
+生化试剂	pss enbr dkpg tkmd	5
+实验室用品	iiod brfn idzm syy lllv	1
+手动阀	fss insl tekg	0
+疏水阀	ypaw nss tekg	0
+羧酸盐	qnkt pnkt huum	3
+羧酸衍生物	qnkt pnkt cnic pss pwcp	5
+塔式反应器	hsrh kpgi dboj mnsg llhl	0
+钛氧化物	ookd gqyq enbr pwcp	0
+陶瓷加工	ywjf ixrw slvl pgg	0
+锑氧化物	oqbg gqyq enbr pwcp	0
+填料塔	hgjk qigi hsrh	0
+铁氧化物	ogof gqyq enbr pwcp	16
+铜氧化物	ocfl gqyq enbr pwcp	44
+通用无机试剂	bsoc syy ffoi aejm dkpg tkmd	0
+通用有机试剂	bsoc syy ewyz aejm dkpg tkmd	0
+往复泵	ckjw gjtu vnss	0
+微波干燥设备	cfej nbps ngg illa desy tvtu	0
+涡流泵	nlcr nanw vnss	0
+无机化工原料	ffoi aejm enbr pgg vdiv qigi	0
+无机碱	ffoi aejm vkfl	0
+钨酸	omwj pnkt	4
+硒氧化物	vpxs gqyq enbr pwcp	0
+酰卤	ppwr uwsi	3
+箱式干燥设备	gajm kpgi ngg illa desy tvtu	0
+硝基化合物	viwy uhtq enbr rhh pwcp	10
+锌氧化物	okxj gqyq enbr pwcp	0
+旋塞阀	tgyp iskh tekg	0
+漩涡泵	ntgp nlcr vnss	0
+仪表阀	eksi hgys tekg	0
+有机硅树脂	ewyz aejm vhht abkc wnjr	2
+有机化工原料	ewyz aejm enbr pgg vdiv qigi	1
+再沸器	fcht nbka llhl	0
+针阀	ogij tekg	0
+真空干燥机	gjka ipgx ngg illa aejm	0
+蒸馏设备	syni xkvt desy tvtu	10
+脂环烃	wnjr jvuw ibpg	0
+制粒干燥设备	pcmd qklm ngg illa desy tvtu	0
+重氮化合物	mvlq giih enbr rhh pwcp	0
+柱塞阀	akjw iskh tekg	0
+转子泵	xiek kzz vnss	0
+自吸泵	qii lgkd vnss	0
+邦定机	dyff ifpi aejm	0
+泵配件	vnss pojy epnr	1
+标价机	ajsm erka aejm	0
+剥线机	bnmd kfkg aejm	0
+插床	fmdi mamg	0
+齿轮加工机床	prwk xrnb slvl pgg aejm mamg	0
+充磁机	anwr vqnn aejm	1
+储能机	edhj nwnn aejm	0
+出入口机	wwkc krr lvv aejm	0
+打胶机	fjds waks aejm	0
+导线剥皮机	okcs kfkg bnmd bpp aejm	0
+等离子焊机	ghkc twcn kzz ijng aejm	0
+等离子切割机	ghkc twcn kzz xmdi idlm aejm	4
+电镀加工	ddd omsb slvl pgg	1
+电镀设备	ddd omsb desy tvtu	2
+点胶设备	ulib waks desy tvtu	2
+电容剪脚机	ddd irlv qwmm whna aejm	0
+电子产品制造设备	ddd kzz kgpl lllv pcmd ploc desy tvtu	0
+电子电器生产线	ddd kzz ddd llhl pss kgpl kfkg	0
+电子元件成型机	ddd kzz flwi epnr kyiw fsmh aejm	0
+电阻焊机	ddd yjqf ijng aejm	0
+端子机	kusr kzz aejm	0
+二手工程机械	irr fss pgg mljw aejm akso	0
+二手锅炉	irr fss olcr ihhh	0
+二手机床	irr fss aejm mamg	0
+阀门配件	tekg tmm pojy epnr	2
+纺纱设备纺机	ktfj kigp desy tvtu ktfj aejm	0
+纺织配件	ktfj klka pojy epnr	0
+非织造布机械	uff klka ploc eujz aejm akso	0
+服装加工设备	wabo qhag slvl pgg desy tvtu	0
+工业锅炉及配件	pgg uee olcr ihhh gkdn pojy epnr	0
+工业制品代理	pgg uee pcmd lllv ekir jvlw	0
+柜员机设备	ahbo lcbv aejm desy tvtu	0
+滚焊机	nakg ijng aejm	0
+国外机床	wjkd xubx aejm mamg	0
+焊管机	ijng gibb aejm	0
+焊接和粘接	ijng fkcn mlvh qulv fkcn	0
+焊台	ijng nlva	7
+焊锡机	ijng ojwc aejm	0
+焊线机	ijng kfkg aejm	0
+行业专业设备	cicc uee iekd uee desy tvtu	0
+行业专用设备加工	cicc uee iekd syy desy tvtu slvl pgg	0
+回单管理系统	wlvw qjgi gibb jvlw gosp kanw	0
+回流焊接机	wlvw nanw ijng fkcn aejm	0
+活动围栏	nlss insl wayi aqir	0
+激光焊机	ndtt ilwv ijng aejm	0
+激光切割机	ndtt ilwv xmdi idlm aejm	12
+机械项目合作	aejm akso pvcb jmm rhh egub	0
+家电制造设备	itsm ddd pcmd ploc desy tvtu	0
+家具制造机械	itsm jkaq pcmd ploc aejm akso	0
+绞线机	kaks kfkg aejm	0
+金融专用设备	tjj flcq iekd syy desy tvtu	0
+卷板机床	qoaj adbo aejm mamg	0
+库存设备及工业用品	mxjg eukz desy tvtu gkdn pgg uee syy lllv	0
+捆钞机	fwam oigp aejm	0
+螺纹加工机床	qvos ktej slvl pgg aejm mamg	0
+铆接设备	okmj fkcn desy tvtu	0
+密码键盘	irgu vbms obag uumo	17
+摩擦焊机	mfsa fiwj ijng aejm	0
+木工机床	amm pgg aejm mamg	1
+排焊机	fufs ijng aejm	0
+碰焊机	vque ijng aejm	0
+其他传动件	uqq eoer eiek insl epnr	0
+其他电焊	uqq eoer ddd ijng	0
+其他电子产品制造设备	uqq eoer ddd kzz kgpl lllv pcmd ploc desy tvtu	0
+其他纺织设备和器材	uqq eoer ktfj klka desy tvtu mlvh llhl akgp	0
+其他行业专用设备	uqq eoer cicc uee iekd syy desy tvtu	0
+其他机床	uqq eoer aejm mamg	0
+其他金融专用设备	uqq eoer tjj flcq iekd syy desy tvtu	0
+其他金属加工	uqq eoer tjj bglj slvl pgg	2
+其他商业专用设备	uqq eoer aqcl uee iekd syy desy tvtu	0
+切割设备	xmdi idlm desy tvtu	2
+商超货架	aqcl hmlv encb slam	0
+商业专用设备	aqcl uee iekd syy desy tvtu	0
+塑焊机	qwwh ijng aejm	0
+梭织设备	ankt klka desy tvtu	0
+跳线机	pwii kfkg aejm	0
+涂装设备	nrfa qhag desy tvtu	2
+玩具加工设备	jflw jkaq slvl pgg desy tvtu	0
+线切割加工	kfkg xmdi idlm slvl pgg	0
+橡塑设备	axlt qwwh desy tvtu	0
+鞋帽设备	shht ucij desy tvtu	0
+压焊机	vhkd ijng aejm	1
+压接机	vhkd fkcn aejm	0
+压力加工	vhkd sll slvl pgg	1
+液压机械及部件	naek vhkd aejm akso gkdn klyf epnr	0
+仪器仪表加工	eksi llhl eksi hgys slvl pgg	0
+印染整机械与设备	kfaj nram altp aejm akso hfik desy tvtu	0
+硬币清分机	vfjs gujp nhwy kmda aejm	3
+扎把机	feis fobs aejm	0
+扎口机	feis lvv aejm	0
+针织机械	ogij klka aejm akso	0
+整熨洗涤设备	altp bjki npwr ntam desy tvtu	0
+制冷空调设备	pcmd irkb ipgx dwhl desy tvtu	0
+纸业设备	kkxi uee desy tvtu	0
+铸造机床	odkc ploc aejm mamg	0
+专用机床	iekd syy aejm mamg	1
+组合机床	kjqj rhh aejm mamg	0
+倍捻机	eklv frkr aejm	1
+荧光颜料	sxih ilwv kgcc qigi	1
+蒸馏塔	syni xkvt hsrh	2
+厌氧胶	vhqh gqyq waks	1
+吹塑机	lxqv qwwh aejm	1
+打标机	fjds ajsm aejm	1
+拉力机	fkls sll aejm	1
+检针机	arfn ogij aejm	1
+洗瓶机	npwr qsrw aejm	2
+粉粹机	qkmd qarg aejm	2
+起锚机	hojz osvt aejm	0
+绞柱	kaks akjw	0

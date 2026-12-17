@@ -1,0 +1,2094 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# ext 网络热词
+
+---
+name: exthot
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: true
+...
+阿贝贝	yjlv cbb cbb	17
+阿黛尔采访	yjlv ekgh xivm uamz dtfy	0
+阿尔图罗	yjlv xivm wtir uxxw	0
+阿拉梅	yjlv fkls agem	0
+阿米诺斯	yjlv qmm dsel udjq	0
+阿其那	yjlv uqq yayf	3
+阿散	yjlv swtu	1
+埃安	hnji icnm	29
+爱哥的美女	uxeb jljl dwkd qody cnn	0
+艾莲	ssio sxoc	8
+爱意随风起	uxeb kjri yewo esij hojz	8
+按背	ficn qnwy	0
+暗河传	jkjr njlv eiek	1
+暗区突围	jkjr hsif ihqx wayi	1
+安三胖	icnm laa wqak	1
+傲娇美	ehwt cmka qody	0
+奥司他韦	dqod yflv eoer ayik	130
+敖隐	hwtu yxbr	0
+八宝罗盘	kaa ijkd uxxw uumo	0
+八大局	kaa odd bylv	0
+八方来财	kaa tff fqmi ckgp	3
+吧唧托	lobv lbna fgxi	1
+八升九	kaa gsop rjj	3
+巴太	obb okdd	1
+霸王茶姬	cswy jww sram chcn	0
+霸王茶姬口令	cswy jww sram chcn lvv rkbo	0
+白利群	dbb mmdh bglq	0
+百炼英雄	vjrh ixyk scod eneh	0
+百乔	vjrh mkay	0
+白人饭	dbb ree xdbo	0
+白森	dbb aaam	1
+白雾红尘	dbb ctsl kpgj ihtv	0
+柏源	adbm nvdi	0
+白云站	dbb inar kulv	0
+半生雪	qakk pss cbjv	1
+半贴	qakk culv	5
+搬位	fues eklr	0
+班味	jqjw lfwv	1
+半扎	qakk feis	2
+帮布	dyuj eujz	0
+棒打鲜橙	aoak fjds xqyv abfq	2
+帮开	dyuj fsoi	6
+帮我助力一下	dyuj gfkg jslq sll fii jxx	0
+绑一下	kdyf fii jxx	2
+绑玉	kdyf jkdw	0
+绑凿	kdyf uqgw	0
+报白	fabo dbb	19
+报吃	fabo lgyi	0
+包单	wosb qjgi	1
+包的呀	wosb dwkd lhav	0
+爆点金币	ijsn ulib tjj gujp	0
+爆肚面	ijsn whty smm	1
+宝怪	ijkd rbht	0
+包过的	wosb kocc dwkd	0
+抱盒	fwos rumh	4
+暴击卡	jskn awkk jubv	0
+报看	fabo fjms	0
+包口	wosb lvv	4
+宝了个贝	ijkd kee ruse cbb	0
+爆米花电影	ijsn qmm senb ddd jaic	248
+保姆级	elam cemn kgkd	363
+爆条	ijsn tamu	1
+爆笑了	ijsn gmyz kee	0
+抱一丝	fwos fii kkfi	4
+包赢的	wosb tcbw dwkd	0
+煲珠公	elai jpka knaa	0
+宝子们	ijkd kzz etmr	292
+背刺我	qnwy acmd gfkg	0
+贝德美	cbb cgur qody	0
+北队	qnbq yref	1
+贝洛伯格	cbb ntlv edbr atlv	0
+备赛	tvtu iskc	151
+悲伤剧情	urif egsl bjmd rhwy	0
+北夜	qnbq aexk	0
+贝易	cbb jwcp	1
+备战席	tvtu ulkg msfu	1
+背着善宰跑	qnwy qjmy qqlv ikxm pwos	0
+笨宝宝	gafi ijkd ijkd	0
+笨蛋宝宝	gafi ypqc ijkd ijkd	0
+本甲	afim vjj	2
+本来上班就烦	afim fqmi jvv jqjw aifo ivcb	0
+笨萝卜	gafi suxx ubb	1
+蚌埠住	qdfc hdgi ekjw	10
+蚌埠住了	qdfc hdgi ekjw kee	82
+崩铁	uwwy ogof	9
+毕津浩	nngi nbak nplv	1
+避雷了	blko cvtv kee	0
+笔面	gmmz smm	32
+必鲨一击	rgpi nigx fii awkk	0
+碧血营	jdvs gump sxll	0
+变换卡	tboi fxco jubv	0
+边佑锡	socl eelv ojwc	0
+边狱巴士	socl hdhq obb hss	0
+标准糖	ajsm iehr qmbl	0
+别尬黑	lsmd frka ghh	18
+别太离谱	lsmd okdd twcn dquj	18
+冰萃	insr sarg	11
+冰豆花	insr flqk senb	3
+饼干人	xqso ngg ree	0
+冰冷心事	insr irkb rii klbj	0
+播播间	fgqv fgqv tjrm	0
+波刚	nbps csmd	6
+薄荷奶绿	snnk sejl cgnn kbns	1
+波加查	nbps slvl ajfi	0
+勃肯鞋	gxks pwyi shht	1
+博纳财报	gnkc kcre ckgp fabo	0
+波提欧	nbps fjfp hsxq	0
+伯远	edbr floc	58
+不暧昧	vuu juxb jfwr	6
+布班迪	eujz jqjw doco	0
+不报价	vuu fabo erka	0
+不踩坑	vuu puam haej	106
+不吃谷	vuu lgyi krlv	1
+不鸡丢	vuu bmno mnar	0
+不交社保	vuu aksi jhts elam	71
+不离职	vuu twcn llka	0
+不内耗	vuu crek dkmm	10
+不泡茶	vuu nwos sram	0
+不如短痛	vuu clvn jflq mbsy	1
+不设防禁区	vuu desy ytff aajs hsif	0
+不社恐	vuu jhts pekr	20
+不是老弟	vuu jfpi hnbt qbug	0
+不嘻嘻	vuu lhlv lhlv	0
+不学的	vuu nxkz dwkd	0
+不要内耗	vuu pcnx crek dkmm	7
+不允洗	vuu nwra npwr	0
+不置换	vuu ugjq fxco	0
+菜就多练	suam aifo xxxx kxyk	10
+裁判报告	gkag qamd fabo plvn	24
+财务造假	ckgp tslu ploc ebib	348
+菜鱼	suam xvv	3
+藏海	skdh ngem	11
+苍角	sraj xsym	4
+玱玹	jraj jana	0
+曹髦	cjrv ummb	188
+草神	sjzo jdss	39
+曾三仙	qjjr laa eusr	0
+曾婉之	qjjr cixa ozz	0
+茶杯狐	sram avum hugq	2
+茶粹	sram qarg	0
+查的严	ajfi dwkd fugp	44
+差分宇宙	qpgy kmda ifkc idom	0
+茶话弄	sram dlsy jsow	0
+插混	fmdi njnn	292
+茶理宜世	sram jvlw ijqm sii	1
+查头盔	ajfi iodr eium	0
+拆袋	fdkd ekag	13
+拆卡	fdkd jubv	5
+铲不铲	okgp vuu okgp	1
+铲一把	okgp fii fobs	0
+畅吃	dycp lgyi	19
+场观	hycp bcjo	13
+长离	ncc twcn	4
+畅跑	dycp pwos	25
+长相思断更	ncc ajmm vrit qedj fjsi	0
+超击破	hmlv awkk vbps	0
+超龄老木	hmlv prwb hnbt amm	0
+超然楼	hmlv whib aqcn	1
+超声炮	hmlv hbss iwos	103
+超世界	hmlv sii vrka	0
+超天酱	hmlv fodi qxpy	17
+超雄银渐层	hmlv eneh oggj nxdj bina	0
+超休	hmlv eamr	0
+车币	xjj gujp	0
+彻底疯狂	cxmd mkxk mesi hjwq	44
+尘白	ihtv dbb	0
+尘白禁区	ihtv dbb aajs hsif	0
+尘歌壶	ihtv jljx hxue	13
+陈浚铭	yxiv nnkt oxlv	0
+陈少熙	yxiv igpv hoib	0
+陈奕恒	yxiv todi rfjf	0
+陈院	yxiv yifl	0
+陈泽抽奖	yxiv nbak fdos qxod	0
+成分复杂	kyiw kmda gjtu ramj	0
+橙戒	abfq ksog	6
+乘区	mqnb hsif	1
+澄闪	nbfq trem	5
+诚实一口	dkyi iiod fii lvv	0
+城市捉迷藏	hkyi aujt fpzs qocm skdh	0
+程霜	mljw cajm	1
+成毅工作室	kyiw ktes pgg egub idzm	0
+吃谷	lgyi krlv	5
+吃哪家	lgyi lyay itsm	11
+赤水丰隆	hkka nss dff ytfp	0
+仇白	erjr dbb	0
+楚阿梅尼	aayp yjlv agem bnbs	13
+出成绩啦	wwkc kyiw khcb lfkl	9
+出金了	wwkc tjj kee	5
+厨力	vflk sll	83
+出完分	wwkc iflw kmda	4
+川麻	lcc maa	12
+创威	ramd kfcn	0
+创造吧	ramd ploc lobv	0
+创作官	ramd egub ibbo	0
+唇泥	mlvc nbnb	0
+词典笔	dyfl cska gmmz	432
+次抛	ixqr frsl	10
+雌小鬼	pneh ivv dgg	1
+凑套	iofo oucd	3
+脆升升	wxva gsop gsop	2
+崔十八	uehs gii kaa	0
+存不住钱	eukz vuu ekjw ofkg	25
+村超	akcm hmlv	0
+存护	eukz fhhs	0
+错位开播	osjr eklr fsoi fgqv	0
+大宝箱	odd ijkd gajm	4
+大差不大	odd qpgy vuu odd	5
+大馋丫头	odd xxli qusk iodr	0
+大单元	odd qjgi flwi	0
+打断施法	fjds qedj tgoe nhna	14
+打歌卡	fjds jljx jubv	0
+大骨架	odd rgg slam	26
+大国标	odd wjkd ajsm	0
+大口茶	odd lvv sram	0
+打螺丝	fjds qvos kkfi	111
+大马丁	odd bmm jdd	25
+大梦归离	odd aaxx qbjk twcn	0
+哒咩	looc lqyv	12
+达咩	oocd lqyv	45
+大傻春	odd edst ojrd	25
+大顺大财大吉祥	odd lvcb odd ckgp odd hlvs jqys	0
+打瓦	fjds rww	2
+大王姬	odd jww chcn	0
+达线	oocd kfkg	36
+打压式	fjds vhkd kpgi	8
+大油边	odd ndos socl	0
+大于五个字	odd fkci fbwi ruse ikzm	0
+打直球	fjds gjqi jfnk	15
+带编	sxuj khce	27
+代播	ekir fgqv	4
+代吃	ekir lgyi	0
+代号鸢	ekir lhkv kmni	0
+代喝	ekir ljwe	18
+蛋不肉	ypqc vuu crre	0
+弹反	bqjg dboj	174
+丹夫	watb off	5
+单挂	qjgi fhht	28
+丹恒	watb rfjf	0
+丹瑾	watb jsir	0
+单领	qjgi rkbc	3
+淡人	niih ree	5
+单依纯	qjgi eagy kxwk	45
+单珠	qjgi jpka	1
+挡风被	fibj esij xbpy	4
+党纪学习教育	iwrs kojj nxkz vxx hktu anwy	0
+到仓	dmdz raje	0
+导弹维修	okcs bqjg kehj eutc	0
+刀刀烈火	mdd mdd fxmi ihh	14
+到的早	dmdz dwkd jzz	8
+刀房	mdd htfh	0
+稻妻	mudi gbcn	177
+道心破碎	qqoc rii vbps varg	2
+倒余额	edmd rfam itlc	6
+刀宗	mdd ijsm	6
+得闲谨制	cjfk tamm dsir pcmd	0
+德训鞋	cgur dlcy shht	48
+德佑	cgur eelv	12
+登记的	bflq dojy dwkd	0
+登陆计划	bflq yawk dgiy kmdg	2
+登录日	bflq bnsj jrr	0
+登陆日	bflq yawk jrr	0
+等你的回答	ghkc exiv dwkd wlvw grhz	0
+邓为	byfo kskd	0
+邓为提灯剧照	byfo kskd fjfp ijdh bjmd jmli	0
+迪丽热巴活动	doco fcck frki obb nlss insl	0
+地铁逃生	hoet ogof wiio pss	0
+低消	ekxk niwy	31
+第一后裔	gbug fii dflv agcl	0
+地栽	hoet gkam	84
+电队	ddd yref	0
+淀粉肠	nifp qkmd wycp	7
+巅峰极速	ugjc utdf agkd aloc	0
+癫公	mgjc knaa	0
+颠公	gjkc knaa	0
+店管家	mulv gibb itsm	0
+颠锅	gjkc olcr	105
+电幻	ddd nyia	1
+癫火	mgjc ihh	75
+点淘	ulib nwjf	23
+电助力	ddd jslq sll	13
+电自	ddd qii	9
+电子医保	ddd kzz hjif elam	1
+电子专	ddd kzz iekd	2
+掉称	fujz mxiv	11
+吊图	lujv wtir	6
+吊五	lujv fbwi	0
+钓鱼佬	owkd xvv ehnb	51
+叠戴	bbbj gkvk	15
+叠满了	bbbj nsfr kee	33
+爹咪	ksxx lqmv	0
+喋血复仇	lsam gump gjtu erjr	16
+定轨	ifpi xrjj	21
+顶级理解	jvcb kgkd jvlw xsmp	0
+定缺	ifpi jbre	0
+定向士官	ifpi dxx hss ibbo	0
+东安湖	xivi icnm njwy	14
+董奉	smvl oakd	0
+东更道	xivi fjsi qqoc	2
+冬瓜刺客	tiru ugg acmd itlv	0
+东梯	xivi aqbg	0
+动物奶	insl pwcp cgnn	13
+抖币	figi gujp	15
+抖店	figi mulv	81
+斗魂竞技场	igir indg klwr fgbo hycp	0
+豆橛子	flqk avqx kzz	0
+都取了	hjyf lboe kee	0
+豆沙了	flqk nigp kee	0
+肚包肉	whty wosb crre	2
+独户	hqcq hhh	10
+度华年	msfb engi gakz	0
+度年华	msfb gakz engi	0
+杜预	ahtm kvcb	173
+渡月	nmsb wyy	2
+独珍	hqcq jrcp	3
+断金戈	qedj tjj kgg	0
+断卡	qedj jubv	5
+锻造石	oele ploc vss	38
+对不己	bkco vuu ojj	0
+对伐	bkco ekgr	31
+怼友	bkri eboz	0
+盾戳	dgjm vvek	2
+吨吨桶	lxwk lxwk absy	9
+钝感	oxwk kflr	81
+多栋	xxxx axiv	19
+夺夺粉	okcd okcd qkmd	0
+多多买菜	xxxx xxxx yiod suam	98
+朵莉亚	eamj smmd fuei	0
+多冒昧	xxxx cijm jfwr	0
+多益	xxxx qkum	137
+恩巴洛	wori obb ntlv	0
+嗯啾嘟	lwor lmih lhjy	0
+尔滨	xivm nidk	7
+二搭	irr fsrh	10
+二宫格	irr illv atlv	0
+二金	irr tjj	46
+二命	irr rajh	13
+二十届	irr gii bdos	0
+二趟	irr hisz	3
+二箱	irr gajm	12
+二游	irr ntgk	85
+发发	wbkd wbkd	431
+发缝	wbkd ktdo	28
+珐露珊	jhna cptl jwwf	2
+发卖	wbkd gyio	47
+发小红书	wbkd ivv kpgj yyuk	11
+范琦	snaj jojl	1
+凡希亚	ekdj seuj fuei	0
+泛用	ngoz syy	150
+烦炸	ivcb igub	1
+放菜鸟	ttuf suam mnn	1
+防风邶	ytff esij qnyf	0
+防风铃	ytff esij orkb	0
+放门口就行	ttuf tmm lvv aifo cicc	3
+仿赛	etfr iskc	42
+方协文	tff gska tee	0
+放心借	ttuf rii esjr	1
+方圆脸	tff wlcb wrfn	4
+放纵餐	ttuf krre uxbk	5
+放纵日	ttuf krre jrr	10
+肥鹅	woby gfkm	10
+非凡大师	uff ekdj odd qfuj	0
+非柜面	uff ahbo smm	41
+飞机大厨	yiri aejm odd vflk	0
+飞拉达	yiri fkls oocd	8
+菲伦	sufo ernb	6
+菲米尼	sufo qmm bnbs	0
+肥妻	woby gbcn	0
+废土风	mwbk htt esij	13
+飞霄	yiri ciwy	0
+粉荔枝	qkmd ssss agbo	1
+分奶夺嫡	kmda cgnn okcd caqj	0
+粉牛	qkmd pnn	0
+粉丝灯牌	qkmd kkfi ijdh ddgi	2
+纷玩岛	kkmd jflw musn	0
+氛围感	gkmd wayi kflr	0
+风吹半夏	esij lxqv qakk vjtu	26
+凤凰蛋	eboj edjw ypqc	13
+封神番外篇	hhkc jdss gqvt xubx ghce	0
+风套	esij oucd	0
+风系	esij gosp	37
+封训	hhkc dlcy	1
+馥碧诗	mjgt jdvs dhkc	0
+福灯	jflv ijdh	0
+福登	jflv bflq	76
+负负	xcbm xcbm	10
+伏黑	ehqr ghh	6
+傅家明	enkc itsm jwyr	0
+芙莉莲	sofo smmd sxoc	49
+辅瞄	xnfj jsvt	1
+芙宁娜	sofo ijdm cyay	0
+傅融	enkc flcq	0
+福瑞控	jflv jusr fipg	2
+赴山海	hubz uss ngem	0
+辐射板	xflv qkcs adbo	2
+副套	flvm oucd	0
+福团	jflv wkgp	0
+符玄	gekc anat	0
+嘎嘎好吃	lvjk lvjk ckzn lgyi	3
+嘎嘎好看	lvjk lvjk ckzn fjms	1
+嘎嘎热	lvjk lvjk frki	0
+嘎嘎瘦	lvjk lvjk mdub	0
+嘎嘎帅	lvjk lvjk qujk	1
+盖可	qumy jlvd	0
+干包	ngg wosb	0
+干饭啦	ngg xdbo lfkl	2
+干饭去	ngg xdbo hnat	1
+肝活	wngy nlss	2
+甘棠驿怪谈	siro iams bbak rbht diih	0
+刚洗漱好	csmd npwr nalx ckzn	0
+港中深	nsko lusv nxka	538
+告别诗	plvn lsmd dhkc	2
+高端购物	agg kusr cwna pwcp	1
+高颅顶	agg ubvc jvcb	18
+糕手	qqib fss	0
+高消	agg niwy	7
+高压监狱	agg vhkd ugum hdhq	0
+歌查德	jljx ajfi cgur	0
+各号	tlvu lhkv	0
+格拉默	atlv fkls ghqh	15
+格莉丝	atlv smmd kkfi	0
+个人池	ruse ree noes	0
+格瑞维亚	atlv jusr kehj fuei	0
+歌手出场顺序	jljx fss wwkc hycp lvcb mkvg	0
+歌手突围赛	jljx fss ihqx wayi iskc	1
+歌手直播	jljx fss gjqi fgqv	5
+戈娅	kgg cfue	5
+哥远	jljl floc	0
+给个皮肤	krhj ruse bpp wofy	1
+给您添麻烦了	krhj exir nfok maa ivcb kee	21
+根本花不完	aggm afim senb vuu iflw	5
+根本睡不醒	aggm afim jmsf vuu pjps	0
+跟播	pggz fgqv	3
+跟练	pggz kxyk	226
+根蔓	aggm sjub	0
+梗图	afjs wtir	50
+梗指南	afjs fnjr gcqg	1
+拱出去	fska wwkc hnat	7
+公共地图	knaa skao hoet wtir	4
+工学云	pgg nxkz inar	0
+工业油	pgg uee ndos	2
+公钟	knaa olus	4
+沟槽的	nwna acjr dwkd	0
+狗狗祟祟	hwlv hwlv wwjs wwjs	5
+狗卷	hwlv qoaj	2
+狗卡	hwlv jubv	102
+够上	wlxx jvv	0
+勾石	wnab vss	0
+钩索	owna gxos	23
+狗阵	hwlv yxjf	0
+孤雏	kugz xbeh	17
+谷店	krlv mulv	0
+孤独摇滚	kugz hqcq fujf nakg	97
+咕卡	ljgv jubv	0
+固卡	wjgw jubv	1
+固配	wjgw pojy	0
+顾清寒	vavc nhwy iski	0
+顾时夜	vavc jkcr aexk	0
+古相思曲	jgg ajmm vrit dqq	0
+孤战迷城	kugz ulkg qocm hkyi	0
+孤爪研磨	kugz uzz vfso mvsa	3
+谷子店	krlv kzz mulv	0
+挂链接	fhht oxoc fkcn	31
+怪好嘞	rbht ckzn lssl	0
+拐求	flsl fnkd	1
+掼蛋	fegc ypqc	11
+官谷	ibbo krlv	4
+莞莞类卿	sifl sifl qodm kbna	13
+关关难过关关过	qodk qodk beho kocc qodk qodk kocc	26
+观影团	bcjo jaic wkgp	22
+光夜	ilwv aexk	8
+广子	mgg kzz	15
+桂哥	ahht jljl	0
+闺闺	thht thht	0
+硅基	vhht uhtq	110
+鬼狙	dgg hjqq	0
+贵女杀青	ljcb cnn sami hwys	0
+桂瑞	ahht jusr	1
+贵十	ljcb gii	0
+过保了	kocc elam kee	33
+国谷	wjkd krlv	3
+国国	wjkd wjkd	10
+过加成	kocc slvl kyiw	0
+果立方	jamr kll tff	0
+果型	jamr fsmh	20
+国乙	wjkd yii	22
+郭有才	akyf ewyz kgpc	0
+果真吗	jamr gjka lbmv	1
+果子熟了	jamr kzz akri kee	4
+哈雷特	lrhv cvtv phkc	0
+哈圈	lrhv wqoa	4
+哈西娜	lrhv pxx cyay	0
+海岱楼	ngem ekus aqcn	0
+嗨放派	lnge ttuf ndgy	0
+海公牛	ngem knaa pnn	0
+海关战线	ngem qodk ulkg kfkg	0
+还卷	vocu qoaj	0
+海来阿木	ngem fqmi yjlv amm	2
+还是会想你	vocu jfpi rina ajri exiv	3
+海嗣	ngem lcyl	5
+海棠角	ngem iams xsym	3
+海天雄鹰	ngem fodi eneh meem	0
+汗流浃背了	nngs nanw noqk qnwy kee	0
+旱死了	jngr fxnb kee	5
+韩廷	gjay mgyr	24
+韩维辰	gjay kehj mcc	0
+含运	rkyl inoc	0
+杭盖替身	aaej qumy oojr qss	0
+好货节	ckzn encb sajo	0
+好看爱看	ckzn fjms uxeb fjms	0
+薅了	scmk kee	0
+好逆天	ckzn qwoc fodi	0
+薅起来	scmk hojz fqmi	23
+好社死	ckzn jhts fxnb	1
+好素	ckzn hoss	1
+好特卖	ckzn phkc gyio	19
+好下头	ckzn jxx iodr	1
+好想来	ckzn ajri fqmi	0
+好小众	ckzn ivv rrre	0
+好腥	ckzn wjps	1
+好有实力	ckzn ewyz iiod sll	0
+皓月从来多古意	dplv wyy rree fqmi xxxx jgg kjri	0
+好炸裂	ckzn igub fxmg	0
+好抓马	ckzn fuzs bmm	1
+河北彩花	njlv qnbq uacp senb	1
+何浩楠	ejlv nplv agcg	0
+和和	mlvh mlvh	0
+禾伙人	mhh eihr ree	0
+禾念	mhh rkyr	47
+和平小店	mlvh nqkg ivv mulv	0
+河头老街	njlv iodr hnbt chhi	0
+合养	rhh qoka	2
+合养精灵	rhh qoka qhwy bihj	0
+河野华	njlv vkvl engi	1
+合作码	rhh egub vbms	0
+黑金帮	ghh tjj dyuj	0
+黑尾	ghh bmms	28
+黑乌龙	ghh mww fgpo	2
+黑夜告白	ghh aexk plvn dbb	0
+很出片	cggc wwkc dpp	7
+很卷	cggc qoaj	147
+很难评	cggc beho dnqk	2
+很难评价	cggc beho dnqk erka	0
+很炸裂	cggc igub fxmg	14
+红底照	kpgj mkxk jmli	0
+弘凡	bnag ekdj	0
+鸿福	npmn jflv	13
+红梅杏	kpgj agem alvm	0
+弘石	bnag vss	1
+红毯先生	kpgj miih pwrn pss	0
+红温	kpgj njum	2
+红温了	kpgj njum kee	1
+红夜	kpgj aexk	3
+候补了	eubj xuby kee	0
+厚礼蟹	vjkz jeis xsmq	3
+厚米	vjkz qmm	5
+厚乳	vjkz ukei	30
+互互	femi femi	0
+胡塞	jwyg iskh	16
+互赏	femi icbs	1
+沪上阿姨	nhhs jvv yjlv cobg	10
+滑蛋饭	nrgs ypqc xdbo	3
+花合斗	senb rhh igir	0
+化气	enbr gqq	28
+花小龙	senb ivv fgpo	0
+画之灵	fvwk ozz bihj	0
+坏杀手	hvut sami fss	0
+换乘了	fxco mqnb kee	0
+幻兽帕鲁	nyia qvfl udbj xjrv	0
+换帅	fxco qujk	223
+幻塔	nyia hsrh	146
+幻星	nyia jpsr	3
+环氧彩砂	jvuw gqyq uacp vigp	6
+缓一天	kunb fii fodi	3
+欢迎来到我身边	bxqo kaoc fqmi dmdz gfkg qss socl	0
+欢迎普京	bxqo kaoc qujr aivg	0
+黄版	sdka ddbo	28
+皇帝驾到	djwb aqxu slbm dmdz	0
+黄荷娜	sdka sejl cyay	0
+黄金微针	sdka tjj cfej ogij	5
+黄朔	sdka qwwy	0
+黄宣	sdka ifjf	12
+黄宣秒了	sdka ifjf migp kee	0
+黄亦玫	sdka tii jtuw	0
+黄油小熊	sdka ndos ivv nwni	0
+汇报的	nhfs fabo dwkd	0
+会出手	rina wwkc fss	0
+回款了	wlvw hjxq kee	0
+回流票	wlvw nanw pjsx	2
+惠闽宝	dric tqcm ijkd	0
+回森	wlvw aaam	0
+绘想游迹	krin ajri ntgk toci	0
+会谢	rina dqkc	1
+回诊	wlvw drcp	13
+混池	njnn noes	2
+魂类	indg qodm	31
+魂三	indg laa	47
+活爹	nlss ksxx	1
+藿藿	sceh sceh	0
+祸津神	jlcr nbak jdss	9
+火炬八街	ihh ihbo kaa chhi	0
+霍希	cehv seuj	3
+活侠传	nlss eoqk eiek	0
+鸡哔你	bmno lnng exiv	0
+极恶老大	agkd furi hnbt odd	0
+技攻	fgbo ptug	0
+极核	agkd athm	12
+极狐	agkd hugq	41
+几加几	ejj slvl ejj	3
+集卡社	eamh jubv jhts	0
+极氪	agkd gjwr	267
+几命	ejj rajh	1
+济南车	ntka gcqg xjj	0
+基尼奇	uhtq bnbs ojlv	0
+击破队	awkk vbps yref	0
+击破特攻	awkk vbps phkc ptug	0
+机器人之梦	aejm llhl ree ozz aaxx	0
+积食了	mlka kss kee	2
+集帅	eamh qujk	0
+急推	xbri fehs	3
+极限闪避	agkd yggf trem blko	5
+姬小满	chcn ivv nsfr	0
+机械动力	aejm akso insl sll	15
+纪星	kojj jpsr	1
+忌炎	orij iihh	0
+吉伊	hlvs ebgp	1
+吉伊卡哇	hlvs ebgp jubv lhht	0
+季莹莹	mkzh sxjk sxjk	1
+极禹	agkd glcj	23
+鸡爪流	bmno uzz nanw	0
+夹包哥	oqkf wosb jljl	0
+佳代子	ehht ekir kzz	0
+加菲猫家族	slvl sufo hsvt itsm tgji	0
+佳和城	ehht mlvh hkyi	0
+加金币	slvl tjj gujp	9
+甲卷	vjj qoaj	25
+加拉赫	slvl fkls hkkk	0
+假努力	ebib cbsl sll	0
+假千金	ebib mqq tjj	12
+嘉然	hslv whib	181
+捡金币	frfn tjj gujp	4
+健康作业本	ebag mbdg egub uee afim	0
+剑梦	rfnm aaxx	0
+健敏思	ebag getu vrit	0
+剪秋	qwmm mihh	46
+碱水面包	vkfl nss smm wosb	20
+鉴心	ugtj rii	1
+菅原	sibb vdiv	24
+菅原孝支	sibb vdiv hkzt gboi	9
+酱醋茶	qxpy psjr sram	11
+降的	ytak dwkd	0
+讲故事大赛	dika jtug klbj odd iskc	0
+江恪	npgs rtlv	0
+姜梨	qcny mmam	1
+江南韵	npgs gcqg kjwi	1
+江心白	npgs rii dbb	0
+姜爷爷	qcny ksaj ksaj	8
+交付中心	aksi ekcr lusv rii	12
+浇给	nxgl krhj	1
+嚼嚼嚼	luuk luuk luuk	7
+蕉绿	seib kbns	4
+焦虑型	eibh urih fsmh	0
+椒丘	ajib dfij	2
+角人	xsym ree	0
+酵色	phkz xobm	0
+焦香	eibh mjrh	334
+解斑	xsmp jtjw	0
+解班	xsmp jqjw	0
+捷风	ffbp esij	0
+接接接	fkcn fkcn fkcn	1
+桀桀桀	xaam xaam xaam	25
+接接接接	fkcn fkcn fkcn fkcn	0
+捷尼赛思	ffbp bnbs iskc vrit	6
+杰帕德	aibm udbj cgur	0
+杰青	aibm hwys	332
+洁世一	nhlv sii fii	0
+接姨妈	fkcn cobg cbmn	0
+近的很	docj dwkd cggc	0
+金豆芽	tjj flqk shao	0
+金九封面预告	tjj rjj hhkc smm kvcb plvn	0
+金九含金量	tjj rjj rkyl tjj jfvl	0
+金奎彬	tjj ohht aacp	0
+筋膜刀	gwsl wsjo mdd	13
+金善旴	tjj qqlv jfkc	0
+今汐	rkyi nxxs	0
+尽享美味	bkir akzg qody lfwv	6
+禁娱	aajs clfo	3
+精板	qhwy adbo	18
+惊封	raiv hhkc	0
+净汉	ixby nbos	0
+京沪对决	aivg nhhs bkco ibre	0
+镜流	okjw nanw	2
+惊心妒怨	raiv rii chhn xari	0
+婧祎	chwy jayi	0
+精粤	qhwy dqhk	2
+囧次元	wkck ixqr flwi	0
+囧囧囧	wkck wkck wkck	5
+酒搭子	npys fsrh kzz	0
+就放假啦	aifo ttuf ebib lfkl	1
+玖福记	jxkd jflv dojy	0
+九黎城	rjj mwgn hkyi	1
+就凉快了	aifo iaiv rbre kee	7
+九龙城寨之围城	rjj fgpo hkyi iska ozz wayi hkyi	0
+就跑路了	aifo pwos ptlv kee	0
+旧赛季	ujrs iskc mkzh	0
+旧珍宝	ujrs jrcp ijkd	1
+桔钓沙	ahlv owkd nigp	1
+桔多多	ahlv xxxx xxxx	0
+居莱尔	bjgs sfqm xivm	0
+巨省电	hbof igjm ddd	5
+巨香	hbof mjrh	21
+卷不动	qoaj vuu insl	49
+卷死	qoaj fxnb	237
+军八	xxjm kaa	180
+君霄	bglv ciwy	0
+卡比龙	jubv nnbb fgpo	0
+卡点到	jubv ulib dmdz	3
+咖啡液	lslv lufv naek	448
+卡芙卡	jubv sofo jubv	0
+卡卡罗	jubv jubv uxxw	1
+卡卡尼亚	jubv jubv bnbs fuei	0
+卡拉彼丘	jubv fkls cbpc dfij	0
+卡拉米	jubv fkls qmm	0
+卡码	jubv vbms	5
+卡摸	jubv fsjo	0
+卡膜	jubv wsjo	1
+卡皮巴拉	jubv bpp obb fkls	0
+卡维	jubv kehj	10
+卡砖	jubv viek	1
+开抽	fsoi fdos	1
+开货车	fsoi encb xjj	51
+开看	fsoi fjms	4
+凯茜娅	uoej spxo cfue	0
+开始推理吧	fsoi cnlv fehs jvlw lobv	4
+开睡	fsoi jmsf	1
+看短剧	fjms jflq bjmd	0
+坎特洛特	hxqt phkc ntlv phkc	3
+康娘	mbdg ckgg	0
+抗闪	faej trem	0
+康熙与路易十四	mbdg hoib hfik ptlv jwcp gii wwrw	0
+抗遗忘	faej ljco triw	33
+考的高	hhkt dwkd agg	70
+烤盘饭	ihhk uumo xdbo	5
+烤苕皮	ihhk smlv bpp	0
+可爱鼠了	jlvd uxeb dlsi kee	0
+可画	jlvd fvwk	114
+可可莉克	jlvd jlvd smmd jwrg	0
+克拉盘	jwrg fkls uumo	0
+柯莱	ajlv sfqm	19
+珂蕾妲	jjlv scvt cjfi	0
+可琳	jlvd jaam	1
+克洛琳德	jwrg ntlv jaam cgur	0
+刻魔	tmdh mdga	0
+可颂猫	jlvd knvc hsvt	0
+可以嘟	jlvd ekre lhjy	0
+磕一个	vhnu fii ruse	0
+肯德基原神联动	pwyi cgur uhtq vdiv jdss lqod insl	0
+孔凤春	keiz eboj ojrd	0
+空腹有氧	ipgx wgjt ewyz gqyq	18
+空悬	ipgx jnri	192
+口碑分	lvv vdgi kmda	0
+扣地	flvs hoet	15
+苦茶子	sjgo sram kzz	11
+库蒂	mxjg saqu	2
+库迪	mxjg doco	15
+库迪咖啡	mxjg doco lslv lufv	0
+酷二狗	pplv irr hwlv	0
+快乐老友记	rbre kivm hnbt eboz dojy	0
+快团团	rbre wkgp wkgp	37
+狂暴女神	hjwq jskn cnn jdss	0
+狂飙兄弟	hjwq hhhs lwrv qbug	0
+狂欢之椅	hjwq bxqo ozz aojl	12
+狂炫	hjwq iana	8
+奎八	ohht kaa	1
+奎桑提	ohht bbba fjfp	0
+亏贼	fhki ckez	1
+困飞了	wamw yiri kee	1
+困晕	wamw jxxj	0
+困晕了	wamw jxxj kee	0
+扩图	fmgs wtir	5
+拉爆了	fkls ijsn kee	15
+拉拉队员	fkls fkls yref lcbv	14
+拉流	fkls nanw	3
+拉露恩	fkls cptl wori	0
+菈妮	sfkl cbnb	136
+辣评	kalv dnqk	10
+拉乌	fkls mww	13
+徕芬	cfqm skmd	1
+来福大酒店	fqmi jflv odd npys mulv	0
+莱卡恩	sfqm jubv wori	0
+莱欧	sfqm hsxq	0
+莱欧斯利	sfqm hsxq udjq mmdh	0
+莱西奥	sfqm pxx dqod	8
+莱伊	sfqm ebgp	9
+来优品	fqmi efor lllv	0
+懒得喷	ralc cjfk lgsc	11
+烂柯山	iqir ajlv uss	0
+蓝锁	sugu oicb	0
+岚图	uesi wtir	52
+兰湘子	qirk najm kzz	1
+蓝星花	sugu jpsr senb	0
+蓝盈莹演技	sugu gbum sxjk nifk fgbo	0
+老白不喝酒	hnbt dbb vuu ljwe npys	0
+牢弟	ipnm qbug	0
+牢芬	ipnm skmd	0
+老高考	hnbt agg hhkt	0
+老股	hnbt wesy	86
+老鲤	hnbt xvlv	3
+老破小	hnbt vbps ivv	363
+老深渊	hnbt nxka nkqm	1
+老天奶	hnbt fodi cgnn	0
+老头杯	hnbt iodr avum	0
+老碗会	hnbt vixa rina	0
+劳资蜀道山	sxsl ixcb uwqc qqoc uss	0
+累的很	vost dwkd cggc	13
+擂饭	fcvt xdbo	1
+累麻了	vost maa kee	1
+镭射票	ocvt qkcs pjsx	1
+累鼠	vost dlsi	0
+镭塔	ocvt hsrh	0
+雷兹	cvtv qnna	68
+冷龙峰	irkb fgpo utdf	0
+离别开出花	twcn lsmd fsoi wwkc senb	0
+里芙	vll sofo	0
+李耕耘	akzm dkik dkin	0
+李火旺	akzm ihh jjwr	0
+立减金	kll ikfl tjj	15
+李凯尔	akzm uoej xivm	0
+立库	kll mxjg	1
+离了个大谱	twcn kee ruse odd dquj	18
+李莲花	akzm sxoc senb	2
+李梦承认恋情	akzm aaxx ynla drey trii rhwy	0
+李慕婉	akzm sjok cixa	0
+李炮	akzm iwos	0
+离谱不	twcn dquj vuu	0
+黎深	mwgn nxka	0
+历史最大规模	vslh lsiv jlbo odd ocjf asjo	2
+黎医生	mwgn hjif pss	0
+俩个月	efcr ruse wyy	31
+俩件	efcr epnr	4
+联动套餐	lqod insl oucd uxbk	2
+练肩	kxyk hwyh	110
+链接地	oxoc fkcn hoet	0
+连金	xocj tjj	0
+连麻	xocj maa	1
+恋与深空	trii hfik nxka ipgx	0
+链在一起	oxoc euht fii hojz	6
+连赞	xocj pwpc	9
+恋综	trii kijs	13
+两癌	fcrr mllu	3
+量大管饱	jfvl odd gibb xwos	61
+两荤一素	fcrr sxxj fii hoss	26
+两命	fcrr rajh	23
+晾完了	jaiv iflw kee	1
+两晚上	fcrr jxlw jvv	23
+两卸	fcrr gfpa	0
+廖朵朵	mvvc eamj eamj	0
+林俊杰原唱	aamm enkt aibm vdiv ljjr	0
+林尼	aamm bnbs	4
+林致	aamm dtuz	3
+绫华	khkt engi	24
+菱花白	shkt senb dbb	0
+领结猫	rkbc khlv hsvt	0
+铃兰花	orkb qirk senb	9
+灵鹿	bihj mll	3
+零命	crkb rajh	33
+绫人	khkt ree	19
+令人感叹	rkbo ree kflr lbov	74
+令使	rkbo efls	6
+零食很忙	crkb kss cggc rtwx	0
+零食有鸣	crkb kss ewyz lmnv	0
+零糖	crkb qmbl	21
+玲王	jrkb jww	3
+灵悦币	bihj rqlw gujp	0
+领展	rkbc bsmc	17
+六格	akat atlv	29
+刘回	tmde wlvw	4
+刘佳梁	tmde ehht nmka	0
+榴莲的	akvt sxoc dwkd	0
+流麻	nanw maa	0
+六命	akat rajh	24
+柳条人	akmm tamu ree	2
+柳星闻	akmm jpsr tlem	0
+留子	kvtm kzz	17
+泷泷	nfgp nfgp	0
+龙茅	fgpo skgp	0
+漏音	nbcv kjrl	60
+陆放	yawk ttuf	6
+卤货	uwsi encb	11
+陆景和	yawk jaiv mlvh	3
+鹿茸菇	mll sleo scjg	4
+炉岩碳	ihhh uvss vuei	0
+卢昱晓	ubsb jklr jxgl	0
+鹭卓	ptlm ujzb	0
+乱回	leis wlvw	2
+萝卜快跑	suxx ubb rbre pwos	14
+罗彩	uxxw uacp	0
+罗彩签	uxxw uacp grfn	0
+落地醒	sntl hoet pjps	4
+落匪	sntl huff	0
+洛琪希	ntlv juqw seuj	1
+螺丝咕姆	qvos kkfi ljgv cemn	0
+罗言	uxxw byy	0
+绿老头	kbns hnbt iodr	0
+旅行必备搭子	tggy cicc rgpi tvtu fsrh kzz	0
+旅游搭子	tggy ntgk fsrh kzz	0
+玛恩纳	jbmw wori kcre	0
+麻妃	maa cojn	0
+马记永	bmm dojy knsd	1
+玛琅	jbmw jkgg	0
+马立奥	bmm kll dqod	0
+吗喽	lbmv lqcn	0
+妈沫	cbmn nfms	2
+玛薇卡	jbmw scfe jubv	0
+马伍旺	bmm efbw jjwr	0
+卖车的	gyio xjj dwkd	0
+麦恩莉	htus wori smmd	0
+买咖啡	yiod lslv lufv	0
+麦门	htus tmm	0
+卖西瓜	gyio pxx ugg	41
+迈泽裕丰	fwoc nbak xkrl dff	0
+曼波	jubo nbps	10
+漫播	njub fgqv	6
+漫长的季节	njub ncc dwkd mkzh sajo	0
+满阶	nsfr yrka	6
+满米	nsfr qmm	0
+满穗	nsfr mdri	0
+曼塔	jubo hsrh	5
+漫蛙	njub qhht	0
+满小饱	nsfr ivv xwos	0
+满油	nsfr ndos	35
+满油满电	nsfr ndos nsfr ddd	5
+盲抽	tjmw fdos	6
+冒大仙	cijm odd eusr	0
+猫雷	hsvt cvtv	2
+猫猫虫	hsvt hsvt qcc	4
+猫猫祟祟	hsvt hsvt wwjs wwjs	0
+茅子	skgp kzz	6
+妹宝	cfwn ijkd	6
+没超时	ness hmlv jkcr	6
+梅冻	agem ixiv	2
+玫瑰的故事	jtuw jdgw dwkd jtug klbj	3
+美国女人	qody wjkd cnn ree	0
+魅惑菇	dfwg klfr scjg	25
+没苦硬吃	ness sjgo vfjs lgyi	0
+没捏	ness fjht	1
+梅努	agem cbsl	16
+梅瑟莫	agem jjrg sjod	0
+没啥车	ness lrls xjj	6
+没审	ness idsm	9
+没逝	ness fdoc	1
+美团优选	qody wkgp efor pwoc	122
+美团月付	qody wkgp wyy ekcr	2
+没舞台	ness gsfa nlva	0
+蒙格	sxft atlv	38
+萌兰	sjwy qirk	2
+猛兽派对	hkum qvfl ndgy bkco	0
+萌探	sjwy fxka	4
+孟宴臣	kumz ijcn hcc	0
+梦中情车	aaxx lusv rhwy xjj	3
+觅长生	ucjz ncc pss	3
+米池	qmm noes	1
+米村拌饭	qmm akcm fqak xdbo	0
+迷宫饭	qocm illv xdbo	13
+米哈游的	qmm lrhv ntgk dwkd	0
+米家游戏	qmm itsm ntgk bkgo	7
+眯觉	jqmm nxcj	1
+米利欧	qmm mmdh hsxq	0
+米米嘟	qmm qmm lhjy	0
+米桑	qmm bbba	2
+秘塔	mrgp hsrh	14
+蜜桃四季春	irgq awii wwrw mkzh ojrd	2
+迷妄之塔	qocm tcnw ozz hsrh	0
+米学长	qmm nxkz ncc	2
+米游	qmm ntgk	2
+迷之操作	qocm ozz flla egub	44
+面刀	smm mdd	3
+免胶	xlwr waks	8
+免拉手	xlwr fkls fss	0
+免五	xlwr fbwi	36
+喵梵思	lsvt aaek vrit	0
+喵斯	lsvt udjq	6
+乜嘢	omm lvkv	7
+鸣草	lmnv sjzo	8
+鸣潮	lmnv ngjw	4
+鸣女	lmnv cnn	2
+明神亚贵	jwyr jdss fuei ljcb	0
+鸣式	lmnv kpgi	5
+名字快闪挑战	xlvx ikzm rbre trem fwii ulkg	0
+命座	rajh mrrh	62
+膜拜膜拜你	wsjo ffdf wsjo ffdf exiv	0
+魔方新世界	mdga tff kadj sii vrka	0
+摸会鱼	fsjo rina xvv	18
+抹角	ffms xsym	5
+茉莉白	sfmo smmd dbb	1
+茉莉奶白	sfmo smmd cgnn dbb	0
+茉莉奶绿	sfmo smmd cgnn kbns	9
+末路狂花钱	fmm ptlv hjwq senb ofkg	0
+莫米松	sjod qmm akna	2
+默杀	ghqh sami	3
+魔术特调	mdga akdm phkc dwhl	0
+茉酸奶	sfmo pnkt cgnn	0
+模玩熊	asjo jflw nwni	2
+墨雨云间	ghth cvv inar tjrm	0
+墨之影	ghth ozz jaic	0
+暮蝶	sjoj qsam	0
+母鸡卡	emm bmno jubv	0
+木偶师	amm evvr qfuj	6
+暮色回响	sjoj xobm wlvw ldxv	0
+目移	jmm mxxx	1
+姆总	cemn qlri	85
+哪几款	lyay ejj hjxq	32
+那莫	yayf sjod	0
+拿捏我	rfsh fjht gfkg	0
+那维莱特	yayf kehj sfqm phkc	0
+娜维娅	cyay kehj cfue	0
+纳西妲	kcre pxx cjfi	21
+拿一趟	rfsh fii hisz	1
+那英第一	yayf scod gbug fii	0
+那英天后回归	yayf scod fodi dflv wlvw qbjk	0
+那远山	yayf floc uss	0
+奈宝	ojsd ijkd	0
+耐摔王	skcr fang jww	0
+奶油杯	cgnn ndos avum	1
+耐造	skcr ploc	142
+南蚌	gcqg qdfc	1
+难蚌	beho qdfc	10
+难崩	beho uwwy	5
+南次卧	gcqg ixqr hubc	2
+男德	vslt cgur	67
+楠火锅	agcg ihh olcr	0
+难评	beho dnqk	3
+男摄	vslt flbb	11
+内耗自己	crek dkmm qii ojj	0
+能报的	nwnn fabo dwkd	0
+能接受不	nwnn fkcn uxbo vuu	0
+你比星光美丽	exiv nnbb jpsr ilwv qody fcck	0
+你的宝	exiv dwkd ijkd	0
+妮芙	cbnb sofo	5
+你个人机	exiv ruse ree aejm	0
+你还挑上了	exiv vocu fwii jvv kee	0
+你好香	exiv ckzn mjrh	2
+你好星期六	exiv ckzn jpsr uwyq akat	6
+妮姬	cbnb chcn	5
+尼科	bnbs migi	66
+尼菈	bnbs sfkl	0
+你摸鱼	exiv fsjo xvv	0
+你切记	exiv xmdi dojy	0
+你善	exiv qqlv	0
+你是我的英雄	exiv jfpi gfkg dwkd scod eneh	3
+你听哥说	exiv ldjv jljl dqlw	0
+你我皆是黑马	exiv gfkg nndb jfpi ghh bmm	27
+你无敌了	exiv ffoi ltus kee	1
+你小汁	exiv ivv ngis	0
+逆行人生	qwoc cicc ree pss	5
+年包	gakz wosb	0
+年番	gakz gqvt	3
+念西	rkyr pxx	0
+捏脸码	fjht wrfn vbms	0
+宁芙	ijdm sofo	20
+宁芙奖	ijdm sofo qxod	0
+宁红夜	ijdm kpgj aexk	0
+柠季	aijd mkzh	1
+柠柠	aijd aijd	0
+牛的嘞	pnn dwkd lssl	0
+牛魔的	pnn mdga dwkd	0
+牛脾肽	pnn wdgi wokd	0
+纽强	kbcj blqc	1
+牛哇	pnn lhht	17
+糯香	qcsr mjrh	35
+糯香柠檬茶	qcsr mjrh aijd asxt sram	0
+女仆长	cnn eubr ncc	15
+女骑	cnn bojl	1
+哦莫哦莫	lgfk sjod lgfk sjod	1
+欧尔班	hsxq xivm jqjw	3
+欧狗	hsxq hwlv	1
+帕美	udbj qody	28
+帕恰狗	udbj rrhx hwlv	0
+趴睡	pkaz jmsf	13
+排发	fufs wbkd	0
+攀果地	assf jamr hoet	0
+潘宏	ngqv iena	0
+盘前	uumo qwmd	178
+滂臭	naqt qhqi	2
+胖哥俩	wqak jljl efcr	5
+庞庞	mfgp mfgp	5
+抛瓦	frsl rww	15
+佩拉	eefu fkls	67
+胚膜	wvfi wsjo	2
+陪拍	yklv fdbs	0
+裴文宣	uagy tee ifjf	0
+裴相	uagy ajmm	0
+配享太庙	pojy akzg okdd mdog	15
+陪一根	yklv fii aggm	0
+喷色	lgsc xobm	1
+朋友费	wwyy eboz bkcb	0
+披哥	fbps jljl	19
+匹诺康尼	hwrf dsel mbdg bnbs	0
+痞欠	mvlv xqq	0
+片姐	dpp cjqn	1
+漂移模拟器	npjs mxxx asjo fekr llhl	0
+拼好饭	fqso ckzn xdbo	0
+平仓线	nqkg raje kfkg	58
+平打	nqkg fjds	5
+苹果香	snqk jamr mjrh	16
+破抵	vbps fkxk	0
+破防的	vbps ytff dwkd	0
+破防流	vbps ytff nanw	1
+破价	vbps erka	0
+破韧	vbps aymk	0
+普安特	qujr icnm phkc	39
+普农	qujr xgym	0
+起不来一点	hojz vuu fqmi fii ulib	0
+期待住了	uwyq chkc ekjw kee	2
+起发	hojz wbkd	1
+奇迹行者	ojlv toci cicc hjrt	0
+旗舰端	tguq ucjo kusr	0
+旗舰新品	tguq ucjo kadj lllv	5
+奇拉比	ojlv fkls nnbb	113
+起来的早	hojz fqmi dwkd jzz	2
+奇兰	ojlv qirk	7
+七老板	xii hnbt adbo	0
+绮良良	kojl kggd kggd	0
+奇萌	ojlv sjwy	1
+其妙的	uqq cigp dwkd	9
+弃赛	anso iskc	43
+漆扇	narn hvvx	0
+七升八	xii gsop kaa	0
+七圣召唤	xii bhto mlvd lxco	8
+棋手战鹰	auqm fss ulkg meem	0
+祁厅长	jyfs vjdh ncc	20
+奇物	ojlv pwcp	34
+齐夏	tkae vjtu	0
+七夜雪预约	xii aexk cbjv kvcb kwkd	0
+祁煜	jyfs ijkl	0
+七月啦	xii wyy lfkl	0
+恰巴塔	rrhx obb hsrh	1
+前刺	qwmd acmd	13
+前导线	qwmd okcs kfkg	6
+千粉	mqq qkmd	31
+千机点	mqq aejm ulib	0
+千泷	mqq nfgp	18
+千切	mqq xmdi	3
+前任哥	qwmd emrr jljl	0
+钱塘区	ofkg hmbl hsif	5
+千织	mqq klka	0
+强实名	blqc iiod xlvx	0
+强爽	blqc osss	3
+谯国夫人	deib wjkd off ree	1
+巧克力和酥油花	phkg jwrg sll mlvh pmhy ndos senb	0
+乔殊	mkay fxpk	0
+且初	jqq xmdy	5
+茄皇	sslv djwb	5
+切煤	xmdi isia	0
+秦彻	omhd cxmd	0
+琴诺	jjry dsel	0
+亲亲卡	kaml kaml jubv	0
+勤天	sisl fodi	0
+青草蛋糕	hwys sjzo ypqc qqib	0
+清出去	nhwy wwkc hnat	18
+青春没有售价	hwys ojrd ness ewyz elvh erka	0
+轻抖	xbpg figi	5
+青甘	hwys siro	13
+情感本	rhwy kflr afim	0
+青柑普洱	hwys asir qujr nles	12
+清汉女	nhwy nbos cnn	0
+青年大学习	hwys gakz odd nxkz vxx	21
+青年邓颖超	hwys gakz byfo nmvc hmlv	0
+情热	rhwy frki	34
+轻乳茶	xbpg ukei sram	1
+清瘟	nhwy mjum	95
+请问呢	dhwy tlvm lbnb	0
+情绪价值	rhwy khjr erka egjq	0
+情绪上头	rhwy khjr jvv iodr	38
+情绪稳定的人	rhwy khjr mxbr ifpi dwkd ree	15
+丘大叔	dfij odd jibo	0
+求溺爱	fnkd nbii uxeb	0
+邱宇辰	dfyf ifkc mcc	0
+佢哋	ehbo lhoe	2
+祛魅	jhna dfwg	122
+曲娘	dqq ckgg	0
+蛐蛐你	qdqc qdqc exiv	0
+趣影	hlbo jaic	0
+拳补	qofs xuby	0
+全款拿下	rjwe hjxq rfsh jxx	6
+拳刃	qofs mkdd	9
+圈刹	wqoa samd	1
+全随机	rjwe yewo aejm	9
+全歪	rjwe vfpi	1
+雀食	iehv kss	16
+燃热	iwhi frki	14
+饶子	xxgl kzz	1
+热的很	frki dwkd cggc	2
+热的我	frki dwkd gfkg	0
+热点宝	frki ulib ijkd	0
+热鼠	frki dlsi	0
+人教人	ree hktu ree	8
+人鱼已杀青	ree xvv oii sami hwys	0
+任志达	emrr hris oocd	1
+日谷	jrr krlv	2
+日咖	jrr lslv	0
+日落之城	jrr sntl ozz hkyi	0
+日奈	jrr ojsd	6
+容貌焦虑	irlv mdwr eibh urih	63
+荣耀笔记本	sxam ilve gmmz dojy afim	2
+荣耀发布会	sxam ilve wbkd eujz rina	3
+柔光板	kgam ilwv adbo	17
+如果我	clvn jamr gfkg	0
+入侵日	krr ebxb jrr	0
+如是心	clvn jfpi rii	1
+如屿得水	clvn uhfi cjfk nss	0
+阮梅	yflw agem	103
+芮娜	scre cyay	0
+锐评	oqlw dnqk	74
+弱网	bibi cssi	48
+若月亮	selv wyy aejg	0
+撒娇八连	fswt cmka kaa xocj	0
+萨勒芬妮	sykg sslg skmd cbnb	2
+赛年	iskc gakz	0
+赛索斯	iskc gxos udjq	0
+散宝	swtu ijkd	0
+三幻	laa nyia	0
+三块冰	laa hbre insr	4
+三梦奇缘	laa aaxx ojlv kets	0
+三命	laa rajh	28
+三谋	laa dsia	1
+伞少女	rqgi igpv cnn	0
+三月七	laa wyy xii	0
+三月兽	laa wyy qvfl	0
+三砖移步挑战	laa viek mxxx pivi fwii ulkg	0
+桑耳	bbba lee	0
+桑启	bbba hlvh	2
+桑文	bbba tee	8
+桑延	bbba gpgy	0
+扫个号	fbjs ruse lhkv	0
+扫这个码	fbjs toce ruse vbms	4
+森贝儿	aaam cbb wrr	0
+沙湖道中遇雨	nigp njwy qqoc lusv vocv cvv	9
+莎弥拉	snig bxiv fkls	1
+沙男	nigp vslt	1
+啥实力	lrls iiod sll	0
+沙特杯	nigp phkc avum	0
+刹停	samd eajd	129
+莎头	snig iodr	0
+鲨鱼妹	nigx xvv cfwn	1
+鲨鱼娘	nigx xvv ckgg	0
+杀猪粉	sami hhjr qkmd	3
+山本裤	uss afim xmxj	0
+闪光的夏天	trem ilwv dwkd vjtu fodi	0
+闪魂	trem indg	0
+山野栀子	uss vkvl adfa kzz	0
+善宰	qqlv ikxm	0
+上春山	jvv ojrd uss	0
+上黑	jvv ghh	0
+上拉如	jvv fkls clvn	0
+上斜	jvv rfag	0
+上压力	jvv vhkd sll	0
+少考	igpv hhkt	31
+少萝	igpv suxx	0
+少少冰	igpv igpv insr	5
+少熙	igpv hoib	0
+蛇兜	qinb dkbw	2
+社恐了	jhts pekr kee	0
+摄殓	flbb fxrn	2
+社牛	jhts pnn	98
+奢石	ohjr vss	3
+神碑	jdss vdgi	0
+申鹤	dss xemn	19
+深痕	nxka mggb	7
+神会员	jdss rina lcbv	0
+什金	egir tjj	202
+沈金	nxwr tjj	8
+神金	jdss tjj	0
+神秘窥视	jdss mrgp iocj jcjs	0
+沈泉锐	nxwr dnsb oqlw	0
+神树坪	jdss abkc hnqk	1
+神偷奶爸前传	jdss erfm cgnn ksob qwmd eiek	0
+沈玉容	nxwr jkdw irlv	0
+神运	jdss inoc	6
+神中神	jdss lusv jdss	17
+深中通道	nxka lusv bsoc qqoc	86
+升级枪	gsop kgkd araj	0
+绳匠	kldd hdjf	2
+生咖	pss lslv	0
+省力版爬泰山	igjm sll ddbo uobz onsd uss	0
+生日场	pss jrr hycp	10
+生态缸	pss okri jpgf	16
+升糖	gsop qmbl	289
+省心租	igjm rii mjqh	0
+生腌	pss wodd	86
+生椰	pss alyf	8
+生椰拿铁	pss alyf rfsh ogof	33
+十八籽	gii kaa qkzm	0
+石膏娃娃	vss awyg chht chht	0
+十个勤天	gii ruse sisl fodi	0
+时光代理人	jkcr ilwv ekir jvlw ree	13
+时光徽章	jkcr ilwv cfos kjzl	1
+十剪纸	gii qwmm kkxi	0
+世界计划	sii vrka dgiy kmdg	0
+世界之外	sii vrka ozz xubx	0
+时空之影	jkcr ipgx ozz jaic	0
+时空中的绘旅人	jkcr ipgx lusv dwkd krin tggy ree	4
+石粒	vss qklm	2
+实力了	iiod sll kee	0
+十美	gii qody	3
+诗情画奕	dhkc rhwy fvwk todi	0
+蚀日者	xqcs jrr hjrt	0
+十日终焉	gii jrr ktir fphi	0
+试纱	dkpg kigp	1
+试师	dkpg qfuj	0
+柿柿如意	aauj aauj clvn kjri	1
+时团	jkcr wkgp	30
+失温	gofp njum	293
+市五所	aujt fbwi ddjh	0
+视线不良	jcjs kfkg vuu kggd	0
+石油杯	vss ndos avum	0
+蚀月	xqcs wyy	1
+狮子王国	hqfu kzz jww wjkd	0
+受不了一点	uxbo vuu kee fii ulib	0
+收藏卡	wtuj skdh jubv	18
+收官快乐	wtuj ibbo rbre kivm	0
+手机爹	fss aejm ksxx	0
+首考	qqik hhkt	192
+首口	qqik lvv	0
+收纳师	wtuj kcre qfuj	24
+首评	qqik dnqk	5
+首师附	qqik qfuj yekc	2
+数藏	qctu skdh	23
+蜀道山	uwqc qqoc uss	0
+树恩	abkc wori	0
+数据坞	qctu fbjg hmwt	0
+树熟	abkc akri	2
+薯薯	suhj suhj	0
+暑托	jhjr fgxi	0
+戍卫	kkdw afij	19
+树夏	abkc vjtu	0
+束状纹理	alvm qhqq ktej jvlw	0
+刷小红书	bumd ivv kpgj yyuk	20
+帅的嘞	qujk dwkd lssl	0
+双减	bboo ikfl	435
+爽局	osss bylv	3
+双四	bboo wwrw	14
+水兵月	nss dfka wyy	35
+水陈	nss yxiv	29
+谁发明的	dehy wbkd jwyr dwkd	19
+水果桶	nss jamr absy	3
+谁家好人	dehy itsm ckzn ree	3
+水溜鸟	nss nkvt mnn	0
+水龙王	nss fgpo jww	1
+睡懵了	jmsf rsuj kee	4
+水捏捏	nss fjht fjht	0
+朔尔茨	qwwy xivm sixq	51
+四个朋友	wwrw ruse wwyy eboz	0
+司空震	yflv ipgx cmcv	19
+司美格鲁肽	yflv qody atlv xjrv wokd	6
+四命	wwrw rajh	11
+死鸟	fxnb mnn	23
+斯普拉遁	udjq qujr fkls dgjo	4
+死侍与金刚狼	fxnb ehkc hfik tjj csmd hkgg	1
+斯泰拉	udjq onsd fkls	10
+司藤	yflv swqn	121
+四巡	wwrw locc	10
+肆意天气	ubak kjri fodi gqq	0
+四斋	wwrw tsre	5
+私斋	mnah tsre	0
+松弛感	akna boeg kflr	36
+松雀	akna iehv	0
+搜剧	fdub bjmd	0
+速比特	aloc nnbb phkc	0
+肃国公	bkka wjkd knaa	0
+溯洄	nqww nwlv	12
+苏暮雨	sska sjoj cvv	0
+宿傩	ievj ebeh	3
+苏容卿	sska irlv kbna	0
+塑水宗	qwwh nss ijsm	0
+塑心	qwwh rii	0
+酸奶罐罐	pnkt cgnn jsle jsle	0
+酸奶碗	pnkt cgnn vixa	1
+蒜台	sjjs nlva	2
+酸嘢	pnkt lvkv	15
+碎冰蓝	varg insr sugu	0
+随申办	yewo dss skal	14
+随心推	yewo rii fehs	30
+岁主	uxxs kjwd	0
+索伯	gxos edbr	42
+索博	gxos gnkc	7
+梭鱼湾	ankt xvv ntbg	0
+塔菲	hsrh sufo	30
+他们队	eoer etmr yref	0
+它真的	inbm gjka dwkd	0
+太崩溃了	okdd uwwy nljc kee	11
+抬杆	fnlv angm	13
+太过完美	okdd kocc iflw qody	37
+泰国丸美	onsd wjkd rkdj qody	0
+太荒谬	okdd stwr dvvc	19
+泰裤辣	onsd xmxj kalv	0
+泰酷辣	onsd pplv kalv	0
+太拉了	okdd fkls kee	26
+太逆天了	okdd qwoc fodi kee	31
+太疲惫了	okdd mbpb tvri kee	18
+太素了	okdd hoss kee	11
+太有实力	okdd ewyz iiod sll	1
+太有实力啦	okdd ewyz iiod sll lfkl	0
+太有实力了	okdd ewyz iiod sll kee	1
+太炸裂	okdd igub fxmg	5
+澹台烬	nxvb nlva ibki	0
+探寻外太空生命	fxka bkcj xubx okdd ipgx pss rajh	0
+谭竹	dpjz gzz	0
+躺不平	qiss vuu nqkg	24
+烫门	nyci tmm	3
+唐山宴	mblv uss ijcn	0
+唐尚珺	mblv iss jbgl	136
+桃博	awii gnkc	0
+淘工厂	nwjf pgg vhh	16
+桃喇嘛	awii lalm lmav	0
+桃式	awii kpgi	7
+桃式显现	awii kpgi juer jcjw	0
+淘汰分	nwjf nokd kmda	0
+淘天	nwjf fodi	1
+特训岛	phkc dlcy musn	4
+提丰	fjfp dff	49
+提高代谢	fjfp agg ekir dqkc	52
+提供情绪价值	fjfp eska rhwy khjr erka egjq	48
+提离职	fjfp twcn llka	195
+提确	fjfp vxsy	0
+提现卡	fjfp jcjw jubv	2
+体验分	eafi brfn kmda	0
+天崩开局	fodi uwwy fsoi bylv	6
+天府红	fodi mekc kpgj	0
+天府机场	fodi mekc aejm hycp	13
+天府行	fodi mekc cicc	0
+添可	nfok jlvd	25
+甜妹儿	lsir cfwn wrr	0
+天命石	fodi rajh vss	4
+天闪	fodi trem	3
+天山翠	fodi uss vvag	0
+天赏石	fodi icbs vss	0
+天使城	fodi efls hkyi	12
+天水麻辣烫	fodi nss maa kalv nyci	0
+天天神券	fodi fodi jdss qomd	6
+甜王	lsir jww	1
+填线	hgjk kfkg	23
+甜药	lsir skwk	0
+天造	fodi ploc	25
+跳跳豚	pwii pwii wtsy	0
+挑战做神仙鱼	fwii ulkg ejtu jdss eusr xvv	0
+铁腚	ogof wifp	1
+贴脸开大	culv wrfn fsoi odd	3
+铁子	ogof kzz	110
+听安	ldjv icnm	2
+听潮阁	ldjv ngjw ttlv	0
+停催	eajd eueh	2
+挺离谱的	fmgy twcn dquj dwkd	72
+同担	cflv fjfi	29
+童话镇慢动作	kvll dlsy ogjk rjub insl egub	0
+通天代	bsoc fodi ekir	4
+同协	cflv gska	1
+同谐主	cflv dnnd kjwd	0
+偷感好重	erfm kflr ckzn mvlq	0
+头脑特工队	iodr wtwk phkc pgg yref	104
+投一个	fess fii ruse	0
+图包	wtir wosb	15
+兔男	xlwk vslt	0
+涂山璟	nrfa uss jjai	0
+土松	htt akna	3
+土土的	htt htt dwkd	56
+团播	wkgp fgqv	4
+团洲	wkgp nnlc	0
+推荐官	fehs seuk ibbo	13
+推卡	fehs jubv	2
+推理吧	fehs jvlw lobv	0
+推理本	fehs jvlw afim	96
+褪色者	xgoc xobm hjrt	115
+退一万步讲	gocg fii fwbi pivi dika	356
+托莉娜	fgxi smmd cyay	0
+哇啊啊啊	lhht lyjl lyjl lyjl	9
+哇达西	lhht oocd pxx	7
+哇噢	lhht ldqo	10
+外卖柜	xubx gyio ahbo	3
+晚安安安	jxlw icnm icnm icnm	0
+晚安宝	jxlw icnm ijkd	0
+晚安大小姐	jxlw icnm odd ivv cjqn	0
+完播	iflw fgqv	31
+玩不了一点	jflw vuu kee fii ulib	0
+玩蛋仔	jflw ypqc ekzr	0
+晚到了	jxlw dmdz kee	19
+玩的开心	jflw dwkd fsoi rii	225
+万粉	fwbi qkmd	172
+宛禾	ixaj mhh	0
+完结文	iflw khlv tee	14
+万里木兰	fwbi vll amm qirk	0
+碗盆批	vixa kmum fnnb	1
+万事可期	fwbi klbj jlvd uwyq	1
+万相之王	fwbi ajmm ozz jww	0
+完颜慧德	iflw kgcc ddbr cgur	0
+网暴死	cssi jskn fxnb	0
+网感	cssi kflr	86
+网格通	cssi atlv bsoc	0
+王赫野	jww hkkk vkvl	1
+王弘毅	jww bnag ktes	0
+网剧错位	cssi bjmd osjr eklr	0
+网恋翻唱	cssi trii gqvv ljjr	0
+王橹杰	jww axjr aibm	0
+王牌竞速	jww ddgi klwr aloc	20
+汪苏泷唱氧气	njws sska nfgp ljjr gqyq gqq	0
+望仙谷	twjw eusr krlv	0
+王一珩	jww fii jcic	0
+王莺莺	jww sxmn sxmn	1
+微博秒杀	cfej gnkc migp sami	0
+维尔茨	kehj xivm sixq	8
+维尔汀	kehj xivm njds	0
+微分碎盖	cfej kmda varg qumy	0
+维和防暴队	kehj mlvh ytff jskn yref	0
+蔚蓝档案	sbjk sugu aibj icam	0
+卫鲤	afij xvlv	0
+维里奈	kehj vll ojsd	0
+魏轻	mcdg xbpg	1
+伪人	eksk ree	1
+威飒	kfcn kesi	3
+维神	kehj jdss	4
+维什戴尔	kehj egir gkvk xivm	0
+为什么不虐泉	kskd egir gnap vuu ubjh dnsb	0
+韦驮门	ayik bodm tmm	0
+温格高	njum atlv agg	0
+问界	tlvm vrka	83
+文具多	tee jkaq xxxx	3
+稳啦	mxbr lfkl	3
+玟小六	jtew ivv akat	0
+纹玉	ktej jkdw	6
+翁瓦克	knvv rww jwrg	0
+我不李姐	gfkg vuu akzm cjqn	17
+卧草	hubc sjzo	31
+我的阿勒泰	gfkg dwkd yjlv sslg onsd	6
+我服了爸爸	gfkg wabo kee ksob ksob	0
+我嫉妒了	gfkg cmji chhn kee	2
+我困得要死	gfkg wamw cjfk pcnx fxnb	3
+我嘞豆	gfkg lssl flqk	0
+我勒个豆	gfkg sslg ruse flqk	0
+我嘞个豆	gfkg lssl ruse flqk	0
+我嘞个雷	gfkg lssl ruse cvtv	0
+我们一起摇太阳	gfkg etmr fii hojz fujf okdd yjrf	0
+窝囊费	ilcr glxg bkcb	3
+我跑路了	gfkg pwos ptlv kee	0
+我请问呢	gfkg dhwy tlvm lbnb	1
+我趣	gfkg hlbo	1
+我善	gfkg qqlv	0
+我上早八	gfkg jvv jzz kaa	0
+我生下来就是	gfkg pss jxx fqmi aifo jfpi	3
+我同门	gfkg cflv tmm	0
+我推的孩子	gfkg fehs dwkd kthz kzz	0
+我也社恐	gfkg oee jhts pekr	0
+我也刷到过	gfkg oee bumd dmdz kocc	1
+我已知晓	gfkg oii jlvi jxgl	3
+我罩的	gfkg uujz dwkd	6
+我真笑死	gfkg gjka gmyz fxnb	0
+我真笑死了	gfkg gjka gmyz fxnb kee	0
+五费	fbwi bkcb	40
+五哈	fbwi lrhv	1
+武汉东	fkpi nbos xivi	0
+物华弥新	pwcp engi bxiv kadj	0
+武魂真身	fkpi indg gjka qss	0
+乌克兰契约	mww jwrg qirk dmod kwkd	0
+武磊两射两传	fkpi vvvs fcrr qkcs fcrr eiek	0
+无料	ffoi qigi	30
+五灵王	fbwi bihj jww	0
+乌梅汤	mww agem nycp	4
+舞萌	gsfa sjwy	17
+无名的人	ffoi xlvx dwkd ree	5
+无名毛利率	ffoi xlvx mmm mmdh anig	0
+唔姆	lfbl cemn	11
+婺女洲	kgtc cnn nnlc	1
+屋企	bdzs rpie	9
+无人直播	ffoi ree gjqi fgqv	7
+乌萨奇	mww sykg ojlv	0
+五上	fbwi jvv	2
+雾神尼	ctsl jdss bnbs	0
+武士裤	fkpi hss xmxj	0
+无双了	ffoi bboo kee	0
+五体人	fbwi eafi ree	0
+无妄者	ffoi tcnw hjrt	0
+呜呜伯	lmwv lmwv edbr	0
+五夏	fbwi vjtu	0
+无形之力	ffoi fscp ozz sll	1
+武学助手	fkpi nxkz jslq fss	0
+吴艳妮	lfod dxob cbnb	0
+舞阳城	gsfa yjrf hkyi	5
+乌野	mww vkvl	72
+无语住了	ffoi dfbl ekjw kee	12
+无语子	ffoi dfbl kzz	86
+无职	ffoi llka	66
+物种多样性	pwcp mlus xxxx aqym rpsx	81
+袭榜	fgag aaqt	0
+希格雯	seuj atlv ctev	0
+西谷夕	pxx krlv xxx	3
+惜花芷	rsjr senb spio	0
+细糠	kvtj qmbd	23
+西楼儿女	pxx aqcn wrr cnn	0
+西梅干	pxx agem ngg	7
+溪木源	nuno amm nvdi	1
+锡人	ojwc ree	2
+喜人奇妙夜	hlvz ree ojlv cigp aexk	0
+细软塌	kvtj xxqj hjvv	18
+习思想	vxx vrit ajri	0
+稀物集	mseu pwcp eamh	0
+希音	seuj kjrl	27
+下的大吗	jxx dwkd odd lbmv	0
+下的太大了	jxx dwkd okdd odd kee	3
+下地库	jxx hoet mxjg	11
+下拉如	jxx fkls clvn	0
+夏日整活日记	vjtu jrr altp nlss jrr dojy	0
+吓鼠	ljxv dlsi	0
+吓鼠了	ljxv dlsi kee	0
+夏思凝	vjtu vrit injp	0
+虾淘	qjxc nwjf	0
+夏沃蕾	vjtu nmys scvt	0
+下午喝	jxx ggiz ljwe	8
+夏萧因	vjtu sbkk wodw	0
+下小雨了	jxx ivv cvv kee	0
+夏以昼	vjtu ekre bkjf	0
+夏油杰	vjtu ndos aibm	0
+夏予扬	vjtu kvv fycp	0
+先爱己	pwrn uxeb ojj	5
+鲜葱	xqyv swcr	0
+先干饭	pwrn ngg xdbo	1
+县公司	jnaq knaa yflv	0
+先活着	pwrn nlss qjmy	0
+鲜朗	xqyv kbnw	0
+现切	jcjw xmdi	30
+先秦淑女步	pwrn omhd njib cnn pivi	0
+咸甜	kflv lsir	128
+线条小狗	kfkg tamu ivv hwlv	0
+线型灯	kfkg fsmh ijdh	6
+显眼包	juer jggm wosb	0
+现眼包	jcjw jggm wosb	1
+现炸	jcjw igub	40
+香宝宝	mjrh ijkd ijkd	0
+香菜面	mjrh suam smm	0
+向涵之	dxx nynw ozz	0
+向僵尸开炮	dxx efvf bss fsoi iwos	0
+香蕉型	mjrh seib fsmh	17
+享界	akzg vrka	0
+相卡	ajmm jubv	0
+相里要	ajmm vll pcnx	0
+响铃卷	ldxv orkb qoaj	1
+相柳黑衣银发	ajmm akmm ghh agyt oggj wbkd	0
+香柠	mjrh aijd	4
+相思共赴	ajmm vrit skao hubz	0
+香缇莫	mjrh kjfp sjod	0
+香缇莫唱错词	mjrh kjfp sjod ljjr osjr dyfl	0
+相信波音	ajmm ebyr nbps kjrl	0
+向云端	dxx inar kusr	3
+小宝小宝	ivv ijkd ivv ijkd	0
+小宝子	ivv ijkd kzz	0
+笑不活	gmyz vuu nlss	4
+笑不活了	gmyz vuu nlss kee	25
+笑发财	gmyz wbkd ckgp	0
+消费券	niwy bkcb qomd	361
+宵宫	iiwy illv	45
+小孩哥	ivv kthz jljl	0
+小孩姐	ivv kthz cjqn	0
+萧蘅	sbkk scxi	0
+笑麻了	gmyz maa kee	1
+小芒	ivv stwo	2
+小米汽车	ivv qmm ngqs xjj	19
+小米珠	ivv qmm jpka	0
+枭起青壤	mamn hojz hwys hasg	0
+小时达	ivv jkcr oocd	0
+小手柄	ivv fss afcr	0
+小收收	ivv wtuj wtuj	0
+笑鼠	gmyz dlsi	1
+笑鼠了	gmyz dlsi kee	0
+笑鼠我了	gmyz dlsi gfkg kee	0
+笑亖	gmyz iirr	0
+小提	ivv fjfp	98
+小甜水	ivv lsir nss	68
+小象超市	ivv xlts hmlv aujt	0
+小夭	ivv myy	211
+小鱼海棠	ivv xvv ngem iams	0
+小月卡	ivv wyy jubv	18
+小折叠	ivv fdjs bbbj	0
+邪恶摇粒绒	hyfa furi fujf qklm kkez	0
+邪光斩	hyfa ilwv xdjj	0
+谢回	dqkc wlvw	0
+写小作文	xhfi ivv egub tee	154
+信不了	ebyr vuu kee	0
+心超	rii hmlv	43
+芯核	srio athm	1
+心患	rii llur	1
+辛吉飞	kxx hlvs yiri	4
+辛纳	kxx kcre	32
+新男主	kadj vslt kjwd	0
+新内核	kadj crek athm	8
+信念感	ebyr rkyr kflr	105
+新肉鸽	kadj crre rmnh	0
+新赛年	kadj iskc gakz	0
+新深渊	kadj nxka nkqm	0
+新手保护期	kadj fss elam fhhs uwyq	8
+新胎	kadj wnlv	72
+新亚强	kadj fuei blqc	0
+新质生产力	kadj dgcb pss kgpl sll	0
+新主线	kadj kjwd kfkg	11
+薪资结构	skad ixcb khlv awna	0
+行的嘞	cicc dwkd lssl	0
+幸福上了	hqgi jflv jvv kee	0
+型格	fsmh atlv	27
+星光卡	jpsr ilwv jubv	0
+星核	jpsr athm	82
+星核猎手	jpsr athm hsjr fss	1
+星绘	jpsr krin	0
+星见雅	jpsr cjj heha	0
+星琼	jpsr jaiv	0
+星闪	jpsr trem	2
+星声	jpsr hbss	3
+星锑	jpsr oqbg	0
+星野爱	jpsr vkvl uxeb	0
+星之破晓	jpsr ozz vbps jxgl	0
+杏子灰	alvm kzz eihz	1
+休二	eamr irr	22
+修勾	eutc wnab	12
+修狗	eutc hwlv	6
+许府牛	dggi mekc pnn	0
+虚构叙事	uueh awna rfab klbj	1
+许钧	dggi owir	36
+虚恋	uueh trii	0
+徐欧	crfa hsxq	0
+徐神	crfa jdss	1
+蓄意战败	sanv kjri ulkg ctub	0
+炫饭	iana xdbo	4
+玄喵	anat lsvt	0
+炫完	iana iflw	8
+炫我嘴里	iana gfkg lpns vll	1
+薛芳菲	sdkx stfo sufo	0
+雪憨憨	cbjv yltr yltr	0
+削韧	iwmd aymk	79
+雪王	cbjv jww	65
+寻道大千	bkcj qqoc odd mqq	0
+训练篇	dlcy kxyk ghce	0
+巡猎	locc hsjr	2
+鸦哥	hmna jljl	1
+亚海悬城	fuei ngem jnri hkyi	0
+亚刻	fuei tmdh	0
+鸭嘴钳	vmnj lpns osir	2
+厌蠢症	vhqh ojqq mfpi	2
+烟绯	iwod kufj	10
+验货宝	brfn encb ijkd	6
+烟卡	iwod jubv	0
+眼泪女王	jggm njms cnn jww	0
+彦卿	kgcp kbna	4
+验券	brfn qomd	3
+衍天	cnic fodi	1
+颜心记	kgcc rii dojy	0
+彦子	kgcp kzz	1
+央国企	codk wjkd rpie	20
+杨涵博	aycp nynw gnkc	0
+央媒	codk csia	75
+秧秧	mcod mcod	1
+要帮忙吗	pcnx dyuj rtwx lbmv	3
+妖护使	cmyn fhhs efls	0
+夭璟	myy jjai	0
+夭柳	myy akmm	0
+摇奶茶	fujf cgnn sram	4
+摇奶器	fujf cgnn llhl	0
+邀评	dtto dnqk	3
+摇骰子	fujf resg kzz	44
+要下大雨了	pcnx jxx odd cvv kee	5
+瑶一瑶	jujf fii jujf	0
+药宗	skwk ijsm	3
+液断	naek qedj	0
+夜兰	aexk qirk	97
+也流口水	oee nanw lvv nss	0
+椰乳	alyf ukei	12
+叶十七	lgiv gii xii	0
+叶瑄	lgiv jiff	16
+椰椰	alyf alyf	6
+耶咦	lyfe lobg	1
+伊安珊	ebgp icnm jwwf	0
+一城水墨丹青	fii hkyi nss ghth watb hwys	0
+已吃	oii lgyi	0
+已打印	oii fjds kfaj	0
+一但	fii ejfi	0
+一耽	fii lxwr	0
+一单一组	fii qjgi fii kjqj	0
+异德	osos cgur	6
+一点萤光堪比月	fii ulib sxqc ilwv huei nnbb wyy	0
+已调	oii dwhl	5
+一顿输出	fii xwvc xrfm wwkc	44
+以燔燎铸名	ekre igqv ioqi odkc xlvx	0
+一份一段	fii ekmd fii eles	0
+一扶	fii fofs	10
+异格	osos atlv	8
+乙骨	yii rgg	0
+乙骨忧太	yii rgg rfox okdd	0
+已过万重山	oii kocc fwbi mvlq uss	3
+遗憾离场	ljco rkfr twcn hycp	13
+一号链接	fii lhkv oxoc fkcn	0
+已核销	oii athm oiwy	2
+异画师	osos fvwk qfuj	0
+一季苏州烟雨	fii mkzh sska nlcs iwod cvv	0
+一键毕业	fii obag nngi uee	0
+一键连招	fii obag xocj fmlv	5
+一键卖鱼	fii obag gyio xvv	0
+已接到	oii fkcn dmdz	14
+壹决	hxfq ibre	2
+已老实	oii hnbt iiod	0
+已老实求放过	oii hnbt iiod fnkd ttuf kocc	0
+一力辽	fii sll koce	6
+意满离	kjri nsfr twcn	0
+一摸一样的	fii fsjo fii aqym dwkd	122
+奕派	todi ndgy	0
+已拍加急	oii fdbs slvl xbri	0
+已配	oii pojy	2
+遗器	ljco llhl	0
+异人之下	osos ree ozz jxx	0
+以闪	ekre trem	1
+一身反骨	fii qss dboj rgg	8
+以身入局	ekre qss krr bylv	0
+异世相遇	osos sii ajmm vocv	5
+异兽迷城	osos qvfl qocm hkyi	0
+伊索尔德	ebgp gxos xivm cgur	73
+已退房	oii gocg htfh	0
+依托答辩	eagy fgxi grhz kdkx	49
+异网	osos cssi	2
+已畏惧	oii vmct rjka	0
+疑问型	njbp tlvm fsmh	1
+一卸	fii gfpa	12
+移形	mxxx fscp	12
+一绪	fii khjr	6
+已验	oii brfn	2
+易遇	jwcp vocv	0
+一元一串	fii flwi fii llus	1
+一志	fii hris	23
+尹净汉	bgpj ixby nbos	2
+音驹	kjrl bwlv	9
+吟霖	lrky caam	0
+银门	oggj tmm	5
+音擎	kjrl swlf	0
+隐世修所	yxbr sii eutc ddjh	0
+因为他善	wodw kskd eoer qqlv	1
+阴阳你	ywyf yjrf exiv	0
+饮月	xxqs wyy	1
+银枝	oggj agbo	0
+音综	kjrl kijs	206
+应该没啥问题	mnsg dthy ness lrls tlvm jfpc	74
+萤火突击	sxqc ihh ihqx awkk	0
+硬控我	vfjs fipg gfkg	0
+影日	jaic jrr	2
+樱桃琥珀	accc awii juhw jdbw	0
+应援扇	mnsg funb hvvx	0
+永不消逝的电波	knsd vuu niwy fdoc dwkd ddd nbps	9
+勇敢牛牛	bssl yltu pnn pnn	17
+勇敢一次	bssl yltu fii ixqr	14
+永控	knsd fipg	1
+泳者之心	nkns hjrt ozz rii	0
+幽暗岛	unna jkjr musn	0
+尤贝尔	foo cbb xivm	4
+优萃	efor sarg	2
+有大病	ewyz odd mfcr	0
+油电混	ndos ddd njnn	8
+有个小卖部	ewyz ruse ivv gyio klyf	6
+祐禾	jelv mhh	0
+油混	ndos njnn	34
+优师	efor qfuj	47
+幼态脸	nsla okri wrfn	4
+游戏搭子	ntgk bkgo fsrh kzz	1
+游戏明星计划	ntgk bkgo jwyr jpsr dgiy kmdg	0
+有效粉	ewyz akst qkmd	0
+又幸福了	boo hqgi jflv kee	0
+又淹了	boo nodd kee	0
+有医保	ewyz hjif elam	0
+优营	efor sxll	32
+幽影城	unna jaic hkyi	0
+幽影树	unna jaic abkc	0
+有逾期	ewyz rfwo uwyq	0
+柚子汁	adom kzz ngis	3
+语擦	dfbl fiwj	3
+预充	kvcb anwr	16
+预定单	kvcb ifpi qjgi	9
+与凤行	hfik eboj cicc	0
+玉骨遥	jkdw rgg ujoc	0
+玉华染	jkdw engi nram	0
+育辉	anwy ilxx	1
+与辉同行	hfik ilxx cflv cicc	0
+宇将军	ifkc qxkc xxjm	11
+雨具先去	cvv jkaq pwrn hnat	14
+预瞄	kvcb jsvt	249
+予你	kvv exiv	51
+于适	fkci locs	0
+欲言难止	krlx byy beho pii	0
+语音厅	dfbl kjrl vjdh	0
+语音转文字	dfbl kjrl xiek tee ikzm	95
+芋圆葡萄	sfkc wlcb swnf swjf	0
+预制菜	kvcb pcmd suam	136
+豫州行	kxlt nlcs cicc	0
+预组	kvcb kjqj	19
+远单	floc qjgi	5
+源工重镇	nvdi pgg mvlq ogjk	0
+袁基	hlgy uhtq	0
+元流之子	flwi nanw ozz kzz	0
+源麦甜	nvdi htus lsir	0
+元梦	flwi aaxx	0
+元梦之星	flwi aaxx ozz jpsr	0
+原木风	vdiv amm esij	39
+院人	yifl ree	0
+猿神	hhlg jdss	3
+原神的	vdiv jdss dwkd	0
+原神二创	vdiv jdss irr ramd	3
+原神火神首曝	vdiv jdss ihh jdss qqik jjsn	0
+原神肯德基	vdiv jdss pwyi cgur uhtq	1
+原神纳塔全员	vdiv jdss kcre hsrh rjwe lcbv	0
+原生家庭图鉴	vdiv pss itsm mmgy wtir ugtj	0
+渊武	nkqm fkpi	0
+原箱	vdiv gajm	12
+鸳鸯戏	xamn comn bkgo	0
+愿与愁	vdir hfik miri	0
+园宅币	wflw igxi gujp	0
+阅档	tqlw aibj	7
+约尔	kwkd xivm	105
+粤居码	dqhk bjgs vbms	0
+月壤	wyy hasg	471
+悦鲜活	rqlw xqyv nlss	0
+悦也	rqlw oee	11
+粤政易	dqhk fptu jwcp	0
+约妆	kwkd qcnq	0
+云边的	inar socl dwkd	0
+云边有个	inar socl ewyz ruse	0
+云合	inar rhh	8
+云堇	inar sirg	28
+云璃	inar jtwn	54
+云玩	inar jflw	46
+云缨	inar kccc	1
+杂交版	ramj aksi ddbo	0
+咋解决的	lgub xsmp ibre dwkd	3
+在高铁上	euht agg ogof jvv	0
+再会长江	fcht rina ncc npgs	0
+在院	euht yifl	6
+早六	jzz akat	2
+早七	jzz xii	21
+早上坏	jzz jvv hvut	0
+早十	jzz gii	9
+泽禹	nbak glcj	10
+啫啫煲	lhjr lhjr elai	12
+贼离谱	ckez twcn dquj	3
+扎完了	feis iflw kee	3
+斋宫宗	tsre illv ijsm	0
+蘸豆	spei flqk	0
+战斗爽	ulkg igir osss	0
+战国袍	ulkg wjkd xwos	0
+战灰	ulkg eihz	46
+战至巅峰	ulkg dzz ugjc utdf	1
+张百乔	bncg vjrh mkay	0
+涨分	nbnc kmda	80
+张桂源	bncg ahht nvdi	0
+章昊	kjzl jfod	1
+张闿	bncg tuoj	2
+张凌赫赵今麦	bncg ihkt hkkk hsiz rkyi htus	0
+账清	cncb nhwy	1
+涨球	nbnc jfnk	111
+张天赋	bncg fodi cfkp	0
+掌瓦	ifss rww	0
+张万森	bncg fwbi aaam	0
+张晚意	bncg jxlw kjri	9
+张星特	bncg jpsr phkc	1
+张奕然	bncg todi whib	0
+找宝箱	fkgs ijkd gajm	14
+找搭子	fkgs fsrh kzz	2
+找领养	fkgs rkbc qoka	7
+招吗	fmlv lbmv	0
+赵小童	hsiz ivv kvll	0
+朝阳站	gjwy yjrf kulv	2
+这才是真实拍	toce kgpc jfpi gjka iiod fdbs	0
+折分	fdjs kmda	5
+这个赛道	toce ruse iskc qqoc	0
+这很难评	toce cggc beho dnqk	2
+这么抽象	toce gnap fdos xlts	0
+这么卷	toce gnap qoaj	0
+这么有实力	toce gnap ewyz iiod sll	3
+浙政钉	nfdj fptu ojdj	0
+折纸小鸟	fdjs kkxi ivv mnn	0
+真抽象	gjka fdos xlts	2
+振刀	fmcs mdd	18
+真的会写	gjka dwkd rina xhfi	2
+真嘟假嘟	gjka lhjy ebib lhjy	0
+真卷	gjka qoaj	14
+真理之下	gjka jvlw ozz jxx	0
+真逆天	gjka qwoc fodi	1
+真无敌了	gjka ffoi ltus kee	0
+真有实力	gjka ewyz iiod sll	16
+赈灾粮	cmcb iihm qkgg	26
+整板	altp adbo	67
+整顿职场	altp xwvc llka hycp	19
+正肩	fpii hwyh	6
+整懵了	altp rsuj kee	61
+整破防	altp vbps ytff	3
+征神	cfpi jdss	4
+睁眼看世界	jxby jggm fjms sii vrka	67
+制暴	pcmd jskn	3
+直播时	gjqi fgqv jkcr	0
+职场探索	llka hycp fxka gxos	0
+知到	jlvi dmdz	50
+至冬	dzz tiru	27
+智恩涵	jljr wori nynw	0
+支付宝碰一下	gboi ekcr ijkd vque fii jxx	0
+智己	jljr ojj	51
+智驾	jljr slbm	66
+职教高考	llka hktu agg hhkt	0
+智界	jljr vrka	0
+之了	ozz kee	0
+直面屏	gjqi smm bqso	17
+知妙	jlvi cigp	0
+芝小官	sozo ivv ibbo	0
+指性	fnjr rpsx	3
+职业间歇假	llka uee tjrm jwrx ebib	0
+挚缘	frkf kets	0
+制造焦虑	pcmd ploc eibh urih	122
+中餐厅杀青	lusv uxbk vjdh sami hwys	0
+中古店	lusv jgg mulv	26
+中华娘	lusv engi ckgg	2
+种门	mlus tmm	6
+中视频	lusv jcjs pivc	0
+中虾	lusv qjxc	0
+终于放下了	ktir fkci ttuf jxx kee	64
+周处除三害	whlv tubu yrfa laa idlv	8
+咒回	llej wlvw	9
+周深起名天才	whlv nxka hojz xlvx fodi kgpc	0
+周深新歌缝合	whlv nxka kadj jljx ktdo rhh	0
+周深演唱会	whlv nxka nifk ljjr rina	4
+周生如故	whlv pss clvn jtug	13
+周校	whlv aaks	4
+主包	kjwd wosb	30
+助播	jslq fgqv	9
+主打陪伴	kjwd fjds yklv eqak	3
+朱富贵	pkan iflv ljcb	2
+朱光玉	pkan ilwv jkdw	0
+铸牢	odkc ipnm	12
+主纱	kjwd kigp	4
+主套	kjwd oucd	1
+逐夏	tocs vjtu	1
+朱鸢	pkan kmni	1
+抓大鹅	fuzs odd gfkm	0
+抓灵兽	fuzs bihj qvfl	0
+抓娃娃点映	fuzs chht chht ulib jcod	0
+专精装	iekd qhwy qhag	1
+专卡	iekd jubv	5
+专培	iekd hklv	39
+转融券	xiek flcq qomd	14
+转融通	xiek flcq bsoc	30
+专项附加扣除	iekd pvcb yekc slvl flvs yrfa	788
+装到了	qhag dmdz kee	0
+庄国栋	mhtg wjkd axiv	0
+妆教	qcnq hktu	3
+妆造	qcnq ploc	105
+壮壮妈	qhsq qhsq cbmn	2
+追击队	docd awkk yref	0
+卓傲	ujzb ehwt	0
+卓耀	ujzb ilve	0
+紫盖	pnos qumy	7
+紫狗	pnos hwlv	0
+自己调	qii ojj dwhl	0
+自摸哥	qii fsjo jljl	0
+自染	qii nram	1
+自然的仙境	qii whib dwkd eusr hkjw	0
+自然流	qii whib nanw	0
+梓行点	akxm cicc ulib	0
+自选卡	qii pwoc jubv	0
+自印	qii kfaj	8
+紫原	pnos vdiv	0
+自愿赠与	qii vdir cqjj hfik	4
+自榨油	qii aigu ndos	9
+总力战	qlri sll ulkg	1
+走格子	hzz atlv kzz	41
+揍哭	fofo llhq	9
+罪宝	uufw ijkd	0
+最抽象	jlbo fdos xlts	0
+最离谱的	jlbo twcn dquj dwkd	351
+最强博主	jlbo blqc gnkc kjwd	0
+尊嘟	qpkc lhjy	0
+尊嘟假嘟	qpkc lhjy ebib lhjy	0
+尊嘟吗	qpkc lhjy lbmv	0
+座垫	mrrh frkh	248
+左奇函	epgz ojlv ynwk	0
+坐滩	rrht nbeh	0
+
+# 2026-12-08 新增：ACG 网络热词（1 词）
+阿黑颜	yjlv ghh kgcc	0

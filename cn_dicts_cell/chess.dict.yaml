@@ -1,0 +1,167 @@
+# Rime dictionary
+# encoding: utf-8
+# 象棋
+#
+---
+name: chess
+version: "2024-07-13"
+sort: by_weight
+...
+#象棋
+王天一	jww fodi fii	162
+捉双	fpzs bboo	19
+大子	odd kzz	96
+出动大子	wwkc insl odd kzz	5
+子力	kzz sll	384
+棋理	auqm jvlw	99
+串打	llus fjds	5
+炮碾丹砂	iwos vbsm watb vigp	5
+兑车	qlwr xjj	12
+抽将	fdos qxkc	0
+抽车	fdos xjj	7
+抽马	fdos bmm	1
+抽炮	fdos iwos	0
+将军抽车	qxkc xxjm fdos xjj	3
+将军抽马	qxkc xxjm fdos bmm	0
+将军抽炮	qxkc xxjm fdos iwos	0
+白脸将	dbb wrfn qxkc	11
+对面笑	bkco smm gmyz	3
+千里照面	mqq vll jmli smm	0
+双车挫	bboo xjj frrh	4
+双車挫	bboo dcc frrh	0
+重炮	mvlq iwos	211
+重炮杀	mvlq iwos sami	7
+夹车炮	oqkf xjj iwos	8
+闷宫	trim illv	20
+闷杀	trim sami	34
+铁门栓	ogof tmm arjw	15
+天地炮	fodi hoet iwos	10
+空头炮	ipgx iodr iwos	8
+挂角	fhht xsym	57
+八角马	kaa xsym bmm	8
+侧面虎	ecmd smm uhh	5
+拔簧马	febk gsdk bmm	5
+双马饮泉	bboo bmm xxqs dnsb	7
+车马冷着	xjj bmm irkb qjmy	3
+双照将	bboo jmli qxkc	1
+三进兵	laa ikoc dfka	3
+凤凰三点头	eboj edjw laa ulib iodr	0
+太监追黄帝	okdd ugum docd sdka aqxu	0
+送佛归殿	qooc ebka qbjk bske	3
+双车协士	bboo xjj gska hss	0
+双车夺士	bboo xjj okcd hss	0
+双车夺炮	bboo xjj okcd iwos	0
+将不死	qxkc vuu fxnb	0
+步步带将	pivi pivi sxuj qxkc	0
+三车闹士	laa xjj tauj hss	4
+平顶冠	nqkg jvcb xflk	1
+臣压君	hcc vhkd bglv	3
+借车使炮	esjr xjj efls iwos	1
+借车使马	esjr xjj efls bmm	1
+借炮使马	esjr iwos efls bmm	1
+一子多动	fii kzz xxxx insl	6
+马炮轻发	bmm iwos xbpg wbkd	0
+车留险地	xjj kvtm yrfn hoet	0
+马跳窝心	bmm pwii ilcr rii	0
+有象无飞	ewyz xlts ffoi yiri	1
+炮镇五子	iwos ogjk fbwi kzz	0
+无根车炮	ffoi aggm xjj iwos	0
+马看炮	bmm fjms iwos	0
+牛头滚	pnn iodr nakg	2
+兵五进一	dfka fbwi ikoc fii	4
+兵三进一	dfka laa ikoc fii	6
+兵七进一	dfka xii ikoc fii	7
+帅五进一	qujk fbwi ikoc fii	10
+将五进一	qxkc fbwi ikoc fii	1
+急进中兵	xbri ikoc lusv dfka	12
+急冲中兵	xbri ilus lusv dfka	0
+冲中兵	ilus lusv dfka	1
+冲卒	ilus arrg	1
+三七线	laa xii kfkg	1
+宫顶线	illv jvcb kfkg	5
+卒林线	arrg aamm kfkg	3
+橘中秘	akgl lusv mrgp	16
+梅花谱	agem senb dquj	3
+朱晋桢	pkan fujr aucb	0
+梦入神机	aaxx krr jdss aejm	22
+金鹏十八变	tjj wwmn gii kaa tboi	1
+适情雅趣	locs rhwy heha hlbo	16
+徐芝	crfa sozo	2
+陈学礼	yxiv nxkz jeis	0
+过河车	kocc njlv xjj	12
+巡河线	locc njlv kfkg	8
+巡河车	locc njlv xjj	12
+飞象	yiri xlts	91
+飞相	yiri ajmm	15
+敢死车	yltu fxnb xjj	0
+敢死炮	yltu fxnb iwos	3
+瞎眼狗	jidl jggm hwlv	2
+雷公炮	cvtv knaa iwos	9
+虎眼	uhh jggm	15
+虎眼炮	uhh jggm iwos	0
+城墙炮	hkyi hgql iwos	0
+顺炮	lvcb iwos	40
+列炮	fxmd iwos	17
+列手炮	fxmd fss iwos	1
+大列手炮	odd fxmd fss iwos	0
+弃子攻杀	anso kzz ptug sami	6
+弃车保帅	anso xjj elam qujk	34
+弃帅保车	anso qujk elam xjj	2
+直车对横车	gjqi xjj bkco asdk xjj	0
+窝心炮	ilcr rii iwos	2
+铁滑车	ogof nrgs xjj	13
+五六炮	fbwi akat iwos	3
+五七炮	fbwi xii iwos	3
+老兵搜山	hnbt dfka fdub uss	2
+绊马脚	kqak bmm whna	0
+绊马腿	kqak bmm wgoc	3
+别马腿	lsmd bmm wgoc	4
+无理手	ffoi jvlw fss	5
+古棋谱	jgg auqm dquj	1
+古谱	jgg dquj	34
+#国际象棋
+王车易位	jww xjj jwcp eklr	67
+无子可动	ffoi kzz jlvd insl	20
+吃过路兵	lgyi kocc ptlv dfka	20
+兵升变	dfka gsop tboi	13
+升变	gsop tboi	80
+白先黑后	dbb pwrn ghh dflv	0
+摸子走子	fsjo kzz hzz kzz	1
+行棋	cicc auqm	139
+#五子棋
+做棋	ejtu auqm	28
+连冲四	xocj ilus wwrw	1
+连冲三	xocj ilus laa	0
+二十六种开局	irr gii akat mlus fsoi bylv	6
+长连禁手	ncc xocj aajs fss	6
+三三禁	laa laa aajs	0
+三三禁手	laa laa aajs fss	9
+三手交换	laa fss aksi fxco	35
+五手两打	fbwi fss fcrr fjds	35
+直指开局	gjqi fnjr fsoi bylv	12
+溪月	nuno wyy	17
+疏星	ypaw jpsr	24
+雨月	cvv wyy	0
+松月	akna wyy	19
+丘月	dfij wyy	3
+游星	ntgk jpsr	75
+斜指开局	rfag fnjr fsoi bylv	12
+斜指	rfag fnjr	14
+长星	ncc jpsr	21
+峡月	uoqk wyy	7
+云月	inar wyy	33
+浦月	nnfs wyy	53
+岚月	uesi wyy	10
+斜月	rfag wyy	0
+名月	xlvx wyy	1
+冲四	ilus wwrw	34
+活三	nlss laa	69
+眠三	joxi laa	18
+跳二	pwii irr	0
+抓禁手	fuzs aajs fss	9
+#围棋
+中国围棋协会	lusv wjkd wayi auqm gska rina	4
+愚形	vriv fscp	5
+禁着点	aajs qjmy ulib	3
+高目	agg jmm	12
+提劫	fjfp hnsl	11
