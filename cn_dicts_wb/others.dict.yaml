@@ -6175,4 +6175,44 @@ sort: by_weight
 硅基流动	df,fg ad,wf iy,cq fc,ln	0
 灵波	vo,u0 ih,cy	5
 蚂蚁灵波	jc,g0 jy,qy vo,u0 ih,cy	0
+# 2026-12-17 新增：知乎热榜缺词（1 词）
+水分亏缺	ii,ii wv,b0 fn,v0 rm,nw	0
+
+# 2026-12-17 新增：AIHOT 开放接口语料挖词（26 词）
+词错率	yn,gk qa,jg yx,if	0
+高噪耳语	ym,kf kk,ks bg,hg yg,kg	0
+涉黄案	ih,it am,wu pv,su	0
+稀宇科技	tq,dh pg,fj tu,fh rf,cy	0
+亚秒级	go,gd ti,tt xe,yy	9
+词级	yn,gk xe,yy	4
+裸片	pu,js th,gn	12
+财季	mf,tt tb,f0	17
+归母	jv,g0 xg,ui	9
+共置	aw,u0 lf,hf	1
+矿商	dy,t0 um,wk	5
+二改	fg,g0 nt,y0	22
+声画	fn,r0 gl,bj	65
+首包	ut,hf qn,v0	0
+日榜	jj,jj su,py	35
+削峰	ie,jh mt,dh	15
+长会话	ta,yi wf,cu yt,dg	0
+扩画	ry,t0 gl,bj	0
+蓝潮	aj,tl if,je	0
+数据摄取	ov,ty rn,dg rb,cc bc,y0	0
+受限模式	ep,cu bv,ey sa,jd aa,d0	0
+身份感知	tm,dt ww,vn dg,kn td,kg	0
+推理钩子	rw,yg gj,fg qq,cy bb,bb	0
+弹幕翻译	xu,jf aj,dh to,ln yc,fh	0
+禾赛	tt,tt pf,jm	6
+近失	rp,k0 rw,i0	0
+
+# 2026-12-17 补充：手动补词（5 词）
+对敲	cf,y0 ym,kc	0
+扩列	ry,t0 gq,jh	50
+闻味	ub,d0 kf,iy	13
+闻闻味	ub,d0 ub,d0 kf,iy	0
+装糖	uf,ye oy,vk	1
+
+# 2026-12-17 补充：手动补词（1 词）
+检疫区	sw,gi um,ci aq,i0	0
 
