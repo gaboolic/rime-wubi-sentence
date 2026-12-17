@@ -6175,4 +6175,44 @@ sort: by_weight
 硅基流动	mg,gt zh,gt kb,oc;kb,00 bs,l0;bs,00	0
 灵波	bc,h0 kr,p0	5
 蚂蚁灵波	cn,m0 ci,bi bc,h0 kr,p0	0
+# 2026-12-17 新增：知乎热榜缺词（1 词）
+水分亏缺	ks,00 hp,d0;hp,00 ma,e0 an,jr;an,00	0
+
+# 2026-12-17 新增：AIHOT 开放接口语料挖词（26 词）
+词错率	sa,fd zl,or;zl,00 zi,wn;zi,00	0
+高噪耳语	gg,00 dd,de qe,00 sw,dk;sw,00	0
+涉黄案	ks,si nh,00 wb,em	0
+稀宇科技	xb,nr wf,ns xj,d0;xj,00 uc,i0	0
+亚秒级	fc,y0 xy,tp ic,j0	9
+词级	sa,fd ic,j0	4
+裸片	tq,em ap,00	12
+财季	on,tp xh,i0	17
+归母	pb,j0 km,00	9
+共置	lh,b0 yn,qf;yn,00	1
+矿商	mx,g0 im,hd;im,00	5
+二改	me,00 vh,p0;vh,00	22
+声画	gc,s0;gc,00 fq,mk	65
+首包	ho,i0;ho,00 nv,s0	0
+日榜	or,00 ei,wl	35
+削峰	yv,pd vh,af	15
+长会话	pc,00 jb,y0;jb,00 sa,s0;sa,00	0
+扩画	ux,g0 fq,mk	0
+蓝潮	lp,ra;lp,00 kn,ov	0
+数据摄取	pb,hp;pb,00 uc,cg;uc,00 uq,rr qr,y0;qr,00	0
+受限模式	yw,ry ti,g0 el,om pu,g0	0
+身份感知	zs,00 jh,pd;jh,00 nf,dh;nf,00 od,k0;od,00	0
+推理钩子	uu,i0;uu,00 nd,l0 zn,ks hi,00	0
+弹幕翻译	bh,qn lo,mr tp,qz;tp,00 sr,us	0
+禾赛	xh,00;xh,h0 wq,ho	6
+近失	tu,c0;tu,00 th,f0;th,00	0
+
+# 2026-12-17 补充：手动补词（5 词）
+对敲	rk,c0;rk,00 gh,p0	0
+扩列	ux,g0 gp,d0;gp,00	50
+闻味	aq,e0;aq,00 da,w0;da,00	13
+闻闻味	aq,e0;aq,00 aq,e0;aq,00 da,w0;da,00	0
+装糖	ag,ti px,bd;px,00	1
+
+# 2026-12-17 补充：手动补词（1 词）
+检疫区	ej,kf ar,s0 nb,i0;nb,00	0
 
