@@ -1,0 +1,7168 @@
+# Rime dictionary
+# encoding: utf-8
+# 地名 地铁
+#
+---
+name: place
+version: "2024-05-21"
+sort: by_weight
+...
+四道桥	bee lcuc ahrj	3
+桥户营	ahrj qh dokk	0
+上岸	os jvag	7202
+栗园庄	lam bfow uht	0
+小园	ix bfow	20
+石厂	qs vc	8
+苹果园	dalb jam bfow	60
+古城	og hkoi	1253
+八角游乐园	mb oai nigl jix bfow	5
+八宝山	mb iyid js	30
+玉泉路	yid dns xtkv	63
+五棵松	faw ajam amdm	81
+万寿路	fib qhc xtkv	5
+公主坟	mdm iyw hew	28
+军事博物馆	ogc ekvj rahc piws uite	33
+木樨地	am atnp hei	36
+南礼士路	rqlr cti hs xtkv	6
+复兴门	gjtp imb rm	31
+西单	lx ljrs	153
+天安门西	fmd iwn rm lx	8
+天安门东	fmd iwn rm gix	6
+王府井	yw uehc arj	244
+东单	gix ljrs	91
+建国门	vagi byid rm	42
+永安里	ins iwn el	9
+国贸	byid jfb	582
+大望路	md uyyw xtkv	25
+四惠	bee xnx	16
+四惠东	bee xnx gix	1
+积水潭	gkmb ns nljz	86
+鼓楼大街	vrdi atwn md whho	18
+安定门	iwn ifnz rm	23
+雍和宫	rowo gkv ikkv	155
+东直门	gix req rm	110
+东四十条	gix bee rs tam	14
+朝阳门	rjyv pjr rm	53
+北京站	obb dix wukv	127
+崇文门	jics ew rm	32
+前门	lyod rm	374
+和平门	gkv alb rm	10
+宣武门	ifjf fknz rm	37
+长椿街	kc amjr whho	5
+阜成门	wrs koi rm	26
+车公庄	gc mdm uht	9
+西直门	lx req rm	99
+天宫院	fmd ikkv pifo	1
+生物医药基地	ps piws tms doii rht hei	1
+义和庄	ici gkv uht	1
+黄村火车站	dumb ahc mh gc wukv	0
+黄村西大街	dumb ahc lx md whho	1
+清源路	nhyv nvdi xtkv	5
+枣园	aqae bfow	20
+高米店南	dg tm uukv rqlr	4
+高米店北	dg tm uukv obb	0
+西红门	lx ong rm	10
+新宫	walj ikkv	11
+公益西桥	mdm lmxm lx ahrj	1
+角门西	oai rm lx	0
+马家堡	bm iks ekah	6
+北京南站	obb dix rqlr wukv	48
+陶然亭	piwf yqmb dcd	40
+菜市口	dvam rrj kv	59
+灵境胡同	vmh hwje oyv qfkv	2
+西四	lx bee	40
+平安里	alb iwn el	18
+新街口	walj whho kv	146
+动物园	adsl piws bfow	1189
+国家图书馆	byid iks btae ooli uite	184
+魏公村	gwmg mdm ahc	33
+人民大学	ur ogq md iolz	183
+海淀黄庄	ngqm nifn dumb uht	19
+中关村	kls lmd ahc	458
+北京大学东门	obb dix md iolz gix rm	6
+圆明园	bkfb jyv bfow	553
+西苑	lx dyej	115
+北宫门	obb ikkv rm	17
+安河桥北	iwn nckv ahrj obb	22
+宋家庄	iam iks uht	27
+刘家窑	eod iks bwf	9
+蒲黄榆	dnaf dumb aufo	3
+天坛东门	fmd hadm gix rm	3
+磁器口	qljj kkqk kv	66
+灯市口	mcd rrj kv	10
+东四	gix bee	73
+张自忠路	jkc cz klnx xtkv	13
+北新桥	obb walj ahrj	31
+和平里北街	gkv alb el obb whho	3
+和平西桥	gkv alb lx ahrj	2
+惠新西街南口	xnx walj lx whho rqlr kv	1
+惠新西街北口	xnx walj lx whho obb kv	0
+大屯路东	md gjk xtkv gix	0
+北苑路北	obb dyej xtkv obb	0
+立水桥南	wl ns ahrj rqlr	0
+立水桥	wl ns ahrj	9
+天通苑南	fmd dauc dyej rqlr	0
+天通苑	fmd dauc dyej	59
+天通苑北	fmd dauc dyej obb	2
+潞城	nxtk hkoi	8
+东夏园	gix vstp bfow	0
+郝家府	hrmp iks uehc	0
+北运河东	obb aduc nckv gix	0
+北运河西	obb aduc nckv lx	0
+通州北关	dauc ifc obb lmd	1
+物资学院路	piws ahfb iolz pifo xtkv	0
+草房	djz qif	28
+常营	grj dokk	37
+黄渠	dumb ntea	3
+褡裢坡	sdsh sguc hgp	2
+青年路	hyv gak xtkv	20
+十里堡	rs el ekah	7
+金台路	tj dkv xtkv	3
+呼家楼	kwle iks atwn	13
+东大桥	gix md ahrj	15
+南锣鼓巷	rqlr vxyx vrdi dmos	211
+北海北	obb ngqm obb	11
+车公庄西	gc mdm uht lx	2
+白石桥南	db qs ahrj rqlr	0
+花园桥	debb bfow ahrj	2
+慈寿寺	ljjn qhc hhc	0
+海淀五路居	ngqm nifn faw xtkv tog	0
+田村	st ahc	104
+廖公庄	ukkw mdm uht	0
+西黄村	lx dumb ahc	7
+杨庄	aows uht	6
+金安桥	tj iwn ahrj	2
+焦化厂	omb ebb vc	15
+双合	ddi sh	10
+垡头	ekht amd	2
+欢乐谷景区	dhq jix mukv jdix tci	0
+南楼梓庄	rqlr atwn ajx uht	0
+化工	ebb ng	1657
+百子湾	vjr lz nyjg	20
+大郊亭	md rmcp dcd	1
+九龙山	fj qwp js	19
+广渠门外	ug ntea rm yub	2
+广渠门内	ug ntea rm qur	0
+桥湾	ahrj nyjg	1
+珠市口	ypmb rrj kv	12
+虎坊桥	th hif ahrj	13
+广安门内	ug iwn rm qur	3
+达官营	muc itek dokk	4
+湾子	nyjg lz	5
+北京西站	obb dix lx wukv	62
+中国美术馆	kls byid mmd aid uite	28
+什刹海	ers caod ngqm	101
+安德里北街	iwn wrxn el obb whho	0
+安华桥	iwn ebrs ahrj	2
+北土城	obb ht hkoi	12
+奥体中心	otmd eafi kls nx	48
+奥林匹克公园	otmd aam tee oee mdm bfow	32
+森林公园南门	aaam aam mdm bfow rqlr rm	1
+林萃桥	aam drur ahrj	0
+永泰庄	ins mns uht	4
+西小口	lx ix kv	3
+育新	rdyv walj	9
+霍营	soc dokk	9
+回龙观东大街	bkv qwp ddj gix md whho	0
+平西府	alb lx uehc	1
+育知路	rdyv mkv xtkv	0
+朱辛庄	pmb jx uht	1
+天桥	fmd ahrj	376
+永定门外	ins ifnz rm yub	1
+木樨园	am atnp bfow	5
+海户屯	ngqm qh gjk	1
+大红门南	md ong rm rqlr	0
+和义	gkv ici	44
+东高地	gix dg hei	5
+火箭万源	mh glyo fib nvdi	0
+五福堂	faw cfks ght	1
+德茂	wrxn dkw	5
+瀛海	ndwn ngqm	10
+郭公庄	dlpf mdm uht	1
+丰台科技园	qf dkv gars frdi bfow	9
+科怡路	gars bdkv xtkv	0
+丰台南路	qf dkv rqlr xtkv	0
+丰台东大街	qf dkv gix md whho	0
+七里庄	gq el uht	1
+六里桥	rmb el ahrj	10
+六里桥东	rmb el ahrj gix	0
+白堆子	db hoc lz	2
+巴沟	ob nidm	10
+苏州街	dsmb ifc whho	27
+知春里	mkv mjr el	4
+知春路	mkv mjr xtkv	28
+西土城	lx ht hkoi	8
+牡丹园	pht irt bfow	25
+健德门	evag wrxn rm	7
+安贞门	iwn ufb rm	1
+芍药居	diid doii tog	13
+太阳宫	mid pjr ikkv	30
+三元桥	ys fow ahrj	38
+亮马桥	dsj bm ahrj	33
+农业展览馆	osi vi tdlv lgdj uite	1
+团结湖	bewp ohkv noyv	7
+金台夕照	tj dkv yx jjkm	7
+双井	ddi arj	22
+劲松	dnsl amdm	41
+潘家园	nwts iks bfow	56
+十里河	rs el nckv	22
+分钟寺	mjd vkls hhc	4
+成寿寺	koi qhc hhc	0
+石榴庄	qs ajst uht	0
+大红门	md ong rm	18
+角门东	oai rm gix	5
+草桥	djz ahrj	14
+纪家庙	owj iks uui	2
+首经贸	lcz odng jfb	233
+丰台站	qf dkv wukv	1
+泥洼	ntbb nhht	4
+西局	lx tokv	1
+莲花桥	dguc debb ahrj	1
+西钓鱼台	lx viid tv dkv	2
+车道沟	gc lcuc nidm	1
+长春桥	kc mjr ahrj	3
+火器营	mh kkqk dokk	14
+大钟寺	md vkls hhc	13
+五道口	faw lcuc kv	423
+上地	os hei	0
+西二旗	lx ae igrq	73
+龙泽	qwp ndak	8
+回龙观	bkv qwp ddj	74
+北苑	obb dyej	68
+望京西	uyyw dix lx	2
+光熙门	iow jomb rm	1
+柳芳	ajm dif	4
+善各庄	mlkv tkv uht	1
+来广营	ftm ug dokk	23
+东湖渠	gix noyv ntea	0
+望京	uyyw dix	227
+阜通	wrs dauc	2
+望京南	uyyw dix rqlr	0
+将台	oyhc dkv	0
+东风北桥	gix sci obb ahrj	0
+枣营	aqae dokk	3
+朝阳公园	rjyv pjr mdm bfow	35
+平乐园	alb jix bfow	2
+北工大西门	obb ng md lx rm	1
+方庄	if uht	14
+景泰	jdix mns	91
+大井	md arj	37
+郭庄子	dlpf uht lz	0
+大瓦窑	md nw bwf	1
+园博园	bfow rahc bfow	32
+张郭庄	jkc dlpf uht	4
+俸伯	emak edb	7
+顺义	fvfb ici	128
+石门	qs rm	197
+南法信	rqlr nhdm eri	10
+后沙峪	hfkv niwp jmuk	1
+花梨坎	debb goam hhq	2
+国展	byid tdlv	13
+孙河	lix nckv	13
+马泉营	bm dns dokk	1
+崔各庄	joc tkv uht	1
+望京东	uyyw dix gix	0
+关庄	lmd uht	0
+安立路	iwn wl xtkv	2
+北沙滩	obb niwp ndoc	6
+六道口	rmb lcuc kv	14
+清华东路西口	nhyv ebrs gix xtkv lx kv	3
+北安河	obb iwn nckv	5
+温阳路	njxm pjr xtkv	0
+稻香湖路	gvij gjr noyv xtkv	0
+屯佃	gjk est	0
+永丰	ins qf	82
+永丰南	ins qf rqlr	0
+西北旺	lx obb jyw	15
+马连洼	bm guc nhht	4
+农大南路	osi md rqlr xtkv	0
+高碑店	dg qmrs uukv	18
+传媒大学	eati wdaa md iolz	102
+双桥	ddi ahrj	23
+管庄	gite uht	9
+八里桥	mb el ahrj	16
+通州北苑	dauc ifc obb dyej	5
+果园	jam bfow	422
+九棵树	fj ajam adhc	4
+梨园	goam bfow	134
+临河里	lgjr nckv el	0
+土桥	ht ahrj	3
+昌平西山口	jjr alb lx js kv	8
+十三陵景区	rs ys phmt jdix tci	2
+昌平	jjr alb	386
+昌平东关	jjr alb gix lmd	9
+北邵洼	obb jkpf nhht	0
+南邵	rqlr jkpf	2
+沙河高教园	niwp nckv dg hltp bfow	6
+沙河	niwp nckv	196
+巩华城	nsid ebrs hkoi	0
+生命科学园	ps sej gars iolz bfow	5
+阎村东	roij ahc gix	0
+苏庄	dsmb uht	1
+良乡南关	iig owp rqlr lmd	0
+良乡大学城西	iig owp md iolz hkoi lx	0
+良乡大学城	iig owp md iolz hkoi	8
+良乡大学城北	iig owp md iolz hkoi obb	0
+广阳城	ug pjr hkoi	0
+篱笆房	gejd gob qif	1
+长阳	kc pjr	66
+稻田	gvij st	219
+大葆台	md deka dkv	1
+颐和园西门	jvfb gkv bfow lx rm	3
+茶棚	duam ayyv	15
+万安	fib iwn	35
+植物园	areq piws bfow	352
+香山	gjr js	256
+紫草坞	nbus djz hxw	0
+阎村	roij ahc	2
+星城	jps hkoi	52
+大石河东	md qs nckv gix	0
+马各庄	bm tkv uht	4
+饶乐府	ugwo jix uehc	0
+房山城关	qif js hkoi lmd	0
+燕山	dfkm js	307
+肖村	iyv ahc	0
+小红门	ix ong rm	1
+旧宫	ljr ikkv	14
+亦庄桥	yi uht ahrj	0
+亦庄文化园	yi uht ew ebb bfow	0
+万源街	fib nvdi whho	0
+荣京东街	doam dix gix whho	1
+荣昌东街	doam jjr gix whho	0
+同济南路	qfkv nerj rqlr xtkv	0
+经海路	odng ngqm xtkv	6
+次渠南	ahq ntea rqlr	0
+次渠	ahq ntea	5
+亦庄火车站	yi uht mh gc wukv	0
+莘庄	djx uht	67
+外环路	yub ynb xtkv	5
+莲花路	dguc debb xtkv	9
+锦江乐园	vdrj nng jix bfow	3
+上海南站	os ngqm rqlr wukv	27
+漕宝路	nsjr iyid xtkv	15
+上海体育馆	os ngqm eafi rdyv uite	10
+徐家汇	wufa iks ntf	112
+衡山路	wtuo js xtkv	57
+常熟路	grj dlfm xtkv	24
+陕西南路	pmlb lx rqlr xtkv	31
+黄陂南路	dumb pgp rqlr xtkv	7
+人民广场	ur ogq ug hows	137
+新闸路	walj raj xtkv	12
+汉中路	ndi kls xtkv	6
+上海火车站	os ngqm mh gc wukv	26
+中山北路	kls js obb xtkv	31
+延长路	wngi kc xtkv	3
+上海马戏城	os ngqm bm dkg hkoi	0
+汶水路	new ns xtkv	1
+彭浦新村	vws naf walj ahc	1
+共康路	dmb ugl xtkv	0
+通河新村	dauc nckv walj ahc	3
+呼兰路	kwle lae xtkv	0
+共富新村	dmb ifks walj ahc	0
+宝安公路	iyid iwn mdm xtkv	0
+友谊西路	xdi cieq lx xtkv	4
+富锦路	ifks vdrj xtkv	1
+广兰路	ug lae xtkv	8
+金科路	tj gars xtkv	5
+张江高科	jkc nng dg gars	12
+龙阳路	qwp pjr xtkv	19
+世纪公园	ls owj mdm bfow	21
+上海科技馆	os ngqm gars frdi uite	19
+世纪大道	ls owj md lcuc	48
+东昌路	gix jjr xtkv	2
+陆家嘴	pajk iks knba	392
+南京东路	rqlr dix gix xtkv	61
+南京西路	rqlr dix lx xtkv	78
+静安寺	hyoo iwn hhc	88
+江苏路	nng dsmb xtkv	47
+中山公园	kls js mdm bfow	133
+娄山关路	twn js lmd xtkv	5
+威宁路	kfwn icd xtkv	1
+北新泾	obb walj ndng	2
+淞虹路	namd ing xtkv	3
+虹桥火车站	ing ahrj mh gc wukv	34
+徐泾东	wufa ndng gix	3
+浦东国际机场	naf gix byid pcs asj hows	13
+海天三路	ngqm fmd ys xtkv	2
+远东大道	fouc gix md lcuc	0
+凌空路	ahmt bng xtkv	1
+川沙	fc niwp	50
+华夏东路	ebrs vstp gix xtkv	0
+创新中路	ueod walj kls xtkv	0
+唐镇	uvkv vrem	11
+江杨北路	nng aows obb xtkv	1
+铁力路	vwmf sl xtkv	0
+友谊路	xdi cieq xtkv	13
+宝杨路	iyid aows xtkv	3
+水产路	ns wwp xtkv	1
+淞滨路	namd nilm xtkv	0
+张华浜	jkc ebrs nlfm	1
+淞发路	namd jdid xtkv	0
+长江南路	kc nng rqlr xtkv	0
+殷高西路	hvos dg lx xtkv	1
+江湾镇	nng nyjg vrem	4
+大柏树	md adb adhc	11
+赤峰路	hrmb jtqf xtkv	8
+虹口足球场	ing kv xz yfni hows	16
+东宝兴路	gix iyid imb xtkv	1
+宝山路	iyid js xtkv	4
+中潭路	kls nljz xtkv	2
+镇坪路	vrem halb xtkv	8
+曹杨路	sjr aows xtkv	4
+金沙江路	tj niwp nng xtkv	6
+延安西路	wngi iwn lx xtkv	19
+虹桥路	ing ahrj xtkv	7
+宜山路	ieq js xtkv	11
+漕溪路	nsjr nvjm xtkv	2
+龙漕路	qwp nsjr xtkv	2
+石龙路	qs qwp xtkv	0
+海伦路	ngqm eubb xtkv	10
+临平路	lgjr alb xtkv	0
+大连路	md guc xtkv	7
+杨树浦路	aows adhc naf xtkv	5
+浦东大道	naf gix md lcuc	4
+蓝村路	dlgx ahc xtkv	3
+塘桥	huvk ahrj	4
+南浦大桥	rqlr naf md ahrj	14
+西藏南路	lx dktj rqlr xtkv	6
+鲁班路	tjr ylyw xtkv	13
+大木桥路	md am ahrj xtkv	3
+东安路	gix iwn xtkv	7
+上海体育场	os ngqm eafi rdyv hows	8
+闵行开发区	rew woc fdn jdid tci	4
+文井路	ew arj xtkv	0
+华宁路	ebrs icd xtkv	3
+金平路	tj alb xtkv	1
+东川路	gix fc xtkv	30
+春申路	mjr is xtkv	4
+银都路	vig hjpf xtkv	3
+颛桥	jkvf ahrj	9
+北桥	obb ahrj	26
+剑川路	ufio fc xtkv	3
+江川路	nng fc xtkv	4
+西渡	lx nudd	92
+萧塘	dvrm huvk	0
+奉浦大道	mak naf md lcuc	0
+环城东路	ynb hkoi gix xtkv	4
+望园路	uyyw bfow xtkv	0
+金海湖	tj ngqm noyv	6
+奉贤新城	mak ldfb walj hkoi	5
+东方体育中心	gix if eafi rdyv kls nx	5
+灵岩南路	vmh jqs rqlr xtkv	0
+上南路	os rqlr xtkv	3
+华夏西路	ebrs vstp lx xtkv	0
+高青路	dg hyv xtkv	1
+东明路	gix jyv xtkv	5
+高科西路	dg gars lx xtkv	2
+临沂新村	lgjr nlj walj ahc	3
+上海儿童医学中心	os ngqm ee wel tms iolz kls nx	10
+源深体育中心	nvdi noma eafi rdyv kls nx	1
+民生路	ogq ps xtkv	12
+北洋泾路	obb nmi ndng xtkv	0
+德平路	wrxn alb xtkv	1
+云山路	adm js xtkv	0
+金桥路	tj ahrj xtkv	1
+博兴路	rahc imb xtkv	0
+五莲路	faw dguc xtkv	0
+巨峰路	tek jtqf xtkv	3
+东靖路	gix whyv xtkv	0
+五洲大道	faw nifc md lcuc	1
+洲海路	nifc ngqm xtkv	0
+外高桥保税区南	yub dg ahrj ekam glke tci rqlr	0
+航津路	orsj nvak xtkv	0
+外高桥保税区北	yub dg ahrj ekam glke tci obb	0
+港城路	ndmo hkoi xtkv	2
+花木路	debb am xtkv	8
+芳华路	dif ebrs xtkv	5
+锦绣路	vdrj ogrn xtkv	3
+杨高南路	aows dg rqlr xtkv	3
+云台路	adm dkv xtkv	0
+耀华路	ioko ebrs xtkv	1
+长清路	kc nhyv xtkv	0
+后滩	hfkv ndoc	6
+龙华中路	qwp ebrs kls xtkv	9
+肇嘉浜路	qtva vskv nlfm xtkv	16
+昌平路	jjr alb xtkv	3
+长寿路	kc qhc xtkv	4
+岚皋路	jsci dmrs xtkv	4
+新村路	walj ahc xtkv	2
+大华三路	md ebrs ys xtkv	0
+行知路	woc mkv xtkv	0
+大场镇	md hows vrem	3
+场中路	hows kls xtkv	1
+上大路	os md xtkv	10
+南陈路	rqlr pgix xtkv	2
+上海大学	os ngqm md iolz	1209
+祁华路	cpf ebrs xtkv	1
+顾村公园	vevf ahc mdm bfow	1
+刘行	eod woc	2
+潘广路	nwts ug xtkv	0
+罗南新村	xyx rqlr walj ahc	1
+美兰湖	mmd lae noyv	4
+沈杜公路	noee aht mdm xtkv	1
+联航路	llmd orsj xtkv	0
+江月路	nng yv xtkv	1
+浦江镇	naf nng vrem	8
+芦恒路	dqh bfjf xtkv	1
+凌兆新村	ahmt eaae walj ahc	3
+杨思	aows snx	26
+成山路	koi js xtkv	1
+中华艺术宫	kls ebrs doi aid ikkv	12
+陆家浜路	pajk iks nlfm xtkv	4
+老西门	hbb lx rm	19
+大世界	md ls surj	371
+曲阜路	vq wrs xtkv	4
+中兴路	kls imb xtkv	9
+西藏北路	lx dktj obb xtkv	1
+曲阳路	vq pjr xtkv	2
+四平路	bee alb xtkv	39
+鞍山新村	piwn js walj ahc	0
+江浦路	nng naf xtkv	1
+黄兴路	dumb imb xtkv	5
+延吉中路	wngi hkv kls xtkv	0
+黄兴公园	dumb imb mdm bfow	4
+翔殷路	mkkx hvos xtkv	10
+嫩江路	wakt nng xtkv	0
+市光路	rrj iow xtkv	0
+曹路	sjr xtkv	7
+民雷路	ogq sst xtkv	0
+顾唐路	vevf uvkv xtkv	1
+金海路	tj ngqm xtkv	4
+金吉路	tj hkv xtkv	0
+金桥	tj ahrj	86
+台儿庄路	dkv ee uht xtkv	1
+蓝天路	dlgx fmd xtkv	3
+芳甸路	dif ist xtkv	3
+杨高中路	aows dg kls xtkv	0
+商城路	rlqk hkoi xtkv	8
+小南门	ix rqlr rm	31
+马当路	bm ivj xtkv	10
+打浦桥	fcd naf ahrj	12
+嘉善路	vskv mlkv xtkv	11
+桂林路	ahht aam xtkv	9
+漕河泾开发区	nsjr nckv ndng fdn jdid tci	1
+合川路	sh fc xtkv	1
+星中路	jps kls xtkv	0
+七宝	gq iyid	141
+中春路	kls mjr xtkv	1
+九亭	fj dcd	14
+泗泾	nbee ndng	16
+佘山	ucs js	49
+洞泾	nqfk ndng	2
+松江大学城	amdm nng md iolz hkoi	55
+松江新城	amdm nng walj hkoi	10
+松江体育中心	amdm nng eafi rdyv kls nx	1
+醉白池	lrur db nei	1
+松江南站	amdm nng rqlr wukv	5
+新江湾城	walj nng nyjg hkoi	4
+殷高东路	hvos dg gix xtkv	0
+三门路	ys rm xtkv	0
+江湾体育场	nng nyjg eafi rdyv hows	7
+五角场	faw oai hows	131
+国权路	byid adi xtkv	8
+同济大学	qfkv nerj md iolz	891
+邮电新村	upf hd walj ahc	1
+四川北路	bee fc obb xtkv	24
+天潼路	fmd nwel xtkv	0
+豫园	lokk bfow	32
+新天地	walj fmd hei	413
+上海图书馆	os ngqm btae ooli uite	46
+交通大学	rmci dauc md iolz	230
+宋园路	iam bfow xtkv	2
+伊犁路	evwp gopn xtkv	0
+水城路	ns hkoi xtkv	0
+龙溪路	qwp nvjm xtkv	0
+龙柏新村	qwp adb walj ahc	6
+紫藤路	nbus dyln xtkv	2
+航中路	orsj kls xtkv	0
+上海动物园	os ngqm adsl piws bfow	14
+嘉定北	vskv ifnz obb	5
+嘉定西	vskv ifnz lx	1
+白银路	db vig xtkv	0
+嘉定新城	vskv ifnz walj hkoi	12
+马陆	bm pajk	16
+南翔	rqlr mkkx	35
+桃浦新村	aeaa naf walj ahc	0
+武威路	fknz kfwn xtkv	0
+祁连山路	cpf guc js xtkv	1
+李子园	alz lz bfow	5
+上海西站	os ngqm lx wukv	1
+真如	remb wkv	508
+枫桥路	asci ahrj xtkv	0
+隆德路	ptfp wrxn xtkv	0
+上海游泳馆	os ngqm nigl nins uite	1
+龙华	qwp ebrs	149
+云锦路	adm vdrj xtkv	2
+龙耀路	qwp ioko xtkv	1
+三林	ys aam	26
+三林东	ys aam gix	1
+浦三路	naf ys xtkv	1
+御桥	wgfe ahrj	6
+罗山路	xyx js xtkv	1
+秀沿路	grn nskv xtkv	3
+康新公路	ugl walj mdm xtkv	1
+迪士尼	uuc hs tbb	3943
+上海赛车场	os ngqm idmf gc hows	6
+昌吉东路	jjr hkv gix xtkv	0
+上海汽车城	os ngqm niq gc hkoi	5
+安亭	iwn dcd	25
+兆丰路	eaae qf xtkv	0
+光明路	iow jyv xtkv	5
+花桥	debb ahrj	25
+七莘路	gq djx xtkv	1
+虹莘路	ing djx xtkv	0
+顾戴路	vevf rksm xtkv	1
+东兰路	gix lae xtkv	0
+虹梅路	ing agqm xtkv	17
+虹漕路	ing nsjr xtkv	1
+桂林公园	ahht aam mdm bfow	0
+国际客运中心	byid pcs itkv aduc kls nx	4
+提篮桥	fjfn glgx ahrj	13
+江浦公园	nng naf mdm bfow	0
+宁国路	icd byid xtkv	4
+隆昌路	ptfp jjr xtkv	3
+爱国路	voxd byid xtkv	3
+复兴岛	gjtp imb xjs	3
+东陆路	gix pajk xtkv	0
+杨高北路	aows dg obb xtkv	2
+金京路	tj dix xtkv	0
+申江路	is nng xtkv	1
+金运路	tj aduc xtkv	1
+金沙江西路	tj niwp nng lx xtkv	0
+丰庄	qf uht	2
+祁连山南路	cpf guc js rqlr xtkv	0
+真北路	remb obb xtkv	0
+大渡河路	md nudd nckv xtkv	2
+武宁路	fknz icd xtkv	5
+江宁路	nng icd xtkv	7
+自然博物馆	cz yqmb rahc piws uite	0
+淮海中路	noc ngqm kls xtkv	78
+世博会博物馆	ls rahc uadm rahc piws uite	2
+世博大道	ls rahc md lcuc	4
+华鹏路	ebrs yyxn xtkv	0
+下南路	cx rqlr xtkv	0
+北蔡	obb dycs	4
+陈春路	pgix mjr xtkv	0
+莲溪路	dguc nvjm xtkv	0
+华夏中路	ebrs vstp kls xtkv	0
+中科路	kls gars xtkv	2
+学林路	iolz aam xtkv	0
+张江路	jkc nng xtkv	0
+周浦东	ihkv naf gix	2
+鹤沙航城	ooxn niwp orsj hkoi	0
+航头东	orsj amd gix	0
+新场	walj hows	26
+野生动物园	elv ps adsl piws bfow	75
+惠南	xnx rqlr	6
+惠南东	xnx rqlr gix	1
+书院	ooli pifo	1090
+临港大道	lgjr ndmo md lcuc	1
+滴水湖	nrlo ns noyv	47
+诸光路	chjr iow xtkv	2
+蟠龙路	iwts qwp xtkv	0
+徐盈路	wufa rdxm xtkv	1
+徐泾北城	wufa ndng obb hkoi	0
+嘉松中路	vskv amdm kls xtkv	0
+赵巷	hci dmos	4
+汇金路	ntf tj xtkv	0
+青浦新城	hyv naf walj hkoi	5
+漕盈路	nsjr rdxm xtkv	0
+淀山湖大道	nifn js noyv md lcuc	1
+朱家角	pmb iks oai	22
+东方绿舟	gix if ovns oz	4
+三鲁公路	ys tjr mdm xtkv	0
+闵瑞路	rew yjke xtkv	0
+浦航路	naf orsj xtkv	0
+东城一路	gix hkoi fi xtkv	0
+汇臻路	ntf umgh xtkv	1
+西塱	lx ivdh	0
+坑口	hrsj kv	57
+花地湾	debb hei nyjg	2
+芳村	dif ahc	30
+黄沙	dumb niwp	335
+陈家祠	pgix iks cofk	10
+西门口	lx rm kv	7
+公园前	mdm bfow lyod	14
+农讲所	osi carj wlj	5
+烈士陵园	fyom hs phmt bfow	93
+东山口	gix js kv	18
+杨箕	aows grq	2
+体育西路	eafi rdyv lx xtkv	4
+体育中心	eafi rdyv kls nx	74
+广州东站	ug ifc gix wukv	10
+广州南站	ug ifc rqlr wukv	21
+石壁	qs tkjh	106
+会江	uadm nng	0
+南浦	rqlr naf	26
+洛溪	ntkv nvjm	0
+南洲	rqlr nifc	10
+东晓南	gix jgwo rqlr	2
+江泰路	nng mns xtkv	0
+昌岗	jjr jqci	2
+江南西	nng rqlr lx	9
+市二宫	rrj ae ikkv	1
+海珠广场	ngqm ypmb ug hows	1
+纪念堂	owj uion ght	42
+越秀公园	hkti grn mdm bfow	12
+广州火车站	ug ifc mh gc wukv	24
+三元里	ys fow el	47
+飞翔公园	oae mkkx mdm bfow	0
+白云公园	db adm mdm bfow	0
+白云文化广场	db adm ew ebb ug hows	0
+萧岗	dvrm jqci	0
+江夏	nng vstp	210
+黄边	dumb suc	4
+嘉禾望岗	vskv gh uyyw jqci	5
+番禺广场	wtst vv ug hows	1
+市桥	rrj ahrj	4
+汉溪长隆	ndi nvjm kc ptfp	0
+大石	md qs	275
+厦滘	vvst nomk	0
+沥滘	nvsl nomk	1
+大塘	md huvk	12
+客村	itkv ahc	6
+广州塔	ug ifc hdsh	73
+珠江新城	ypmb nng walj hkoi	95
+石牌桥	qs tmrs ahrj	12
+岗顶	jqci cvfb	11
+华师	ebrs lfrj	1118
+五山	faw js	46
+天河客运站	fmd nckv itkv aduc wukv	5
+高增	dg hljj	25
+人和	ur gkv	3367
+龙归	qwp lvj	5
+白云大道北	db adm md lcuc obb	0
+永泰	ins mns	57
+同和	qfkv gkv	0
+京溪南方医院	dix nvjm rqlr if tms pifo	0
+梅花园	agqm debb bfow	7
+燕塘	dfkm huvk	7
+林和西	aam gkv lx	8
+黄村	dumb ahc	36
+车陂	gc pgp	7
+车陂南	gc pgp rqlr	3
+万胜围	fib yps baoi	3
+官洲	itek nifc	2
+大学城北	md iolz hkoi obb	0
+大学城南	md iolz hkoi rqlr	3
+新造	walj pkuc	167
+石碁	qs rqs	1
+海傍	ngqm erli	0
+低涌	ejgi ndai	0
+东涌	gix ndai	11
+庆盛	umd koxm	7
+黄阁汽车城	dumb rtkv niq gc hkoi	0
+黄阁	dumb rtkv	0
+蕉门	domb rm	4
+金洲	tj nifc	16
+飞沙角	oae niwp oai	0
+广隆	ug ptfp	7
+大涌	md ndai	6
+塘坑	huvk hrsj	3
+南横	rqlr adum	3
+南沙客运港	rqlr niwp itkv aduc ndmo	0
+滘口	nomk kv	2
+坦尾	hjfi tgm	1
+中山八	kls js mb	2
+西场	lx hows	0
+西村	lx ahc	225
+小北	ix obb	457
+淘金	niwf tj	406
+区庄	tci uht	2
+五羊邨	faw mi gjpf	0
+猎德	qdjr wrxn	6
+潭村	nljz ahc	4
+员村	kfb ahc	5
+科韵路	gars wjia xtkv	16
+东圃	gix baf	5
+三溪	ys nvjm	7
+鱼珠	tv ypmb	7
+大沙地	md niwp hei	3
+大沙东	md niwp gix	0
+文冲	ew akls	0
+香雪	gjr svj	37
+萝岗	dxyx jqci	10
+苏元	dsmb fow	23
+暹岗	jouc jqci	0
+金峰	tj jtqf	14
+黄陂	dumb pgp	29
+高塘石	dg huvk qs	0
+柯木塱	ackv am ivdh	0
+龙洞	qwp nqfk	40
+长湴	kc nlvi	0
+天平架	fmd alb skam	0
+沙河顶	niwp nckv cvfb	1
+黄花岗	dumb debb jqci	8
+东湖	gix noyv	248
+团一大广场	bewp fi md ug hows	0
+北京路	obb dix xtkv	36
+一德路	fi wrxn xtkv	10
+文化公园	ew ebb mdm bfow	15
+如意坊	wkv wjnx hif	1
+河沙	nckv niwp	78
+沙贝	niwp fb	2
+横沙	adum niwp	0
+浔峰岗	nvhc jtqf jqci	0
+板桥	ahdi ahrj	53
+员岗	kfb jqci	1
+南村万博	rqlr ahc fib rahc	0
+钟村	vkls ahc	3
+谢村	cuhc ahc	4
+凤凰新村	sdi sdyw walj ahc	0
+沙园	niwp bfow	0
+宝岗大道	iyid jqci md lcuc	5
+晓港	jgwo ndmo	0
+中大	kls md	1237
+鹭江	xtkx nng	15
+赤岗	hrmb jqci	7
+磨碟沙	vqs qlam niwp	2
+新港东	walj ndmo gix	0
+琶洲	yyob nifc	21
+清塘	nhyv huvk	4
+清布	nhyv xrj	1
+莲塘	dguc huvk	12
+马鞍山公园	bm piwn js mdm bfow	0
+花都广场	debb hjpf ug hows	0
+花果山公园	debb jam js mdm bfow	0
+花城路	debb hkoi xtkv	0
+广州北站	ug ifc obb wukv	2
+花都汽车城	debb hjpf niq gc hkoi	0
+飞鹅岭	oae wfkx juid	0
+裕丰围	smuk qf baoi	0
+双岗	ddi jqci	3
+南海神庙	rqlr ngqm cis uui	3
+夏园	vstp bfow	1
+南岗	rqlr jqci	8
+沙村	niwp ahc	60
+白江	db nng	2
+新塘	walj huvk	29
+官湖	itek noyv	5
+新沙	walj niwp	5
+白云东平	db adm gix alb	0
+夏良	vstp iig	0
+太和	mid gkv	0
+竹料	gz tars	6
+钟落潭	vkls dntk nljz	2
+马沥	bm nvsl	0
+新和	walj gkv	0
+太平	mid alb	1318
+神岗	cis jqci	0
+赤草	hrmb djz	0
+从化客运站	uur ebb itkv aduc wukv	0
+东风	gix sci	1439
+红卫	ong efi	50
+新南	walj rqlr	121
+枫下	asci cx	0
+知识城	mkv ckmb hkoi	12
+何棠下	eckv gam cx	0
+旺村	jyw ahc	0
+汤村	nows ahc	1
+镇龙北	vrem qwp obb	0
+镇龙	vrem qwp	0
+镇龙西	vrem qwp lx	0
+中新	kls walj	6
+坑贝	hrsj fb	0
+凤岗	sdi jqci	3
+朱村	pmb ahc	4
+山田	js st	373
+钟岗	vkls jqci	0
+增城广场	hljj hkoi ug hows	0
+海心沙	ngqm nx niwp	11
+大剧院	md tood pifo	224
+花城大道	debb hkoi md lcuc	2
+妇儿中心	wvj ee kls nx	1
+黄埔大道	dumb haf md lcuc	7
+天河南	fmd nckv rqlr	2
+体育中心南	eafi rdyv kls nx rqlr	0
+石溪	qs nvjm	74
+燕岗	dfkm jqci	1
+沙涌	niwp ndai	0
+鹤洞	ooxn nqfk	1
+菊树	ditm adhc	1
+龙溪	qwp nvjm	13
+金融高新区	tj fkqi dg walj tci	0
+千灯湖	jq mcd noyv	4
+礌岗	qsst jqci	0
+南桂路	rqlr ahht xtkv	0
+桂城	ahht hkoi	3
+朝安	rjyv iwn	5
+普君北路	lvjr vwkv obb xtkv	0
+祖庙	ceq uui	51
+同济路	qfkv nerj xtkv	0
+季华园	glz ebrs bfow	0
+魁奇路	mars mckv xtkv	2
+澜石	nral qs	0
+世纪莲	ls owj dguc	3
+东平	gix alb	84
+新城东	walj hkoi gix	0
+罗湖	xyx noyv	126
+老街	hbb whho	354
+科学馆	gars iolz uite	38
+华强路	ebrs jkic xtkv	1
+岗厦	jqci vvst	3
+会展中心	uadm tdlv kls nx	99
+购物公园	fidm piws mdm bfow	11
+香蜜湖	gjr inwi noyv	16
+车公庙	gc mdm uui	26
+竹子林	gz lz aam	17
+侨城东	ehrj hkoi gix	5
+华侨城	ebrs ehrj hkoi	141
+世界之窗	ls surj kz botp	114
+白石洲	db qs nifc	17
+高新园	dg walj bfow	19
+深大	noma md	1428
+桃园	aeaa bfow	413
+大新	md walj	2
+鲤鱼门	tel tv rm	7
+前海湾	lyod ngqm nyjg	4
+新安	walj iwn	118
+宝安中心	iyid iwn kls nx	2
+宝体	iyid eafi	0
+坪洲	halb nifc	0
+西乡	lx owp	99
+固戍	bog kid	7
+后瑞	hfkv yjke	3
+机场东	asj hows gix	6
+赤湾	hrmb nyjg	4
+蛇口港	iibb kv ndmo	6
+海上世界	ngqm os ls surj	43
+水湾	ns nyjg	15
+东角头	gix oai amd	5
+湾厦	nyjg vvst	5
+海月	ngqm yv	22
+登良	dfkl iig	1
+后海	hfkv ngqm	217
+科苑	gars dyej	14
+红树湾南	ong adhc nyjg rqlr	1
+侨城北	ehrj hkoi obb	0
+深康	noma ugl	2
+安托山	iwn fwgq js	4
+侨香	ehrj gjr	6
+香蜜	gjr inwi	36
+香梅北	gjr agqm obb	0
+景田	jdix st	21
+莲花西	dguc debb lx	1
+福田	cfks st	762
+市民中心	rrj ogq kls nx	75
+岗厦北	jqci vvst obb	1
+华强北	ebrs jkic obb	270
+燕南	dfkm rqlr	240
+湖贝	noyv fb	4
+黄贝岭	dumb fb juid	5
+新秀	walj grn	1129
+益田	lmxm st	10
+石厦	qs vvst	6
+少年宫	iwp gak ikkv	146
+莲花村	dguc debb ahc	6
+华新	ebrs walj	16
+通新岭	dauc walj juid	0
+红岭	ong juid	51
+晒布	jlx xrj	16
+翠竹	kkrr gz	58
+田贝	st fb	1
+水贝	ns fb	102
+草埔	djz haf	1
+布吉	xrj hkv	32
+木棉湾	am adrj nyjg	2
+大芬	md dmjd	5
+丹竹头	irt gz amd	0
+六约	rmb oiid	0
+横岗	adum jqci	9
+永湖	ins noyv	0
+荷坳	deck hjsl	0
+大运	md aduc	90
+爱联	voxd llmd	2
+吉祥	hkv cmi	468
+龙城广场	qwp hkoi ug hows	2
+南联	rqlr llmd	17
+双龙	ddi qwp	108
+福田口岸	cfks st kv jvag	17
+福民	cfks ogq	9
+莲花北	dguc debb obb	0
+上梅林	os agqm aam	7
+民乐	ogq jix	716
+白石龙	db qs qwp	8
+深圳北站	noma hfc obb wukv	29
+红山	ong js	177
+上塘	os huvk	8
+龙胜	qwp yps	4
+清湖	nhyv noyv	9
+临海	lgjr ngqm	186
+宝华	iyid ebrs	93
+翻身	wtsk us	2038
+灵芝	vmh dkz	270
+洪浪北	ndmb niig obb	1
+兴东	imb gix	4
+留仙洞	jst ejs nqfk	3
+西丽	lx fqqj	38
+大学城	md iolz hkoi	755
+塘朗	huvk ivdy	9
+长岭陂	kc juid pgp	2
+民治	ogq ndkv	45
+五和	faw gkv	0
+坂田	hhdi st	128
+杨美	aows mmd	1
+上水径	os ns wdng	2
+下水径	cx ns wdng	0
+长龙	kc qwp	110
+百鸽笼	vjr sxn gqwp	0
+布心	xrj nx	0
+太安	mid iwn	12
+怡景	bdkv jdix	1
+西丽湖	lx fqqj noyv	3
+茶光	duam iow	0
+珠光	ypmb iow	123
+龙井	qwp arj	200
+桃源村	aeaa nvdi ahc	14
+深云	noma adm	0
+农林	osi aam	364
+上沙	os niwp	5
+沙尾	niwp tgm	6
+皇岗村	dyw jqci ahc	0
+皇岗口岸	dyw jqci kv jvag	9
+赤尾	hrmb tgm	5
+华强南	ebrs jkic rqlr	3
+黄木岗	dumb am jqci	0
+八卦岭	mb hhub juid	12
+红岭北	ong juid obb	1
+笋岗	gvwp jqci	2
+洪湖	ndmb noyv	41
+深湾	noma nyjg	2
+深圳湾公园	noma hfc nyjg mdm bfow	29
+下沙	cx niwp	126
+香梅	gjr agqm	38
+梅景	agqm jdix	1
+下梅林	cx agqm aam	2
+梅村	agqm ahc	16
+孖岭	llz juid	0
+银湖	vig noyv	24
+泥岗	ntbb jqci	43
+园岭	bfow juid	10
+鹿丹村	hl irt ahc	0
+人民南	ur ogq rqlr	0
+向西村	ox lx ahc	5
+文锦	ew vdrj	13
+碧头	ydqs amd	1
+松岗	amdm jqci	28
+后亭	hfkv dcd	1
+沙井	niwp arj	35
+马安山	bm iwn js	0
+塘尾	huvk tgm	0
+桥头	ahrj amd	208
+福永	cfks ins	25
+机场北	asj hows obb	10
+机场	asj hows	4075
+碧海湾	ydqs ngqm nyjg	1
+宝安	iyid iwn	156
+南山	rqlr js	796
+汉口北	ndi kv obb	1
+滠口新城	nldd kv walj hkoi	0
+滕子岗	ylmn lz jqci	0
+堤角	hjfn oai	4
+新荣	walj doam	10
+丹水池	irt ns nei	0
+徐州新村	wufa ifc walj ahc	0
+二七路	ae gq xtkv	1
+头道街	amd lcuc whho	2
+黄浦路	dumb naf xtkv	1
+三阳路	ys pjr xtkv	5
+大智路	md mkjr xtkv	6
+循礼门	whrs cti rm	4
+利济北路	god nerj obb xtkv	0
+崇仁路	jics eae xtkv	1
+硚口路	qhrj kv xtkv	0
+太平洋	mid alb nmi	2279
+宗关	ics lmd	1
+汉西一路	ndi lx fi xtkv	1
+古田四路	og st bee xtkv	1
+古田三路	og st ys xtkv	1
+古田二路	og st ae xtkv	1
+古田一路	og st fi xtkv	0
+舵落口	oibb dntk kv	0
+竹叶海	gz krs ngqm	1
+额头湾	itkf amd nyjg	0
+五环大道	faw ynb md lcuc	0
+东吴大道	gix kfmd md lcuc	0
+码头潭公园	qbm amd nljz mdm bfow	0
+三店	ys uukv	7
+径河	wdng nckv	0
+佛祖岭	ejrj ceq juid	0
+藏龙东街	dktj qwp gix whho	0
+秀湖	grn noyv	17
+金融港北	tj fkqi ndmo obb	0
+黄龙山路	dumb qwp js xtkv	0
+光谷火车站	iow mukv mh gc wukv	1
+佳园路	ehht bfow xtkv	0
+光谷大道	iow mukv md lcuc	7
+华中科技大学	ebrs kls gars frdi md iolz	639
+珞雄路	ytkv xdoc xtkv	1
+光谷广场	iow mukv ug hows	11
+杨家湾	aows iks nyjg	12
+虎泉	th dns	10
+广埠屯	ug hwrs gjk	24
+街道口	whho lcuc kv	54
+宝通寺	iyid dauc hhc	9
+中南路	kls rqlr xtkv	6
+洪山广场	ndmb js ug hows	5
+小龟山	ix ohd js	0
+螃蟹岬	irli oaji jaj	4
+积玉桥	gkmb yid ahrj	5
+江汉路	nng ndi xtkv	96
+王家墩东	yw iks hdlt gix	1
+范湖	dnej noyv	3
+汉口火车站	ndi kv mh gc wukv	10
+长港路	kc ndmo xtkv	0
+常青花园	grj hyv debb bfow	2
+金银潭	tj vig nljz	5
+常青城	grj hyv hkoi	0
+宏图大道	ixdm btae md lcuc	0
+盘龙城	oxm qwp hkoi	38
+巨龙大道	tek qwp md lcuc	0
+宋家岗	iam iks jqci	0
+航空总部	orsj bng lknx wkpf	1
+天河机场	fmd nckv asj hows	8
+沌阳大道	ngjk pjr md lcuc	0
+东风公司	gix sci mdm ofkv	7
+三角湖	ys oai noyv	2
+汉阳客运站	ndi pjr itkv aduc wukv	0
+四新大道	bee walj md lcuc	0
+陶家岭	piwf iks juid	0
+龙阳村	qwp pjr ahc	0
+王家湾	yw iks nyjg	14
+双墩	ddi hdlt	16
+武汉商务区	fknz ndi rlqk tsl tci	0
+云飞路	adm oae xtkv	0
+菱角湖	dhmt oai noyv	1
+香港路	gjr ndmo xtkv	5
+惠济二路	xnx nerj ae xtkv	0
+赵家条	hci iks tam	0
+罗家庄	xyx iks uht	0
+二七小路	ae gq ix xtkv	0
+兴业路	imb vi xtkv	4
+后湖大道	hfkv noyv md lcuc	0
+市民之家	rrj ogq kz iks	2
+黄金口	dumb tj kv	5
+孟家铺	lxm iks vaf	0
+永安堂	ins iwn ght	0
+玉龙路	yid qwp xtkv	0
+十里铺	rs el vaf	32
+七里庙	gq el uui	0
+五里墩	faw el hdlt	7
+汉阳火车站	ndi pjr mh gc wukv	1
+钟家村	vkls iks ahc	7
+拦江路	flae nng xtkv	0
+复兴路	gjtp imb xtkv	30
+首义路	lcz ici xtkv	0
+武昌火车站	fknz jjr mh gc wukv	13
+梅苑小区	agqm dyej ix tci	0
+楚河汉街	aaon nckv ndi whho	42
+青鱼嘴	hyv tv knba	0
+东亭	gix dcd	5
+岳家嘴	lfjs iks knba	2
+铁机路	vwmf asj xtkv	1
+罗家港	xyx iks ndmo	0
+园林路	bfow aam xtkv	1
+仁和路	eae gkv xtkv	3
+工业四路	ng vi bee xtkv	0
+杨春湖	aows mjr noyv	2
+武汉火车站	fknz ndi mh gc wukv	7
+金银湖公园	tj vig noyv mdm bfow	0
+金银湖	tj vig noyv	1
+园博园北	bfow rahc bfow obb	0
+轻工大学	gdng ng md iolz	4
+杨汊湖	aows ndid noyv	0
+石桥	qs ahrj	123
+唐家墩	uvkv iks hdlt	1
+三眼桥	ys sig ahrj	3
+苗栗路	dst lam xtkv	2
+六渡桥	rmb nudd ahrj	10
+汉正街	ndi fnz whho	27
+武胜路	fknz yps xtkv	7
+琴台	yyuo dkv	21
+马鹦路	bm ffwx xtkv	0
+建港	vagi ndmo	8
+前进村	lyod aruc ahc	0
+国博中心北	byid rahc kls nx obb	0
+国博中心南	byid rahc kls nx rqlr	0
+老关村	hbb lmd ahc	0
+江城大道	nng hkoi md lcuc	0
+车城东路	gc hkoi gix xtkv	0
+常码头	grj qbm amd	0
+取水楼	ldi ns atwn	0
+徐家棚	wufa iks ayyv	3
+湖北大学	noyv obb md iolz	231
+新河街	walj nckv whho	0
+小东门	ix gix rm	19
+瑞安街	yjke iwn whho	0
+建安街	vagi iwn whho	0
+湖工大	noyv ng md	9
+野芷湖	elv dnz noyv	2
+新路村	walj xtkv ahc	0
+大花岭	md debb juid	2
+江夏客厅	nng vstp itkv vcd	0
+谭鑫培公园	cljz tttj hwkv mdm bfow	2
+北华街	obb ebrs whho	0
+纸坊大街	ojgq hif md whho	0
+青龙山地铁小镇	hyv qwp js hei vwmf ix vrem	0
+金潭路	tj nljz xtkv	0
+塔子湖	hdsh lz noyv	1
+中一路	kls fi xtkv	0
+竹叶山	gz krs js	0
+徐东	wufa gix	24
+汪家墩	nyw iks hdlt	0
+湖口	noyv kv	46
+光谷同济医院	iow mukv qfkv nerj tms pifo	0
+光谷生物园	iow mukv ps piws bfow	0
+光谷四路	iow mukv bee xtkv	1
+光谷五路	iow mukv faw xtkv	0
+光谷六路	iow mukv rmb xtkv	0
+豹澥	piid noap	0
+光谷七路	iow mukv gq xtkv	0
+长岭山	kc juid js	0
+未来一路	ww ftm fi xtkv	0
+未来三路	ww ftm ys xtkv	0
+左岭	xng juid	12
+百步亭花园路	vjr nix dcd debb bfow xtkv	1
+新荣客运站	walj doam itkv aduc wukv	0
+幸福湾	hlrs cfks nyjg	0
+朱家河	pmb iks nckv	0
+谌家矶	crti iks qsj	1
+青龙	hyv qwp	589
+高车	dg gc	29
+武湖	fknz noyv	0
+沙口	niwp kv	47
+军民村	ogc ogq ahc	0
+武生院	fknz ps pifo	0
+阳逻	pjr xyuc	83
+阳逻开发区	pjr xyuc fdn jdid tci	0
+施岗	igei jqci	0
+金台	tj dkv	29
+刘园	eod bfow	0
+瑞景新苑	yjke jdix walj dyej	0
+佳园里	ehht bfow el	0
+本溪路	afi nvjm xtkv	0
+勤俭道	pasl eufi lcuc	0
+洪湖里	ndmb noyv el	0
+西站	lx wukv	50
+西北角	lx obb oai	149
+西南角	lx rqlr oai	104
+二纬路	ae oaoi xtkv	0
+海光寺	ngqm iow hhc	2
+鞍山道	piwn js lcuc	3
+营口道	dokk kv lcuc	5
+小白楼	ix db atwn	21
+下瓦房	cx nw qif	1
+南楼	rqlr atwn	49
+土城	ht hkoi	50
+陈塘庄	pgix huvk uht	1
+华山里	ebrs js el	0
+财经大学	fewp odng md iolz	221
+双林	ddi aam	27
+李楼	alz atwn	1
+滨海国际机场	nilm ngqm byid pcs asj hows	1
+空港经济区	bng ndmo odng nerj tci	1
+国山路	byid js xtkv	0
+登州路	dfkl ifc xtkv	8
+屿东城	jsfi gix hkoi	0
+翠阜新村	kkrr wrs walj ahc	0
+靖江路	whyv nng xtkv	0
+顺驰桥	fvfb bei ahrj	0
+远洋国际中心	fouc nmi byid pcs kls nx	16
+天津站	fmd nvak wukv	36
+建国道	vagi byid lcuc	0
+东南角	gix rqlr oai	94
+鼓楼	vrdi atwn	312
+广开四马路	ug fdn bee bm xtkv	1
+长虹公园	kc ing mdm bfow	0
+咸阳路	kfkv pjr xtkv	0
+芥园西道	durj bfow lx lcuc	0
+卞兴	icx imb	0
+曹庄	sjr uht	4
+小淀	ix nifn	0
+丰产河	qf wwp nckv	0
+华北集团	ebrs obb oam bewp	5
+天士力	fmd hs sl	54
+宜兴埠	ieq imb hwrs	1
+张兴庄	jkc imb uht	0
+铁东路	vwmf gix xtkv	0
+北站	obb wukv	115
+中山路	kls js xtkv	316
+金狮桥	tj qlfr ahrj	0
+津湾广场	nvak nyjg ug hows	7
+和平路	gkv alb xtkv	12
+西康路	lx ugl xtkv	8
+吴家窑	kfmd iks bwf	0
+天塔	fmd hdsh	9
+周邓纪念馆	ihkv dpf owj uion uite	1
+红旗南路	ong igrq rqlr xtkv	0
+王顶堤	yw cvfb hjfn	2
+华苑	ebrs dyej	7
+高新区	dg walj tci	284
+学府工业区	iolz uehc ng vi tci	0
+杨伍庄	aows efaw uht	0
+南站	rqlr wukv	88
+中医一附院	kls tms fi pehc pifo	1
+昌凌路	jjr ahmt xtkv	0
+凌宾路	ahmt ilfm xtkv	0
+肿瘤医院	ykls ljst tms pifo	349
+天津宾馆	fmd nvak ilfm uite	1
+文化中心	ew ebb kls nx	255
+西南楼	lx rqlr atwn	0
+直沽	req nog	6
+津塘路	nvak huvk xtkv	0
+成林道	koi aam lcuc	0
+幸福公园	hlrs cfks mdm bfow	2
+月牙河	yv xi nckv	1
+金钟河大街	tj vkls nckv md whho	0
+建昌道	vagi jjr lcuc	0
+思源路	snx nvdi xtkv	0
+志成路	hnx koi xtkv	0
+宜兴埠北	ieq imb hwrs obb	0
+辽河北道	luc nckv obb lcuc	0
+淮河道	noc nckv lcuc	0
+职业大学	lkmb vi md iolz	30
+北辰道	obb lc lcuc	0
+丹河北道	irt nckv obb lcuc	0
+北辰科技园北	obb lc gars frdi bfow obb	0
+南孙庄	rqlr lix uht	0
+南何庄	rqlr eckv uht	0
+大毕庄	md bbrs uht	0
+金钟街	tj vkls whho	0
+徐庄子	wufa uht lz	0
+民权门	ogq adi rm	0
+北宁公园	obb icd mdm bfow	1
+新开河	walj fdn nckv	3
+外院附中	yub pifo pehc kls	0
+天泰路	fmd mns xtkv	0
+北竹林	obb gz aam	0
+人民医院	ur ogq tms pifo	260
+宜宾道	ieq ilfm lcuc	0
+鞍山西道	piwn js lx lcuc	2
+天拖	fmd fgei	0
+一中心医院	fi kls nx tms pifo	1
+迎风道	jeuc sci lcuc	0
+南翠屏	rqlr kkrr tldn	0
+水上公园东路	ns os mdm bfow gix xtkv	0
+乐园道	jix bfow lcuc	0
+尖山路	imd js xtkv	1
+黑牛城道	xh pn hkoi lcuc	0
+梅江道	agqm nng lcuc	0
+左江道	xng nng lcuc	0
+梅江公园	agqm nng mdm bfow	0
+梅江会展中心	agqm nng uadm tdlv kls nx	1
+解放南路	oajp itp rqlr xtkv	12
+洞庭路	nqfk ungi xtkv	0
+梅林路	agqm aam xtkv	0
+东海路	gix ngqm xtkv	2
+太湖路	mid noyv xtkv	1
+市民广场	rrj ogq ug hows	13
+泰达	mns muc	90
+塘沽	huvk nog	45
+胡家园	oyv iks bfow	0
+钢管公司	vqci gite mdm ofkv	0
+军粮城	ogc tiig hkoi	1
+小东庄	ix gix uht	0
+东丽开发区	gix fqqj fdn jdid tci	0
+新立	walj wl	32
+张贵庄	jkc kofb uht	0
+二号桥	ae ksk ahrj	2
+一号桥	fi ksk ahrj	6
+中山门	kls js rm	7
+东兴路	gix imb xtkv	0
+十一经路	rs fi odng xtkv	0
+大王庄	md yw uht	7
+空港新城江宁	bng ndmo walj hkoi nng icd	0
+禄口机场	cvns kv asj hows	9
+翔宇路南	mkkx ifem xtkv rqlr	0
+翔宇路北	mkkx ifem xtkv obb	0
+正方中路	fnz if kls xtkv	3
+吉印大道	hkv jfej md lcuc	0
+翠屏山	kkrr tldn js	21
+南京南站	rqlr dix rqlr wukv	30
+中国药科大学	kls byid doii gars md iolz	62
+南京交院	rqlr dix rmci pifo	1
+龙眠大道	qwp sogq md lcuc	2
+天印大道	fmd jfej md lcuc	0
+竹山路	gz js xtkv	1
+小龙湾	ix qwp nyjg	0
+百家湖	vjr iks noyv	8
+胜太路	yps mid xtkv	0
+河定桥	nckv ifnz ahrj	0
+双龙大道	ddi qwp md lcuc	0
+花神庙	debb cis uui	4
+软件大道	ghq epn md lcuc	3
+天隆寺	fmd ptfp hhc	0
+安德门	iwn wrxn rm	16
+中华门	kls ebrs rm	25
+三山街	ys js whho	6
+张府园	jkc uehc bfow	5
+珠江路	ypmb nng xtkv	15
+玄武门	rji fknz rm	189
+新模范马路	walj adjm dnej bm xtkv	1
+南京站	rqlr dix wukv	58
+红山动物园	ong js adsl piws bfow	4
+迈皋桥	fiuc dmrs ahrj	12
+油坊桥	nui hif ahrj	0
+雨润大街	sv nryw md whho	0
+元通	fow dauc	20
+奥体东	otmd eafi gix	5
+兴隆大街	imb ptfp md whho	0
+集庆门大街	oam umd rm md whho	1
+莫愁湖	djmd gmnx noyv	19
+汉中门	ndi kls rm	8
+上海路	os ngqm xtkv	22
+大行宫	md woc ikkv	13
+西安门	lx iwn rm	11
+明故宫	jyv otp ikkv	19
+苜蓿园	dsm diej bfow	6
+下马坊	cx bm hif	14
+孝陵卫	hlz phmt efi	15
+钟灵街	vkls vmh whho	6
+马群	bm vwkm	42
+金马路	tj bm xtkv	0
+仙鹤门	ejs ooxn rm	4
+学则路	iolz fod xtkv	12
+仙林中心	ejs aam kls nx	4
+羊山公园	mi js mdm bfow	5
+南大仙林校区	rqlr md ejs aam armc tci	3
+经天路	odng fmd xtkv	8
+高家冲	dg iks akls	0
+林山	aam js	43
+桥林新城	ahrj aam walj hkoi	0
+石碛河	qs qhfb nckv	0
+双垅	ddi hqwp	0
+兰花塘	lae debb huvk	0
+马骡圩	bm bsus hfem	0
+刘村	eod ahc	8
+天保	fmd ekam	58
+高庙路	dg uui xtkv	1
+吴侯街	kfmd eems whho	2
+平良大街	alb iig md whho	0
+永初路	ins sjd xtkv	0
+贾西	lfb lx	19
+春江路	mjr nng xtkv	0
+铁心桥	vwmf nx ahrj	1
+景明佳园	jdix jyv ehht bfow	0
+秣周东路	gwm ihkv gix xtkv	1
+东大九龙湖校区	gix md fj qwp noyv armc tci	5
+诚信大道	ckoi eri md lcuc	0
+九龙湖	fj qwp noyv	84
+天元西路	fmd fow lx xtkv	0
+胜太西路	yps mid lx xtkv	0
+宏运大道	ixdm aduc md lcuc	0
+明发广场	jyv jdid ug hows	2
+大明路	md jyv xtkv	0
+卡子门	oub lz rm	3
+雨花门	sv debb rm	1
+武定门	fknz ifnz rm	6
+夫子庙	mf lz uui	99
+常府街	grj uehc whho	0
+浮桥	nvlz ahrj	94
+鸡鸣寺	dxn kxn hhc	69
+小市	ix rrj	12
+五塘广场	faw huvk ug hows	0
+上元门	os fow rm	3
+柳洲东路	ajm nifc gix xtkv	0
+天润城	fmd nryw hkoi	2
+泰冯路	mns abm xtkv	0
+东大成贤学院	gix md koi ldfb iolz pifo	1
+星火路	jps mh xtkv	1
+林场	aam hows	184
+龙江	qwp nng	84
+云南路	adm rqlr xtkv	11
+九华山	fj ebrs js	58
+岗子村	jqci lz ahc	0
+蒋王庙	doyh yw uui	1
+聚宝山	ldea iyid js	1
+汇通路	ntf dauc xtkv	1
+灵山	vmh js	268
+东流	gix nrde	68
+孟北	lxm obb	0
+西岗桦墅	lx jqci aebr elht	0
+仙林湖	ejs aam noyv	12
+柘塘	aqs huvk	0
+空港新城溧水	bng ndmo walj hkoi nlam ns	0
+群力	vwkm sl	17
+卧龙湖	jub qwp noyv	0
+溧水	nlam ns	26
+中山湖	kls js noyv	0
+幸庄	hlrs uht	0
+无想山	fqi asnx js	3
+泰山新村	mns js walj ahc	1
+高新开发区	dg walj fdn jdid tci	4
+信息工程大学	eri cnx ng gkyw md iolz	7
+卸甲甸	gfne aj ist	0
+大厂	md vc	11397
+葛塘	djit huvk	1
+长芦	kc dqh	15
+化工园	ebb ng bfow	2
+六合开发区	rmb sh fdn jdid tci	0
+龙池	qwp nei	34
+雄州	xdoc ifc	21
+凤凰山公园	sdi sdyw js mdm bfow	0
+方州广场	if ifc ug hows	0
+沈桥	noee ahrj	0
+八百桥	mb vjr ahrj	0
+金牛湖	tj pn noyv	4
+铜山	vqfk js	19
+石湫	qs ngmh	0
+明觉	jyv iodj	17
+团结圩	bewp ohkv hfem	0
+高淳	dg ndlz	23
+小行	ix woc	34
+中胜	kls yps	2
+梦都大街	aayx hjpf md whho	2
+绿博园	ovns rahc bfow	3
+江心洲	nng nx nifc	33
+临江	lgjr nng	123
+浦口万汇城	naf kv fib ntf hkoi	0
+南京工业大学	rqlr dix ng vi md iolz	94
+龙华路	qwp ebrs xtkv	1
+文德路	ew wrxn xtkv	3
+雨山路	sv js xtkv	16
+欣澳	lhq notm	1
+堅尼地城	jdht tbb hei hkoi	0
+香港大學	gjr ndmo md iccl	10
+西營盤	lx mmok osxm	0
+上環	os yxfs	9
+中環	kls yxfs	21
+金鐘	tj twel	3
+灣仔	nruj elz	15
+銅鑼灣	tqfk txuo nruj	6
+天后	fmd hfkv	2799
+炮台山	mios dkv js	6
+北角	obb oai	32
+鰂魚涌	olod ov ndai	0
+太古	mid og	207
+西灣河	lx nruj nckv	0
+筲箕灣	giyv grq nruj	1
+杏花邨	akv debb gjpf	0
+柴灣	nbam nruj	0
+海洋公園	ngqm nmi mdm bhks	2
+黃竹坑	daum gz hrsj	0
+利東	god ajr	0
+海怡半島	ngqm bdkv lak qjs	0
+紅磡	ung qrts	5
+尖東	imd ajr	0
+柯士甸	ackv hs ist	4
+南昌	rqlr jjr	701
+美孚	mmd vlz	69
+荃灣西	duyw nruj lx	0
+錦上路	tdrj os xtkv	0
+元朗	fow ivdy	88
+朗屏	ivdy tldn	0
+天水圍	fmd ns baw	0
+兆康	eaae ugl	4
+屯門	gjk em	0
+荃灣	duyw nruj	1
+大窩口	md bcg kv	0
+葵興	ddfm iqfm	0
+葵芳	ddfm dif	0
+荔景	dsss jdix	5
+荔枝角	dsss ardi oai	2
+長沙灣	mc niwp nruj	0
+深水埗	noma ns hnix	90
+太子	mid lz	5183
+旺角	jyw oai	175
+油麻地	nui vm hei	44
+佐敦	exng dltp	49
+尖沙咀	imd niwp keq	186
+康城	ugl hkoi	60
+將軍澳	tyhc oxc notm	1
+調景嶺	rihk jdix juil	0
+油塘	nui huvk	2
+寶琳	iywl yaam	1
+東涌	ajr ndai	0
+青衣	hyv rsi	233
+奧運	owtm oxuc	34
+九龍	fj wyub	12
+香港	gjr ndmo	20906
+旺角東	jyw oai ajr	0
+九龍塘	fj wyub huvk	3
+大圍	md baw	0
+沙田	niwp st	108
+火炭	mh jxmh	22
+大學	md iccl	508
+大埔墟	md haf htvi	6
+粉嶺	tmjd juil	0
+上水	os ns	134
+落馬洲	dntk cm nifc	0
+羅湖	xuoc noyv	0
+機場	ajju hjfw	30
+博覽館	rahc jgxg vite	0
+黃埔	daum haf	5
+何文田	eckv ew st	1
+石硤尾	qs qmuu tgm	3
+樂富	djja ifks	0
+黃大仙	daum md ejs	1
+鑽石山	tpel qs js	1
+彩虹	vaws ing	1677
+九龍灣	fj wyub nruj	0
+牛頭角	pn fkll oai	0
+觀塘	dkkg huvk	8
+藍田	djgx st	3
+車公廟	xc mdm urjy	0
+沙田圍	niwp st baw	0
+第一城	gjlw fi hkoi	57
+石門	qs em	3
+大水坑	md ns hrsj	14
+恆安	bfyf iwn	1
+馬鞍山	cm piwn js	1
+烏溪沙	qw nvjm niwp	0
+小什字	ix ers ilz	5
+较场口	grmc hows kv	13
+七星岗	gq jps jqci	9
+两路口	fquu xtkv kv	13
+鹅岭	wfkx juid	34
+大坪	md halb	6
+石油路	qs nui xtkv	2
+歇台子	jiuh dkv lz	0
+石桥铺	qs ahrj vaf	2
+高庙村	dg uui ahc	1
+马家岩	bm iks jqs	1
+小龙坎	ix qwp hhq	63
+沙坪坝	niwp halb hfb	49
+杨公桥	aows mdm ahrj	7
+烈士墓	fyom hs djmh	19
+石井坡	qs arj hgp	2
+双碑	ddi qmrs	2
+赖家桥	akof iks ahrj	1
+微电园	wfsj hd bfow	0
+陈家桥	pgix iks ahrj	0
+尖顶坡	imd cvfb hgp	0
+临江门	lgjr nng rm	6
+黄花园	dumb debb bfow	4
+大溪沟	md nvjm nidm	0
+曾家岩	ljjr iks jqs	5
+牛角沱	pn oai nibb	5
+李子坝	alz lz hfb	21
+佛图关	ejrj btae lmd	7
+袁家岗	hksi iks jqci	1
+谢家湾	cuhc iks nyjg	2
+杨家坪	aows iks halb	9
+大堰村	md htjw ahc	1
+马王场	bm yw hows	1
+平安	alb iwn	3731
+大渡口	md nudd kv	15
+新山村	walj js ahc	0
+天堂堡	fmd ght ekah	0
+建桥	vagi ahrj	65
+金家湾	tj iks nyjg	4
+刘家坝	eod iks hfb	0
+白居寺	db tog hhc	5
+大江	md nng	242
+鱼洞	tv nqfk	6
+金竹	tj gz	5
+鱼胡路	tv oyv xtkv	0
+学堂湾	iolz ght nyjg	0
+大山村	md js ahc	2
+花溪	debb nvjm	32
+岔路口	mjjs xtkv kv	217
+九公里	fj mdm el	5
+麒龙	hrq qwp	0
+八公里	mb mdm el	37
+二塘	ae huvk	2
+六公里	rmb mdm el	20
+五公里	faw mdm el	462
+四公里	bee mdm el	43
+南坪	rqlr halb	48
+工贸	ng jfb	39
+铜元局	vqfk fow tokv	2
+华新街	ebrs walj whho	0
+观音桥	ddj wjr ahrj	48
+红旗河沟	ong igrq nckv nidm	5
+嘉州路	vskv ifc xtkv	0
+郑家院子	lmpf iks pifo lz	0
+唐家院子	uvkv iks pifo lz	1
+狮子坪	qlfr lz halb	1
+重庆北站南广场	jel umd obb wukv rqlr ug hows	0
+龙头寺	qwp amd hhc	2
+童家院子	wel iks pifo lz	0
+金渝	tj nufo	2
+金童路	tj wel xtkv	1
+鸳鸯	yexn qmxn	424
+翠云	kkrr adm	6
+长福路	kc cfks xtkv	0
+回兴	bkv imb	2
+碧津	ydqs nvak	0
+双凤桥	ddi sdi ahrj	0
+空港广场	bng ndmo ug hows	0
+高堡湖	dg ekah noyv	0
+观月路	ddj yv xtkv	0
+莲花	dguc debb	1008
+举人坝	imak ur hfb	0
+唐家沱	uvkv iks nibb	0
+太平冲	mid alb akls	0
+黑石子	xh qs lz	6
+寸滩	hc ndoc	4
+保税港	ekam glke ndmo	2
+头塘	amd huvk	0
+重庆北站北广场	jel umd obb wukv obb ug hows	0
+民安大道	ogq iwn md lcuc	0
+大石坝	md qs hfb	3
+大龙山	md qwp js	1
+冉家坝	qht iks hfb	4
+幸福广场	hlrs cfks ug hows	0
+和睦路	gkv shmh xtkv	0
+重光	jel iow	113
+湖霞街	noyv stad whho	0
+丹鹤	irt ooxn	1
+园博中心	bfow rahc kls nx	0
+茶园	duam bfow	190
+邱家湾	lfpf iks nyjg	0
+长生桥	kc ps ahrj	1
+刘家坪	eod iks halb	1
+上新街	os walj whho	20
+江北城	nng obb hkoi	1
+五里店	faw el uukv	4
+红土地	ong ht hei	42
+黄泥塝	dumb ntbb hrli	0
+花卉园	debb rdn bfow	3
+光电园	iow hd bfow	3
+大竹林	md gz aam	2
+康庄	ugl uht	84
+九曲河	fj vq nckv	0
+礼嘉	cti vskv	2
+金山寺	tj js hhc	70
+曹家湾	sjr iks nyjg	1
+蔡家	dycs iks	50
+向家岗	ox iks jqci	0
+龙凤溪	qwp sdi nvjm	0
+状元碑	oqq fow qmrs	2
+天生	fmd ps	8530
+北碚	obb qwkv	80
+悦来	blke ftm	7
+国博中心	byid rahc kls nx	1
+高义口	dg ici kv	0
+黄茅坪	dumb dlwp halb	0
+欢乐谷	dhq jix mukv	176
+鲤鱼池	tel tv nei	0
+龙头寺公园	qwp amd hhc mdm bfow	1
+民心佳园	ogq nx ehht bfow	0
+三亚湾	ys fvi nyjg	7
+上湾路	os nyjg xtkv	0
+环山公园	ynb js mdm bfow	0
+长河	kc nckv	190
+渝北广场	nufo obb ug hows	0
+鹿山	hl js	12
+中央公园东	kls qmd mdm bfow gix	0
+中央公园	kls qmd mdm bfow	138
+中央公园西	kls qmd mdm bfow lx	2
+王家庄	yw iks uht	13
+重庆图书馆	jel umd btae ooli uite	4
+沙正街	niwp fnz whho	1
+玉带山	yid dorj js	0
+体育公园	eafi rdyv mdm bfow	26
+动步公园	adsl nix mdm bfow	0
+洪湖东路	ndmb noyv gix xtkv	0
+渝鲁	nufo tjr	0
+涂山	nufa js	57
+海棠溪	ngqm gam nvjm	3
+南湖	rqlr noyv	281
+海峡路	ngqm jmlb xtkv	0
+湘湖	nasm noyv	6
+滨康路	nilm ugl xtkv	0
+西兴	lx imb	25
+滨和路	nilm gkv xtkv	0
+江陵路	nng phmt xtkv	6
+近江	luc nng	96
+婺江路	lwtw nng xtkv	1
+城站	hkoi wukv	47
+定安路	ifnz iwn xtkv	4
+龙翔桥	qwp mkkx ahrj	8
+凤起路	sdi hwj xtkv	11
+武林广场	fknz aam ug hows	14
+西湖文化广场	lx noyv ew ebb ug hows	4
+打铁关	fcd vwmf lmd	5
+闸弄口	raj ydn kv	6
+火车东站	mh gc gix wukv	11
+彭埠	vws hwrs	3
+七堡	gq ekah	3
+九和路	fj gkv xtkv	0
+九堡	fj ekah	7
+客运中心	itkv aduc kls nx	12
+下沙西	cx niwp lx	0
+金沙湖	tj niwp noyv	9
+高沙路	dg niwp xtkv	0
+文泽路	ew ndak xtkv	1
+文海南路	ew ngqm rqlr xtkv	6
+云水	adm ns	37
+下沙江滨	cx niwp nng nilm	7
+乔司南	hrj ofkv rqlr	1
+乔司	hrj ofkv	4
+翁梅	mdkk agqm	0
+余杭高铁站	ufam arsj dg vwmf wukv	1
+南苑	rqlr dyej	88
+临平	lgjr alb	20
+朝阳	rjyv pjr	1152
+曹家桥	sjr iks ahrj	0
+潘水	nwts ns	0
+人民路	ur ogq xtkv	70
+杭发厂	arsj jdid vc	0
+建设一路	vagi css fi xtkv	0
+建设三路	vagi css ys xtkv	0
+振宁路	flc icd xtkv	0
+飞虹路	oae ing xtkv	10
+盈丰路	rdxm qf xtkv	0
+钱江世纪城	vfkg nng ls owj hkoi	8
+钱江路	vfkg nng xtkv	0
+庆春广场	umd mjr ug hows	1
+庆菱路	umd dhmt xtkv	0
+建国北路	vagi byid obb xtkv	2
+中河北路	kls nckv obb xtkv	0
+武林门	fknz aam rm	15
+沈塘桥	noee huvk ahrj	5
+学院路	iolz pifo xtkv	140
+古翠路	og kkrr xtkv	1
+丰潭路	qf nljz xtkv	0
+文新	ew walj	25
+三坝	ys hfb	6
+虾龙圩	icx qwp hfem	0
+三墩	ys hdlt	12
+墩祥街	hdlt cmi whho	0
+金家渡	tj iks nudd	0
+白洋	db nmi	9
+杜甫村	aht af ahc	0
+良渚	iig nhjr	506
+浦沿	naf nskv	8
+杨家墩	aows iks hdlt	1
+中医药大学	kls tms doii md iolz	168
+联庄	llmd uht	3
+水澄桥	ns ndfl ahrj	0
+南星桥	rqlr jps ahrj	2
+甬江路	dai nng xtkv	0
+城星路	hkoi jps xtkv	0
+江锦路	nng vdrj xtkv	0
+景芳	jdix dif	5
+新风	walj sci	599
+黎明广场	giwn jyv ug hows	0
+滂江街	nrli nng whho	0
+东中街	gix kls whho	2
+中街	kls whho	44
+怀远门	bnb fouc rm	3
+青年大街	hyv gak md whho	1
+南市场	rqlr rrj hows	1
+太原街	mid vdix whho	11
+沈阳站	noee pjr wukv	11
+云峰北街	adm jtqf obb whho	0
+铁西广场	vwmf lx ug hows	0
+保工街	ekam ng whho	0
+启工街	qkv ng whho	0
+重工街	jel ng whho	0
+迎宾路	jeuc ilfm xtkv	1
+于洪广场	fem ndmb ug hows	0
+开发大道	fdn jdid md lcuc	0
+张士	jkc hs	41
+四号街	bee ksk whho	3
+七号街	gq ksk whho	0
+中央大街	kls qmd md whho	55
+十三号街	rs ys ksk whho	0
+蒲田路	dnaf st xtkv	0
+蒲河路	dnaf nckv xtkv	0
+人杰湖公园	ur amb noyv mdm bfow	0
+辽宁大学	luc icd md iolz	139
+航空航天大学	orsj bng orsj fmd md iolz	10
+师范大学	lfrj dnej md iolz	387
+医学院	tms iolz pifo	2652
+三台子	ys dkv lz	0
+陵西	phmt lx	1
+新乐遗址	walj jix kofu hnz	0
+北陵公园	obb phmt mdm bfow	2
+岐山路	jrdi js xtkv	0
+沈阳北站	noee pjr obb wukv	5
+金融中心	tj fkqi kls nx	378
+市府广场	rrj uehc ug hows	2
+青年公园	hyv gak mdm bfow	3
+工业展览馆	ng vi tdlv lgdj uite	1
+市图书馆	rrj btae ooli uite	41
+五里河	faw el nckv	19
+营盘街	dokk oxm whho	0
+世纪大厦	ls owj md vvst	0
+白塔河路	db hdsh nckv xtkv	0
+全运路	uyw aduc xtkv	0
+姚家	weaa iks	25
+大连北站	md guc obb wukv	3
+华北路	ebrs obb xtkv	0
+华南北	ebrs rqlr obb	0
+华南广场	ebrs rqlr ug hows	0
+千山路	jq js xtkv	2
+松江路	amdm nng xtkv	0
+东纬路	gix oaoi xtkv	0
+春柳	mjr ajm	13
+香工街	gjr ng whho	0
+中长街	kls kc whho	0
+兴工街	imb ng whho	3
+西安路	lx iwn xtkv	27
+富国街	ifks byid whho	0
+星海广场	jps ngqm ug hows	25
+大医二院	md tms ae pifo	2
+黑石礁	xh qs qomb	17
+学苑广场	iolz dyej ug hows	0
+海事大学	ngqm ekvj md iolz	202
+七贤岭	gq ldfb juid	0
+河口	nckv kv	255
+辛寨子	jx idma lz	1
+虹港路	ing ndmo xtkv	0
+虹锦路	ing vdrj xtkv	0
+红旗西路	ong igrq lx xtkv	0
+湾家	nyjg iks	6
+马栏广场	bm alae ug hows	0
+辽师大	luc lfrj md	18
+联合路	llmd sh xtkv	0
+一二九街	fi ae fj whho	0
+青泥洼桥	hyv ntbb nhht ahrj	6
+友好广场	xdi wlz ug hows	1
+中山广场	kls js ug hows	10
+港湾广场	ndmo nyjg ug hows	0
+会议中心	uadm cici kls nx	39
+东港	gix ndmo	42
+东海	gix ngqm	997
+海之韵	ngqm kz wjia	4
+大连火车站	md guc mh gc wukv	2
+香炉礁	gjr mqh qomb	3
+金家街	tj iks whho	1
+泉水	dns ns	835
+后盐	hfkv huxm	0
+大连湾	md guc nyjg	18
+开发区	fdn jdid tci	323
+保税区	ekam glke tci	150
+小窑湾	ix bwf nyjg	0
+金石滩	tj qs ndoc	14
+蔡大岭	dycs md juid	0
+黄泥川	dumb ntbb fc	3
+龙王塘	qwp yw huvk	1
+塔河湾	hdsh nckv nyjg	0
+旅顺	igsi fvfb	198
+铁山	vwmf js	55
+旅顺新港	igsi fvfb walj ndmo	2
+九里	fj el	23
+十九局	rs fj tokv	1
+东山路	gix js xtkv	0
+鸿玮澜山	nnxn yaoi nral js	0
+通世泰	dauc ls mns	0
+五根松	faw aig amdm	0
+广都	ug hjpf	10
+四河	bee nckv	4
+华府大道	ebrs uehc md lcuc	5
+天府五街	fmd uehc faw whho	0
+天府三街	fmd uehc ys whho	18
+世纪城	ls owj hkoi	31
+锦城广场	vdrj hkoi ug hows	3
+孵化园	jiil ebb bfow	22
+金融城	tj fkqi hkoi	84
+高新	dg walj	272
+火车南站	mh gc rqlr wukv	18
+桐梓林	aqfk ajx aam	28
+倪家桥	eiee iks ahrj	4
+省体育馆	iwsm eafi rdyv uite	2
+华西坝	ebrs lx hfb	14
+锦江宾馆	vdrj nng ilfm uite	7
+天府广场	fmd uehc ug hows	54
+骡马市	bsus bm rrj	19
+文殊院	ew fypm pifo	112
+人民北路	ur ogq obb xtkv	6
+火车北站	mh gc obb wukv	14
+升仙湖	wdn ejs noyv	0
+韦家碾	aoi iks qtdl	2
+科学城	gars iolz hkoi	58
+兴隆湖	imb ptfp noyv	18
+广州路	ug ifc xtkv	28
+西博城	lx rahc hkoi	4
+天府公园	fmd uehc mdm bfow	3
+武汉路	fknz ndi xtkv	3
+麓湖	aahl noyv	28
+红石公园	ong qs mdm bfow	4
+广福	ug cfks	4
+海昌路	ngqm jjr xtkv	1
+华阳	ebrs pjr	166
+犀浦	tnpn naf	22
+天河路	fmd nckv xtkv	8
+百草路	vjr djz xtkv	0
+金周路	tj ihkv xtkv	0
+金科北路	tj gars obb xtkv	0
+迎宾大道	jeuc ilfm md lcuc	7
+茶店子客运站	duam uukv lz itkv aduc wukv	1
+羊犀立交	mi tnpn wl rmci	0
+一品天下	fi kkkv fmd cx	2
+蜀汉路东	xiic ndi xtkv gix	1
+白果林	db jam aam	1
+中医大省医院	kls tms md iwsm tms pifo	2
+通惠门	dauc xnx rm	1
+人民公园	ur ogq mdm bfow	133
+春熙路	mjr jomb xtkv	284
+东门大桥	gix rm md ahrj	3
+牛王庙	pn yw uui	24
+牛市口	pn rrj kv	2
+东大路	gix md xtkv	6
+塔子山公园	hdsh lz js mdm bfow	0
+成都东客站	koi hjpf gix itkv wukv	0
+成渝立交	koi nufo wl rmci	1
+惠王陵	xnx yw phmt	3
+洪河	ndmb nckv	93
+成都行政学院	koi hjpf woc fntp iolz pifo	0
+大面铺	md km vaf	0
+连山坡	guc js hgp	0
+界牌	surj tmrs	11
+书房	ooli qif	1841
+龙平路	qwp alb xtkv	0
+龙泉驿	qwp dns bdak	21
+成都医学院	koi hjpf tms iolz pifo	17
+石油大学	qs nui md iolz	125
+钟楼	vkls atwn	394
+马超西路	bm hjkv lx xtkv	1
+团结新区	bewp ohkv walj tci	0
+锦水河	vdrj ns nckv	0
+三河场	ys nckv hows	0
+金华寺东路	tj ebrs hhc gix xtkv	0
+军区总医院	ogc tci lknx tms pifo	15
+熊猫大道	dybm qdst md lcuc	10
+昭觉寺南路	jjkv iodj hhc rqlr xtkv	0
+驷马桥	bbee bm ahrj	5
+李家沱	alz iks nibb	3
+前锋路	lyod vtqf xtkv	1
+红星桥	ong jps ahrj	1
+市二医院	rrj ae tms pifo	6
+新南门	walj rqlr rm	6
+磨子桥	vqs lz ahrj	14
+衣冠庙	rsi ofoh uui	5
+高升桥	dg wdn ahrj	9
+红牌楼	ong tmrs atwn	19
+太平园	mid alb bfow	2
+川藏立交	fc dktj wl rmci	0
+武侯立交	fknz eems wl rmci	2
+武青南路	fknz hyv rqlr xtkv	3
+龙桥路	qwp ahrj xtkv	0
+航都大街	orsj hjpf md whho	0
+迎春桥	jeuc mjr ahrj	0
+东升	gix wdn	102
+双流广场	ddi nrde ug hows	0
+三里坝	ys el hfb	0
+双流西站	ddi nrde lx wukv	0
+西河	lx nckv	194
+明蜀王陵	jyv xiic yw phmt	0
+成都大学	koi hjpf md iolz	38
+十陵	rs phmt	3
+来龙	ftm qwp	9
+槐树店	amg adhc uukv	4
+万年场	fib gak hows	0
+双桥路	ddi ahrj xtkv	5
+玉双路	yid ddi xtkv	4
+太升南路	mid wdn rqlr xtkv	11
+宽窄巷子	iddj bgub dmos lz	205
+草堂北路	djz ght obb xtkv	5
+西南财大	lx rqlr fewp md	143
+文化宫	ew ebb ikkv	22
+清江西路	nhyv nng lx xtkv	0
+成都西站	koi hjpf lx wukv	4
+中坝	kls hfb	6
+蔡桥	dycs ahrj	0
+非遗博览园	ff kofu rahc lgdj bfow	1
+马厂坝	bm vc hfb	0
+凤凰大街	sdi sdyw md whho	0
+涌泉	ndai dns	84
+光华公园	iow ebrs mdm bfow	0
+南熏大道	rqlr jxh md lcuc	1
+凤溪河	sdi nvjm nckv	0
+杨柳河	aows ajm nckv	1
+万盛	fib koxm	32
+北站西二路	obb wukv lx ae xtkv	0
+九里堤	fj el hjfn	16
+西南交大	lx rqlr rmci md	155
+花照壁	debb jjkm tkjh	1
+茶店子	duam uukv lz	8
+金沙博物馆	tj niwp rahc piws uite	19
+东坡路	gix hgp xtkv	8
+龙爪堰	qwp vz htjw	0
+武侯大道	fknz eems md lcuc	2
+高朋大道	dg yyv md lcuc	2
+神仙树	cis ejs adhc	6
+三瓦窑	ys nw bwf	0
+琉璃场	yrde yejd hows	0
+四川师大	bee fc lfrj md	3
+狮子山	qlfr lz js	39
+大观	md ddj	106
+迎晖路	jeuc jogc xtkv	0
+双店路	ddi uukv xtkv	0
+崔家店	joc iks uukv	3
+理工大学	yel ng md iolz	446
+二仙桥	ae ejs ahrj	13
+八里庄	mb el uht	6
+府青路	uehc hyv xtkv	1
+簇锦	gigm vdrj	3
+华兴	ebrs imb	206
+金花	tj debb	187
+北环城路	obb ynb hkoi xtkv	0
+庆丰路	umd qf xtkv	0
+一匡街	fi tyw whho	0
+长春站北	kc mjr wukv obb	0
+长春站	kc mjr wukv	7
+胜利公园	yps god mdm bfow	2
+解放大路	oajp itp md xtkv	0
+工农广场	ng osi ug hows	0
+繁荣路	gqtu doam xtkv	1
+卫星广场	efi jps ug hows	0
+市政府	rrj fntp uehc	510
+华庆路	ebrs umd xtkv	0
+红嘴子	ong knba lz	0
+双丰	ddi qf	1
+长春西站	kc mjr lx wukv	0
+兴隆堡	imb ptfp ekah	0
+西环城路	lx ynb hkoi xtkv	0
+和平大街	gkv alb md whho	3
+万福街	fib cfks whho	0
+景阳广场	jdix pjr ug hows	0
+解放桥	oajp itp ahrj	12
+建设广场	vagi css ug hows	0
+文化广场	ew ebb ug hows	24
+平阳街	alb pjr whho	0
+南关	rqlr lmd	21
+吉林大路	hkv aam md xtkv	0
+东盛大街	gix koxm md whho	0
+东环城路	gix ynb hkoi xtkv	1
+长青	kc hyv	191
+东方广场	gix if ug hows	24
+辽宁路	luc icd xtkv	2
+芙蓉桥	dmf dbuk ahrj	0
+西安桥	lx iwn ahrj	0
+南昌路	rqlr jjr xtkv	12
+朝阳桥	rjyv pjr ahrj	0
+湖西桥	noyv lx ahrj	0
+宽平桥	iddj alb ahrj	0
+抚松路	ffqi amdm xtkv	0
+南湖大路	rqlr noyv md xtkv	0
+湖光路	noyv iow xtkv	0
+硅谷大街	qhht mukv md whho	0
+前进	lyod aruc	4597
+前进大街	lyod aruc md whho	0
+卫明街	efi jyv whho	0
+卫光街	efi iow whho	0
+亚泰大街	fvi mns md whho	0
+伊通河	evwp dauc nckv	2
+临河街	lgjr nckv whho	1
+仙台大街	ejs dkv md whho	0
+世纪广场	ls owj ug hows	7
+华桥外院	ebrs ahrj yub pifo	0
+农博园	osi rahc bfow	1
+净月公园	aovo yv mdm bfow	0
+紫杉路	nbus aws xtkv	0
+福祉路	cfks cnz xtkv	0
+滑雪场	nhg svj hows	476
+长影世纪城	kc jdiw ls owj hkoi	1
+车场	gc hows	53
+南四环	rqlr bee ynb	22
+南三环	rqlr ys ynb	22
+世荣路	ls doam xtkv	0
+卫星路	efi jps xtkv	0
+北海路	obb ngqm xtkv	2
+东南湖大路	gix rqlr noyv md xtkv	0
+浦东路	naf gix xtkv	1
+自由大路	cz ui md xtkv	1
+公平路	mdm alb xtkv	4
+伪皇宫	eisi dyw ikkv	2
+北亚泰大街	obb fvi mns md whho	0
+一二三中学	fi ae ys kls iolz	0
+小南	ix rqlr	300
+小城子街	ix hkoi lz whho	0
+北湖大桥	obb noyv md ahrj	0
+北湖公园	obb noyv mdm bfow	1
+和安街	gkv iwn whho	0
+光机路	iow asj xtkv	0
+大学城路	md iolz hkoi xtkv	0
+地理所	hei yel wlj	0
+广通路	ug dauc xtkv	0
+木渎	am nrom	6
+金枫路	tj asci xtkv	0
+汾湖路	nmjd noyv xtkv	0
+玉山路	yid js xtkv	0
+苏州乐园	dsmb ifc jix bfow	5
+塔园路	hdsh bfow xtkv	0
+滨河路	nilm nckv xtkv	14
+西环路	lx ynb xtkv	5
+桐泾北路	aqfk ndng obb xtkv	0
+广济南路	ug nerj rqlr xtkv	1
+养育巷	lmrj rdyv dmos	1
+乐桥	jix ahrj	7
+临顿路	lgjr gjvf xtkv	4
+相门	asm rm	4
+东环路	gix ynb xtkv	7
+东方之门	gix if kz rm	9
+文化博览中心	ew ebb rahc lgdj kls nx	0
+时代广场	jhc eki ug hows	154
+星湖街	jps noyv whho	1
+南施街	rqlr igei whho	0
+星塘街	jps huvk whho	0
+钟南街	vkls rqlr whho	0
+骑河	bmck nckv	8
+富翔路	ifks mkkx xtkv	0
+高铁苏州北站	dg vwmf dsmb ifc obb wukv	0
+大湾	md nyjg	30
+富元路	ifks fow xtkv	1
+蠡口	qkii kv	3
+徐图港	wufa btae ndmo	0
+阳澄湖中路	pjr ndfl noyv kls xtkv	0
+陆慕	pajk djmi	8
+平泷路东	alb nqwp xtkv gix	0
+平河路	alb nckv xtkv	0
+苏州火车站	dsmb ifc mh gc wukv	3
+山塘街	js huvk whho	13
+石路	qs xtkv	25
+三香广场	ys gjr ug hows	0
+劳动路	dosl adsl xtkv	2
+胥江路	onyv nng xtkv	0
+桐泾公园	aqfk ndng mdm bfow	0
+友联	xdi llmd	12
+盘蠡路	oxm qkii xtkv	0
+新家桥	walj iks ahrj	0
+石湖东路	qs noyv gix xtkv	0
+宝带桥南	iyid dorj ahrj rqlr	0
+尹中路	vwp kls xtkv	0
+郭巷	dlpf dmos	0
+郭苑路	dlpf dyej xtkv	0
+尹山湖	vwp js noyv	5
+独墅湖南	qic elht noyv rqlr	0
+独墅湖邻里中心	qic elht noyv uidp el kls nx	0
+月亮湾	yv dsj nyjg	51
+松涛街	amdm nqhc whho	0
+金谷路	tj mukv xtkv	0
+金尚路	tj gs xtkv	1
+桑田岛	ddda st xjs	0
+龙道浜	qwp lcuc nlfm	0
+张庄	jkc uht	6
+姚祥	weaa cmi	0
+活力岛	nbs sl xjs	1
+孙武纪念园	lix fknz owj uion bfow	0
+平泷路西	alb nqwp xtkv lx	0
+苏锦	dsmb vdrj	4
+北寺塔	obb hhc hdsh	5
+察院场	iycs pifo hows	0
+三元坊	ys fow hif	1
+南门	rqlr rm	450
+人民桥南	ur ogq ahrj rqlr	0
+团结桥	bewp ohkv ahrj	0
+宝带路	iyid dorj xtkv	0
+红庄	ong uht	0
+清树湾	nhyv adhc nyjg	0
+花港	debb ndmo	0
+江陵西路	nng phmt lx xtkv	0
+江兴西路	nng imb lx xtkv	0
+流虹路	nrde ing xtkv	0
+笠泽路	gwl ndak xtkv	0
+顾家荡	vevf iks dnow	0
+苏州湾东	dsmb ifc nyjg gix	0
+松陵大道	amdm phmt md lcuc	0
+吴江人民广场	kfmd nng ur ogq ug hows	0
+吴江汽车站	kfmd nng niq gc wukv	0
+庞金路	uqwp tj xtkv	0
+同里	qfkv el	30
+蠡墅	qkii elht	5
+石湖莫舍	qs noyv djmd ubs	0
+越溪	hkti nvjm	2
+文溪路	ew nvjm xtkv	0
+天鹅荡路	fmd wfkx dnow xtkv	0
+苏州湾北	dsmb ifc nyjg obb	0
+木里	am el	36
+环城南路	ynb hkoi rqlr xtkv	12
+昆明火车站	jbbb jyv mh gc wukv	12
+福德	cfks wrxn	228
+日新路	jr walj xtkv	0
+巫家坝	nuur iks hfb	4
+昌宏西路	jjr ixdm lx xtkv	0
+晓东村	jgwo gix ahc	0
+珥季路	yle glz xtkv	0
+星耀路	jps ioko xtkv	0
+新亚洲体育城	walj fvi nifc eafi rdyv hkoi	0
+南部汽车站	rqlr wkpf niq gc wukv	0
+斗南	ars rqlr	28
+春融街	mjr fkqi whho	1
+驼峰街	bibb jtqf whho	0
+联大街	llmd md whho	0
+谊康南路	cieq ugl rqlr xtkv	0
+市级行政中心清风	rrj orid woc fntp kls nx nhyv sci	0
+宜和路	ieq gkv xtkv	0
+白龙潭	db qwp nljz	6
+昆明南火车站	jbbb jyv rqlr mh gc wukv	0
+塘子巷	huvk lz dmos	0
+东风广场	gix sci ug hows	7
+交三桥	rmci ys ahrj	0
+穿心鼓楼	bxi nx vrdi atwn	0
+白云路	db adm xtkv	2
+金星	tj jps	2374
+北辰	obb lc	190
+霖雨桥	saam sv ahrj	0
+羊肠村	mi yows ahc	0
+司家营	ofkv iks dokk	0
+龙头街	qwp amd whho	0
+北部汽车站	obb wkpf niq gc wukv	2
+西山公园	lx js mdm bfow	3
+车家壁	gc iks tkjh	1
+普坪村	lvjr halb ahc	1
+石咀	qs keq	2
+大渔路	md ntv xtkv	0
+西部汽车站	lx wkpf niq gc wukv	0
+眠山	sogq js	4
+昌源中路	jjr nvdi kls xtkv	0
+梁家河	njma iks nckv	4
+市体育馆	rrj eafi rdyv uite	8
+潘家湾	nwts iks nyjg	4
+五一路	faw fi xtkv	6
+拓东体育馆	fqs gix eafi rdyv uite	0
+大树营	md adhc dokk	0
+金马寺	tj bm hhc	0
+太平村	mid alb ahc	53
+虹桥	ing ahrj	156
+东部汽车站	gix wkpf niq gc wukv	5
+机场中心	asj hows kls nx	0
+机场前	asj hows lyod	0
+大板桥	md ahdi ahrj	2
+后卫寨	hfkv efi idma	1
+三桥	ys ahrj	48
+皂河	dgq nckv	2
+汉城路	ndi hkoi xtkv	1
+开远门	fdn fouc rm	6
+玉祥门	yid cmi rm	6
+洒金桥	nlx tj ahrj	74
+北大街	obb md whho	48
+五路口	faw xtkv kv	6
+康复路	ugl gjtp xtkv	4
+通化门	dauc ebb rm	7
+长乐坡	kc jix hgp	2
+浐河	nwwp nckv	6
+半坡	lak hgp	206
+纺织城	oif okmb hkoi	11
+韦曲南	aoi vq rqlr	7
+航天城	orsj fmd hkoi	51
+凤栖原	sdi alx vdix	2
+三爻	ys cci	25
+纬一街	oaoi fi whho	2
+小寨	ix idma	75
+体育场	eafi rdyv hows	968
+南稍门	rqlr giyv rm	10
+永宁门	ins icd rm	32
+安远门	iwn fouc rm	14
+龙首原	qwp lcz vdix	10
+大明宫西	md jyv ikkv lx	1
+凤城五路	sdi hkoi faw xtkv	7
+行政中心	woc fntp kls nx	83
+运动公园	aduc adsl mdm bfow	7
+北客站	obb itkv wukv	14
+鱼化寨	tv ebb idma	1
+丈八北路	xid mb obb xtkv	1
+延平门	wngi alb rm	0
+科技路	gars frdi xtkv	3
+太白南路	mid db rqlr xtkv	2
+吉祥村	hkv cmi ahc	1
+大雁塔	md veoc hdsh	274
+北池头	obb nei amd	0
+青龙寺	hyv qwp hhc	30
+延兴门	wngi imb rm	0
+咸宁路	kfkv icd xtkv	0
+长乐公园	kc jix mdm bfow	0
+胡家庙	oyv iks uui	1
+石家街	qs iks whho	0
+辛家庙	jx iks uui	1
+广泰门	ug mns rm	1
+桃花潭	aeaa debb nljz	12
+浐灞中心	nwwp nspy kls nx	2
+香湖湾	gjr noyv nyjg	0
+务庄	tsl uht	0
+国际港务区	byid pcs ndmo tsl tci	2
+双寨	ddi idma	0
+新筑	walj gnsi	6
+元朔路	fow ljyv xtkv	0
+凤城十二路	sdi hkoi rs ae xtkv	0
+凤城九路	sdi hkoi fj xtkv	0
+文景路	ew jdix xtkv	1
+市中医医院	rrj kls tms tms pifo	0
+常青路	grj hyv xtkv	0
+百花村	vjr debb ahc	4
+余家寨	ufam iks idma	0
+大明宫北	md jyv ikkv obb	0
+大明宫	md jyv ikkv	234
+含元殿	uiok fow tdms	34
+大差市	md mng rrj	1
+西安科技大学	lx iwn gars frdi md iolz	21
+大唐芙蓉园	md uvkv dmf dbuk bfow	57
+曲江池西	vq nng nei lx	0
+金滹沱	tj ntwe nibb	0
+航天大道	orsj fmd md lcuc	1
+飞天路	oae fmd xtkv	2
+东长安街	gix kc iwn whho	9
+神舟大道	cis oz md lcuc	0
+航天东路	orsj fmd gix xtkv	0
+航天新城	orsj fmd walj hkoi	0
+河南工业大学	nckv rqlr ng vi md iolz	14
+郑大科技园	lmpf md gars frdi bfow	0
+郑州大学	lmpf ifc md iolz	462
+梧桐街	afak aqfk whho	1
+兰寨	lae idma	0
+铁炉	vwmf mqh	18
+西流湖	lx nrde noyv	2
+西三环	lx ys ynb	31
+秦岭路	mgh juid xtkv	1
+五一公园	faw fi mdm bfow	0
+碧沙岗	ydqs niwp jqci	0
+绿城广场	ovns hkoi ug hows	0
+郑州火车站	lmpf ifc mh gc wukv	4
+二七广场	ae gq ug hows	3
+紫荆山	nbus dfdo js	2
+燕庄	dfkm uht	1
+民航路	ogq orsj xtkv	1
+黄河南路	dumb nckv rqlr xtkv	0
+农业南路	osi vi rqlr xtkv	0
+东风南路	gix sci rqlr xtkv	0
+郑州东站	lmpf ifc gix wukv	6
+博学路	rahc iolz xtkv	1
+市体育中心	rrj eafi rdyv kls nx	0
+龙子湖	qwp lz noyv	22
+文苑北路	ew dyej obb xtkv	26
+刘庄	eod uht	73
+柳林	ajm aam	52
+沙门	niwp rm	149
+北三环	obb ys ynb	45
+东风路	gix sci xtkv	3
+关虎屯	lmd th gjk	0
+黄河路	dumb nckv xtkv	34
+东大街	gix md whho	62
+陇海东路	pqwp ngqm gix xtkv	0
+二里岗	ae el jqci	37
+南五里堡	rqlr faw el ekah	0
+花寨	debb idma	1
+站马屯	wukv bm gjk	0
+十八里河	rs mb el nckv	0
+沙窝李	niwp bkqu alz	0
+双湖大道	ddi noyv md lcuc	0
+华南城西	ebrs rqlr hkoi lx	0
+华南城	ebrs rqlr hkoi	30
+孟庄	lxm uht	8
+康平湖	ugl alb noyv	0
+兰河公园	lae nckv mdm bfow	0
+恩平湖	bmnx alb noyv	0
+综合保税区	oics sh ekam glke tci	12
+新郑机场	walj lmpf asj hows	3
+开福区政府	fdn cfks tci fntp uehc	0
+马厂	bm vc	11
+北辰三角洲	obb lc ys oai nifc	2
+开福寺	fdn cfks hhc	6
+文昌阁	ew jjr rtkv	12
+培元桥	hwkv fow ahrj	0
+五一广场	faw fi ug hows	62
+黄兴广场	dumb imb ug hows	5
+南门口	rqlr rm kv	25
+侯家塘	eems iks huvk	1
+南湖路	rqlr noyv xtkv	4
+黄土岭	dumb ht juid	6
+涂家冲	nufa iks akls	0
+铁道学院	vwmf lcuc iolz pifo	49
+桂花坪	ahht debb halb	0
+大托	md fwgq	0
+中信广场	kls eri ug hows	4
+尚双塘	gs ddi huvk	0
+梅溪湖西	agqm nvjm noyv lx	0
+麓云路	aahl adm xtkv	0
+文化艺术中心	ew ebb doi aid kls nx	29
+梅溪湖东	agqm nvjm noyv gix	0
+望城坡	uyyw hkoi hgp	0
+金星路	tj jps xtkv	3
+西湖公园	lx noyv mdm bfow	14
+溁湾镇	ndoa nyjg vrem	3
+橘子洲	alwk lz nifc	62
+湘江中路	nasm nng kls xtkv	0
+芙蓉广场	dmf dbuk ug hows	2
+迎宾路口	jeuc ilfm xtkv kv	0
+袁家岭	hksi iks juid	1
+长沙火车站	kc niwp mh gc wukv	2
+锦泰广场	vdrj mns ug hows	1
+万家丽广场	fib iks fqqj ug hows	2
+人民东路	ur ogq gix xtkv	2
+长沙大道	kc niwp md lcuc	0
+沙湾公园	niwp nyjg mdm bfow	1
+杜花路	aht debb xtkv	0
+长沙火车南站	kc niwp mh gc rqlr wukv	0
+光达	iow muc	32
+磁浮机场站	qljj nvlz asj hows wukv	0
+磁浮榔梨	qljj nvlz aivp goam	0
+磁浮高铁站	qljj nvlz dg vwmf wukv	0
+霞浦	stad naf	33
+长江路	kc nng xtkv	24
+中河路	kls nckv xtkv	0
+松花江路	amdm debb nng xtkv	4
+大碶	md qqjm	0
+邬隘	xpf plmx	0
+宝幢	iyid rwel	19
+五乡	faw owp	15
+邱隘东	lfpf plmx gix	0
+东环南路	gix ynb rqlr xtkv	0
+盛莫路	koxm djmd xtkv	0
+福庆北路	cfks umd obb xtkv	0
+海晏北路	ngqm jiwn obb xtkv	0
+福明路	cfks jyv xtkv	0
+樱花公园	affw debb mdm bfow	1
+舟孟北路	oz lxm obb xtkv	0
+江厦桥东	nng vvst ahrj gix	0
+东门口	gix rm kv	12
+大卿桥	md jvdm ahrj	0
+泽民	ndak ogq	8
+望春桥	uyyw mjr ahrj	0
+徐家漕长乐	wufa iks nsjr kc jix	0
+芦港	dqh ndmo	0
+梁祝	njma ckee	131
+高桥	dg ahrj	617
+高桥西	dg ahrj lx	0
+栎社国际机场	ajix cht byid pcs asj hows	0
+栎社	ajix cht	2
+鄞州大道	papf ifc md lcuc	0
+石碶	qs qqjm	0
+轻纺城	gdng oif hkoi	3
+藕池	dqmv nei	2
+丽园南路	fqqj bfow rqlr xtkv	0
+云霞路	adm stad xtkv	0
+宁波火车站	icd ngp mh gc wukv	0
+城隍庙	hkoi pdyw uui	173
+外滩大桥	yub ndoc md ahrj	0
+正大路	fnz md xtkv	0
+倪家堰	eiee iks htjw	0
+压赛堰	vhid idmf htjw	0
+大通桥	md dauc ahrj	2
+孔浦	lti naf	0
+路林	xtkv aam	1
+三官堂	ys itek ght	3
+宁波大学	icd ngp md iolz	151
+清水浦	nhyv ns naf	0
+堰桥	htjw ahrj	0
+锡北运河	vjiw obb aduc nckv	0
+西漳	lx nwjz	0
+天一	fmd fi	358
+刘潭	eod nljz	8
+庄前	uht lyod	5
+民丰	ogq qf	10
+无锡火车站	fqi vjiw mh gc wukv	1
+胜利门	yps god rm	1
+三阳广场	ys pjr ug hows	1
+南禅寺	rqlr cljr hhc	45
+谈渡桥	cmmh nudd ahrj	0
+太湖广场	mid noyv ug hows	0
+清名桥	nhyv ykv ahrj	3
+华清大桥	ebrs nhyv md ahrj	0
+扬名	fows ykv	218
+南湖家园	rqlr noyv iks bfow	0
+塘铁桥	huvk vwmf ahrj	0
+金匮公园	tj tkof mdm bfow	1
+江南大学	nng rqlr md iolz	323
+长广溪	kc ug nvjm	0
+无锡东站	fqi vjiw gix wukv	1
+迎宾广场	jeuc ilfm ug hows	0
+映月湖公园	jqmd yv noyv mdm bfow	0
+查桥	ajfi ahrj	0
+九里河公园	fj el nckv mdm bfow	0
+云林	adm aam	28
+庄桥	uht ahrj	7
+柏庄	adb uht	2
+广益	ug lmxm	38
+靖海	whyv ngqm	9
+上马墩	os bm hdlt	0
+东林广场	gix aam ug hows	0
+五爱广场	faw voxd ug hows	0
+梁溪大桥	njma nvjm md ahrj	0
+大王基	md yw rht	0
+河埒口	nckv hvhc kv	0
+小桃源	ix aeaa nvdi	3
+荣巷	doam dmos	0
+梅园开原寺	agqm bfow fdn vdix hhc	0
+李村公园	alz ahc mdm bfow	2
+李村	alz ahc	30
+枣山路	aqae js xtkv	0
+华楼山路	ebrs atwn js xtkv	0
+东韩	gix rjao	0
+辽阳东路	luc pjr gix xtkv	1
+同安路	qfkv iwn xtkv	1
+苗岭路	dst juid xtkv	0
+石老人浴场	qs hbb ur nmuk hows	1
+海安路	ngqm iwn xtkv	3
+海川路	ngqm fc xtkv	1
+海游路	ngqm nigl xtkv	0
+麦岛	htp xjs	4
+高雄路	dg xdoc xtkv	6
+燕儿岛路	dfkm ee xjs xtkv	0
+浮山所	nvlz js wlj	2
+五四广场	faw bee ug hows	81
+芝泉路	dkz dns xtkv	0
+青岛北站	hyv xjs obb wukv	6
+永平路	ins alb xtkv	6
+振华路	flc ebrs xtkv	2
+君峰路	vwkv jtqf xtkv	0
+万年泉路	fib gak dns xtkv	0
+海尔路	ngqm oix xtkv	1
+地铁大厦	hei vwmf md vvst	1
+长沙路	kc niwp xtkv	0
+双山	ddi js	17
+清江路	nhyv nng xtkv	0
+错埠岭	vdjr hwrs juid	0
+敦化路	dltp ebb xtkv	1
+宁夏路	icd vstp xtkv	4
+江西路	nng lx xtkv	2
+延安三路	wngi iwn ys xtkv	2
+太平角公园	mid alb oai mdm bfow	2
+汇泉广场	ntf dns ug hows	3
+人民会堂	ur ogq uadm ght	1
+青岛站	hyv xjs wukv	31
+青岛二中	hyv xjs ae kls	5
+青岛科大	hyv xjs gars md	2
+张村	jkc ahc	23
+枯桃	aog aeaa	0
+海洋大学	ngqm nmi md iolz	98
+世博园	ls rahc bfow	34
+北宅	obb iwgq	7
+北九水	obb fj ns	12
+庙石	uui qs	0
+浦里	naf el	4
+鳌山卫	hitt js efi	0
+山东大学	js gix md iolz	764
+蓝色硅谷	dlgx oob qhht mukv	0
+水泊	ns ndb	24
+博览中心	rahc lgdj kls nx	14
+温泉东	njxm dns gix	0
+皋虞	dmrs tkfm	0
+臧村	ktjc ahc	0
+钱谷山	vfkg mukv js	0
+井冈山路	arj qci js xtkv	1
+积米崖	gkmb tm jvhh	0
+灵山卫	vmh js efi	1
+朝阳山	rjyv pjr js	0
+两河	fquu nckv	237
+隐珠	povn ypmb	0
+凤凰山路	sdi sdyw js xtkv	1
+双珠路	ddi ypmb xtkv	0
+大珠山	md ypmb js	5
+张家楼	jkc iks atwn	0
+古镇口	og vrem kv	3
+龙湾	qwp nyjg	33
+琅琊	yiig yxpf	192
+贡口湾	nfb kv nyjg	0
+董家口港	djel iks kv ndmo	0
+泊里	ndb el	4
+董家口火车站	djel iks kv mh gc wukv	0
+双港	ddi ndmo	3
+孔目湖	lti sm noyv	1
+庐山南大道	uqh js rqlr md lcuc	2
+绿茵路	ovns dbmd xtkv	1
+卫东	efi gix	48
+秋水广场	gmh ns ug hows	3
+滕王阁	ylmn yw rtkv	76
+万寿宫	fib qhc ikkv	20
+八一馆	mb fi uite	0
+八一广场	mb fi ug hows	1
+丁公路北	cd mdm xtkv obb	0
+师大南路	lfrj md rqlr xtkv	1
+彭家桥	vws iks ahrj	1
+谢家村	cuhc iks ahc	1
+青山湖大道	hyv js noyv md lcuc	0
+高新大道	dg walj md lcuc	1
+艾溪湖西	dci nvjm noyv lx	0
+艾溪湖东	dci nvjm noyv gix	0
+太子殿	mid lz tdms	2
+瑶湖西	yvwf noyv lx	0
+南路	rqlr xtkv	208
+大岗	md jqci	5
+生米	ps tm	235
+九龙湖南	fj qwp noyv rqlr	0
+鹰潭街	ueox nljz whho	0
+国博	byid rahc	152
+西站南广场	lx wukv rqlr ug hows	1
+南昌西站	rqlr jjr lx wukv	0
+龙岗	qwp jqci	215
+国体中心	byid eafi kls nx	0
+卧龙山	jub qwp js	2
+岭北	juid obb	54
+前湖大道	lyod noyv md lcuc	0
+学府大道东	iolz uehc md lcuc gix	0
+翠苑路	kkrr dyej xtkv	0
+象峰	okks jtqf	0
+秀山	grn js	29
+罗汉山	xyx ndi js	1
+福州火车站	cfks ifc mh gc wukv	0
+斗门	ars rm	21
+树兜	adhc djee	2
+屏山	tldn js	26
+东街口	gix whho kv	16
+南门兜	rqlr rm djee	0
+茶亭	duam dcd	8
+达道	muc lcuc	22
+上藤	os dyln	2
+三叉街	ys did whho	0
+白湖亭	db noyv dcd	0
+葫芦阵	doyv dqh pgc	0
+黄山	dumb js	1103
+排下	fff cx	30
+城门	hkoi rm	751
+三角埕	ys oai hkyw	0
+胪雷	yuts sst	0
+福州火车南站	cfks ifc mh gc rqlr wukv	1
+东莞火车站	gix difo mh gc wukv	2
+茶山	duam js	75
+榴花公园	ajst debb mdm bfow	0
+下桥	cx ahrj	37
+天宝	fmd iyid	371
+东城	gix hkoi	262
+旗峰公园	igrq jtqf mdm bfow	3
+鸿福路	nnxn cfks xtkv	1
+西平	lx alb	67
+蛤地	ish hei	0
+陈屋	pgix tuz	0
+寮厦	imli vvst	0
+珊美	yiif mmd	0
+展览中心	tdlv lgdj kls nx	10
+虎门火车站	th rm mh gc wukv	1
+佛子岭	ejrj lz juid	1
+百花岭	vjr debb juid	6
+埌东客运站	hiig gix itkv aduc wukv	0
+凤岭	sdi juid	0
+东盟商务区	gix jyxm rlqk tsl tci	1
+万象城	fib okks hkoi	120
+金湖广场	tj noyv ug hows	0
+麻村	vm ahc	0
+民族广场	ogq igms ug hows	0
+新民路	walj ogq xtkv	5
+朝阳广场	rjyv pjr ug hows	2
+火车站	mh gc wukv	1764
+白苍岭	db duej juid	0
+广西大学	ug lx md iolz	152
+清川	nhyv fc	7
+民族大学	ogq igms md iolz	41
+西乡塘客运站	lx owp huvk itkv aduc wukv	0
+鹏飞路	yyxn oae xtkv	0
+南职院	rqlr lkmb pifo	0
+石埠	qs hwrs	5
+西津	lx nvak	2
+安吉客运站	iwn hkv itkv aduc wukv	0
+苏卢	dsmb uts	1
+三十三中	ys rs ys kls	1
+秀厢	grn vasm	0
+明秀路	jyv grn xtkv	0
+南宁剧场	rqlr icd tood hows	0
+福建园	cfks vagi bfow	0
+亭洪路	dcd ndmb xtkv	0
+石柱岭	qs aiyw juid	0
+江南客运站	nng rqlr itkv aduc wukv	0
+大沙田	md niwp st	1
+建设路	vagi css xtkv	55
+石子塘	qs lz huvk	0
+金象	tj okks	40
+玉洞	yid nqfk	18
+九联圩	fj llmd hfem	0
+丙子铺	fqur lz vaf	0
+万年埠	fib gak hwrs	0
+万达城	fib muc hkoi	31
+云谷路	adm mukv xtkv	0
+金斗公园	tj ars mdm bfow	0
+塘西河公园	huvk lx nckv mdm bfow	0
+紫庐	nbus uqh	0
+滨湖会展中心	nilm noyv uadm tdlv kls nx	0
+高王	dg yw	1
+骆岗	btkv jqci	0
+南站南广场	rqlr wukv rqlr ug hows	0
+合肥南站	sh yob rqlr wukv	8
+望湖城	uyyw noyv hkoi	0
+葛大店	djit md uukv	0
+秋浦河路	gmh naf nckv xtkv	0
+朱岗	pmb jqci	0
+合工大南区	sh ng md rqlr tci	0
+包公园	ios mdm bfow	2
+大东门	md gix rm	10
+明光路	jyv iow xtkv	1
+长淮	kc noc	6
+合肥火车站	sh yob mh gc wukv	0
+桂庄	ahht uht	0
+汽车西站	niq gc lx wukv	6
+振兴路	flc imb xtkv	3
+蜀山西	xiic js lx	1
+大蜀山	md xiic js	9
+天柱路	fmd aiyw xtkv	0
+科学大道	gars iolz md lcuc	6
+十里庙	rs el uui	0
+西七里塘	lx gq el huvk	0
+三里庵	ys el umhd	0
+安农大	iwn osi md	10
+三孝口	ys hlz kv	6
+四牌楼	bee tmrs atwn	105
+三里街	ys el whho	0
+东五里井	gix faw el arj	0
+东七里	gix gq el	0
+漕冲	nsjr akls	0
+东二十埠	gix ae rs hwrs	0
+王岗	yw jqci	9
+三十埠	ys rs hwrs	0
+小孟工业园	ix lxm ng vi bfow	0
+清水江路	nhyv ns nng xtkv	0
+沙冲路	niwp akls xtkv	0
+贵阳火车站	kofb pjr mh gc wukv	0
+河滨公园	nckv nilm mdm bfow	17
+中山西路	kls js lx xtkv	9
+喷水池	krdf ns nei	33
+八鸽岩	mb sxn jqs	1
+南垭路	rqlr hfvi xtkv	0
+雅关	xoc lmd	0
+贵阳北站	kofb pjr obb wukv	7
+白鹭湖	db xtkx noyv	0
+新寨	walj idma	12
+阳关	pjr lmd	175
+国际生态会议中心	byid pcs ps minx uadm cici kls nx	1
+观山湖公园	ddj js noyv mdm bfow	0
+林城西路	aam hkoi lx xtkv	0
+阅山湖公园	rlke js noyv mdm bfow	0
+老湾塘	hbb nyjg huvk	0
+下麦西	cx htp lx	0
+镇海路	vrem ngqm xtkv	4
+将军祠	oyhc ogc cofk	3
+文灶	ew mht	3
+湖滨东路	noyv nilm gix xtkv	0
+莲坂	dguc hhdi	0
+莲花路口	dguc debb xtkv kv	0
+吕厝	kkv vdjr	4
+乌石浦	xw qs naf	0
+塘边	huvk suc	7
+火炬园	mh mtek bfow	0
+殿前	tdms lyod	114
+高崎	dg jmck	26
+集美学村	oam mmd iolz ahc	72
+园博苑	bfow rahc dyej	8
+杏林村	akv aam ahc	0
+杏锦路	akv vdrj xtkv	1
+官任	itek enr	7
+诚毅广场	ckoi wkss ug hows	0
+集美软件园	oam mmd ghq epn bfow	0
+集美大道	oam mmd md lcuc	0
+天水路	fmd ns xtkv	2
+厦门北站	vvst rm obb wukv	5
+岩内	jqs qur	2
+新疆大街	walj jhff md whho	0
+渤海路	nros ngqm xtkv	0
+镜泊路	vwje ndb xtkv	0
+同江路	qfkv nng xtkv	0
+哈尔滨南站	ksh oix nilm rqlr wukv	0
+哈达	ksh muc	67
+医大二院	tms md ae pifo	13
+黑龙江大学	xh qwp nng md iolz	81
+学府路	iolz uehc xtkv	9
+和兴路	gkv imb xtkv	1
+西大桥	lx md ahrj	3
+哈工大	ksh ng md	1743
+铁路局	vwmf xtkv tokv	106
+博物馆	rahc piws uite	5698
+医大一院	tms md fi pifo	10
+烟厂	mbmd vc	52
+工程大学	ng gkyw md iolz	111
+太平桥	mid alb ahrj	22
+交通学院	rmci dauc iolz pifo	24
+桦树街	aebr adhc whho	0
+哈尔滨东站	ksh oix nilm gix wukv	2
+哈西大街	ksh lx md whho	0
+凯盛源广场	jwsj koxm nvdi ug hows	0
+哈尔滨西站	ksh oix nilm lx wukv	0
+西王	lx yw	47
+时光街	jhc iow whho	0
+长城桥	kc hkoi ahrj	0
+和平医院	gkv alb tms pifo	0
+新百广场	walj vjr ug hows	0
+解放广场	oajp itp ug hows	10
+平安大街	alb iwn md whho	6
+北国商城	obb byid rlqk hkoi	1
+博物院	rahc piws pifo	112
+北宋	obb iam	2534
+谈固	cmmh bog	0
+朝晖桥	rjyv jogc ahrj	0
+白佛	db ejrj	0
+留村	jst ahc	4
+火炬广场	mh mtek ug hows	0
+石家庄东站	qs iks uht gix wukv	0
+南村	rqlr ahc	35
+洨河大道	nrmc nckv md lcuc	0
+市二中	rrj ae kls	5
+东里	gix el	22
+槐安桥	amg iwn ahrj	0
+西三教	lx ys hltp	0
+石家庄站	qs iks uht wukv	5
+三交镇	ys rmci vrem	1
+上塘路	os huvk xtkv	1
+上塘镇	os huvk vrem	1
+上海光大会展中心	os ngqm iow md uadm tdlv kls nx	1
+上海市工商局	os ngqm rrj ng rlqk tokv	2
+上海市政协	os ngqm rrj fntp rsmb	2
+上海市政府	os ngqm rrj fntp uehc	141
+临江镇	lgjr nng vrem	1
+临津江	lgjr nvak nng	3
+仁和镇	eae gkv vrem	1
+保圣寺	ekam dht hhc	2
+南内环	rqlr qur ynb	1
+南延段	rqlr wngi eyss	1
+南明河	rqlr jyv nckv	1
+南漪湖	rqlr nqmk noyv	1
+九女峰	fj wn jtqf	1
+九连城	fj guc hkoi	1
+五女山	faw wn js	4
+五里镇	faw el vrem	1
+天鹅洲	fmd wfkx nifc	2
+太和宫	mid gkv ikkv	1
+太和门	mid gkv rm	15
+太榆路	mid aufo xtkv	1
+沟壑区	nidm uofh tci	0
+沧白路	nuej db xtkv	1
+河水库	nckv ns ugc	1
+河洛镇	nckv ntkv vrem	1
+永丰镇	ins qf vrem	3
+永和镇	ins gkv vrem	1
+沪汉蓉	nqh ndi dbuk	4
+沪瑞线	nqh yjke ofkg	1
+汜水镇	nos ns vrem	1
+流花路	nrde debb xtkv	1
+澄江镇	ndfl nng vrem	1
+留和路	jst gkv xtkv	3
+西路南	lx xtkv rqlr	2
+铜冶镇	vqfk adkv vrem	8
+金雀山	tj ioc js	1
+青阳镇	hyv pjr vrem	1
+均安镇	hiae iwn vrem	2
+坝美村	hfb mmd ahc	2
+塘桥镇	huvk ahrj vrem	1
+大良镇	md iig vrem	1
+崇武镇	jics fknz vrem	1
+洛带镇	ntkv dorj vrem	4
+码头镇	qbm amd vrem	1
+虹桥镇	ing ahrj vrem	4
+虾子镇	icx lz vrem	6
+大寨村	md idma ahc	2
+造甲村	pkuc aj ahc	1
+青奥村	hyv otmd ahc	1
+阿雷格里港	pckv sst atkv el ndmo	1
+京溪街	dix nvjm whho	1
+庙前街	uui lyod whho	1
+化龙桥	ebb qwp ahrj	1
+天津桥	fmd nvak ahrj	2
+奥比岛	otmd bbb xjs	75
+考爱岛	hsk voxd xjs	1
+三龙湾南海片区	ys qwp nyjg rqlr ngqm tp tci	0
+毕都	bbrs hjpf	0
+九都	fj hjpf	0
+分洪区	mjd ndmb tci	34
+文明区	ew jyv tci	27
+王陵区	yw phmt tci	20
+达阵区	muc pgc tci	21
+安喜县	iwn vkv edm	19
+桃江县	aeaa nng edm	17
+吸能区	krid dybb tci	16
+侧颈区	efod dnvf tci	16
+国创区	byid ueod tci	21
+诸郡县	chjr vwkp edm	11
+晋语区	fvjr cfak tci	11
+溃缩区	nkof oiej tci	13
+富宁县	ifks icd edm	11
+玉泉区	yid dns tci	10
+萨尔区	dpww oix tci	8
+裤挂区	sugc fhht tci	10
+工农区	ng osi tci	8
+冬选县	tae peuc edm	7
+塘红乡	huvk ong owp	10
+叠衣区	ddde rsi tci	10
+待议区	whhc cici tci	7
+柘荣县	aqs doam edm	7
+西占区	lx ukv tci	7
+桂图旗	ahht btae igrq	7
+远场区	fouc hows tci	6
+轨行区	gfj woc tci	9
+锐金旗	vlke tj igrq	10
+火山区	mh js tci	6
+童书区	wel ooli tci	6
+绒辖乡	okxz giqk owp	6
+崇义县	jics ici edm	6
+产酒区	wwp nli tci	6
+科研区	gars qfdn tci	5
+近场区	luc hows tci	5
+小白旗	ix db igrq	5
+纽汉区	oec ndi tci	5
+目黑区	sm xh tci	7
+以划区	tiur kod tci	5
+寿张县	qhc jkc edm	5
+平塘县	alb huvk edm	5
+澄海区	ndfl ngqm tci	5
+这杆旗	euc aag igrq	8
+兴乐县	imb jix edm	5
+曲周县	vq ihkv edm	5
+候餐区	elem uydv tci	8
+内乳区	qur vlti tci	6
+干身区	ag us tci	4
+星月旗	jps yv igrq	4
+左半区	xng lak tci	4
+食辣区	vs jakv tci	4
+右京区	xkv dix tci	4
+美占区	mmd ukv tci	4
+道茵区	lcuc dbmd tci	4
+限飞区	pig oae tci	5
+剑川县	ufio fc edm	4
+南部县	rqlr wkpf edm	4
+纳帕县	oqur rdb edm	4
+客语区	itkv cfak tci	5
+牙门旗	xi rm igrq	4
+法占区	nhdm ukv tci	5
+湾仔区	nyjg elz tci	4
+邓春区	dpf mjr tci	4
+受拉区	vodi fwl tci	4
+单籼区	ljrs tjs tci	4
+储酒区	echj nli tci	3
+无猫区	fqi qdst tci	3
+程学旗	gkyw iolz igrq	3
+俄控区	ewfk fbng tci	4
+恩和乡	bmnx gkv owp	3
+背崩乡	obyv jyyv owp	3
+德占区	wrxn ukv tci	4
+宝博区	iyid rahc tci	3
+涉谷区	nnix mukv tci	3
+燃卡区	myqm oub tci	3
+伏见区	eqq dj tci	3
+职言区	lkmb ri tci	3
+温杯区	njxm anb tci	4
+逆挂区	ljuc fhht tci	4
+区和区	tci gkv tci	4
+冕宁县	qaoe icd edm	3
+动欲区	adsl mukh tci	3
+泰和县	mns gkv edm	3
+魏昌县	gwmg jjr edm	3
+寿宁县	qhc icd edm	3
+首都区	lcz hjpf tci	3
+陈留县	pgix jst edm	3
+立幡旗	wl rwts igrq	4
+土阿区	ht pckv tci	3
+重复区	jel gjtp tci	3
+德庆县	wrxn umd edm	3
+掌九旗	gks fj igrq	3
+帅字旗	lrj ilz igrq	3
+徽语区	wfus cfak tci	5
+濠江区	ndks nng tci	3
+盐埕区	huxm hkyw tci	3
+英占区	dqmd ukv tci	4
+塞语区	idmh cfak tci	5
+漠河县	ndjm nckv edm	3
+进板区	aruc ahdi tci	4
+比余区	bbb ufam tci	3
+周耀旗	ihkv ioko igrq	3
+班戈县	ylyw kg edm	3
+偃师县	etjw lfrj edm	3
+曲逆县	vq ljuc edm	4
+造浪区	pkuc niig tci	4
+杏林区	akv aam tci	3
+意语区	wjnx cfak tci	4
+高原区	dg vdix tci	3
+江八县	nng mb edm	4
+对跖区	dhc xqs tci	3
+高里区	dg el tci	2
+云唱区	adm kjjr tci	2
+海澄县	ngqm ndfl edm	3
+浅染区	nfkg nfam tci	2
+兔窝区	okei bkqu tci	2
+宽线区	iddj ofkg tci	2
+红半区	ong lak tci	2
+外十县	yub rs edm	2
+下蓝区	cx dlgx tci	2
+助浴区	esl nmuk tci	2
+建二旗	vagi ae igrq	2
+低氟区	ejgi ijrj tci	2
+木字区	am ilz tci	2
+立四旗	wl bee igrq	2
+德谟区	wrxn cdjm tci	3
+荒漠区	duee ndjm tci	2
+同半区	qfkv lak tci	2
+浪速区	niig akuc tci	2
+航落区	orsj dntk tci	2
+无铜区	fqi vqfk tci	2
+仁多乡	eae yyx owp	4
+牧业区	ptp vi tci	2
+鬼萸区	mg diur tci	2
+文瀛区	ew ndwn tci	2
+粮运县	tiig aduc edm	2
+看兔区	ksm okei tci	2
+蒙江县	dofk nng edm	2
+胸肋区	yicj ysl tci	2
+上元县	os fow edm	3
+禁建区	aacs vagi tci	2
+流雪区	nrde svj tci	2
+下町区	cx scd tci	2
+近膜区	luc ydjm tci	2
+跨膜区	xmfs ydjm tci	3
+漂移区	nlcs gyyx tci	2
+提副县	fjfn fkso edm	2
+下京区	cx dix tci	2
+汪清县	nyw nhyv edm	2
+郧西县	kfpf lx edm	2
+落弹区	dntk jljr tci	3
+视远区	cdj fouc tci	2
+视近区	cdj luc tci	2
+揭西县	fjit lx edm	2
+盛盘区	koxm oxm tci	2
+夹江县	mlb nng edm	2
+黔西县	xuio lx edm	2
+丁青县	cd hyv edm	2
+章纳乡	wjz oqur owp	2
+汤都区	nows hjpf tci	2
+莲都区	dguc hjpf tci	2
+水茜乡	ns dlx owp	2
+边境区	suc hwje tci	2
+面池区	km nei tci	2
+榕江县	abuk nng edm	2
+释压区	wtda vhid tci	2
+帕蓬区	rdb dtqu tci	2
+临澧县	lgjr nvfl edm	2
+重刹区	jel caod tci	2
+居一县	tog fi edm	2
+放衣区	itp rsi tci	2
+鬼容区	mg bukv tci	2
+赵城县	hci hkoi edm	3
+领包区	uidf ios tci	2
+农垦区	osi iht tci	2
+存板区	xllz ahdi tci	2
+盆唐区	mjxm uvkv tci	2
+蕲春县	dljl mjr edm	1
+重辣区	jel jakv tci	2
+田林县	st aam edm	2
+近用区	luc ai tci	3
+轻食区	gdng vs tci	2
+解良县	oajp iig edm	2
+深山区	noma js tci	2
+潜山县	nmmj js edm	0
+全监区	uyw lgxm tci	2
+冯翊县	abm wkkx edm	2
+浮山县	nvlz js edm	2
+要塞区	lwn idmh tci	2
+标志旗	acs hnx igrq	2
+乌什县	xw ers edm	2
+泽普县	ndak lvjr edm	2
+从塔县	uur hdsh edm	2
+大同乡	md qfkv owp	2
+整货区	aktn ebfb tci	2
+校总区	armc lknx tci	6
+江城区	nng hkoi tci	2
+装干区	ohrs ag tci	2
+沙湾区	niwp nyjg tci	2
+双峰县	ddi jtqf edm	2
+故营旗	otp dokk igrq	2
+同天区	qfkv fmd tci	3
+王大旗	yw md igrq	2
+展陈区	tdlv pgix tci	2
+创艺区	ueod doi tci	2
+共春旗	dmb mjr igrq	2
+虹口乡	ing kv owp	2
+天术区	fmd aid tci	2
+同谷县	qfkv mukv edm	4
+中阳县	kls pjr edm	2
+热效区	ffim rmct tci	2
+大埔县	md haf edm	2
+葛饰区	djit ugrj tci	3
+正阳县	fnz pjr edm	2
+日多乡	jr yyx owp	2
+内黄县	qur dumb edm	2
+年腾县	gak ylmb edm	2
+载云旗	rkgc adm igrq	3
+回余区	bkv ufam tci	2
+受光区	vodi iow tci	2
+巍山县	jgwm js edm	2
+昌宁县	jjr icd edm	2
+尚勇乡	gs dasl owp	2
+武山县	fknz js edm	2
+主洗区	iyw npee tci	3
+苇帕乡	daoi rdb owp	2
+黄陂县	dumb pgp edm	2
+养酒区	lmrj nli tci	2
+皋兰县	dmrs lae edm	2
+龙门县	qwp rm edm	2
+德都县	wrxn hjpf edm	2
+许木乡	cgrs am owp	2
+巨木旗	tek am igrq	2
+中仓乡	kls uej owp	2
+竹峪乡	gz jmuk owp	2
+小莱县	ix dftm edm	4
+况其县	akee rq edm	2
+印太区	jfej mid tci	2
+洛交县	ntkv rmci edm	3
+顺政县	fvfb fntp edm	2
+砖坪县	qati halb edm	2
+紫雾区	nbus stsl tci	3
+重明县	jel jyv edm	2
+日瓦乡	jr nw owp	2
+甲玛乡	aj ybm owp	1
+孙连乡	lix guc owp	1
+战坪区	ukkg halb tci	1
+完蓝区	ifow dlgx tci	5
+总领区	lknx uidf tci	1
+剑河县	ufio nckv edm	0
+吴树旗	kfmd adhc igrq	1
+淡染区	nmmh nfam tci	1
+此六县	nbb rmb edm	1
+即捺区	vdej fmcs tci	1
+军和区	ogc gkv tci	1
+蓄奴区	drjs wdi tci	1
+湿陷区	njvi poij tci	1
+镶兰旗	vdds lae igrq	1
+援金旗	fvad tj igrq	1
+金援旗	tj fvad igrq	1
+萌虎旗	djyv th igrq	1
+热萨乡	ffim dpww owp	1
+兰巨乡	lae tek owp	1
+宅舞区	iwgq gdfa tci	1
+连文区	guc ew tci	1
+指开区	fbjr fdn tci	1
+贵品区	kofb kkkv tci	2
+连城县	guc hkoi edm	1
+以破乡	tiur qgp owp	1
+棚窝区	ayyv bkqu tci	1
+芦芝乡	dqh dkz owp	1
+赤溪县	hrmb nvjm edm	2
+潮阳县	nrjy pjr edm	1
+产豆区	wwp fklc tci	1
+其航区	rq orsj tci	1
+阳武县	pjr fknz edm	1
+霞谷县	stad mukv edm	1
+这三旗	euc ys igrq	1
+老商区	hbb rlqk tci	1
+夹装区	mlb ohrs tci	1
+举铁区	imak vwmf tci	1
+点和区	ukmb gkv tci	1
+离圣区	ejqd dht tci	1
+站坪区	wukv halb tci	1
+蓝半区	dlgx lak tci	1
+乱浪区	bti niig tci	1
+阎统区	roij orde tci	1
+灌南县	ndko rqlr edm	0
+迎檀乡	jeuc arbf owp	1
+和辖县	gkv giqk edm	1
+夹珠旗	mlb ypmb igrq	1
+车万区	gc fib tci	1
+余干县	ufam ag edm	0
+米系旗	tm wus igrq	1
+丁叔旗	cd oidi igrq	1
+使亮区	efkc dsj tci	1
+瓮安县	mdnw iwn edm	0
+陈塘县	pgix huvk edm	1
+近壁区	luc tkjh tci	1
+双籼区	ddi tjs tci	2
+美泉区	mmd dns tci	1
+非蚕乡	ff fmic owp	1
+塔力区	hdsh sl tci	1
+灯和旗	mcd gkv igrq	1
+临榆县	lgjr aufo edm	1
+贫碘区	mjfb qqdm tci	1
+新沓县	walj njr edm	1
+何兴区	eckv imb tci	1
+受术区	vodi aid tci	1
+及泰区	rid mns tci	1
+白桑乡	db ddda owp	1
+正乐县	fnz jix edm	1
+举七县	imak gq edm	1
+削六县	iyod rmb edm	1
+有守区	xyv ihc tci	1
+正弘旗	fnz jdm igrq	1
+凌总旗	ahmt lknx igrq	1
+细表区	ost hsi tci	2
+冻货区	agix ebfb tci	1
+钱银区	vfkg vig tci	3
+至洛旗	uz ntkv igrq	1
+食四县	vs bee edm	1
+食六县	vs rmb edm	1
+但洛旗	ejfi ntkv igrq	1
+来来区	ftm ftm tci	1
+照汉旗	jjkm ndi igrq	1
+兵门旗	lfmb rm igrq	1
+明档区	jyv aivj tci	1
+无冰区	fqi ans tci	1
+土字区	ht ilz tci	1
+有菌区	xyv dbgh tci	1
+高湿区	dg njvi tci	2
+解幡旗	oajp rwts igrq	1
+凡教旗	sid hltp igrq	1
+立十旗	wl rs igrq	2
+以甜区	tiur bdae tci	1
+对桥区	dhc ahrj tci	1
+轩阁区	gag rtkv tci	1
+裴盖区	frsi mxm tci	1
+懂虎区	bdje th tci	1
+博莱县	rahc dftm edm	1
+西南乡	lx rqlr owp	1
+坚倭旗	ldht egwn igrq	1
+唐都区	uvkv hjpf tci	1
+类型区	tmd fdoh tci	0
+芦溪县	dqh nvjm edm	1
+重丘区	jel lfi tci	1
+接雪区	fwwn svj tci	1
+荣成县	doam koi edm	1
+受二县	vodi ae edm	1
+克滕旗	oee ylmn igrq	1
+需持区	ske fhhc tci	1
+南极区	rqlr arid tci	1
+协作区	rsmb egub tci	1
+足其县	xz rq edm	1
+还立旗	nuc wl igrq	1
+北镇县	obb vrem edm	1
+藤纹旗	dyln oew igrq	2
+招副县	fjkv fkso edm	1
+高扭区	dg fec tci	1
+进雪区	aruc svj tci	1
+重冰区	jel ans tci	1
+寿井区	qhc arj tci	1
+梧亭区	afak dcd tci	1
+处仁区	tub eae tci	1
+器兴区	kkqk imb tci	1
+水枝区	ns ardi tci	1
+利津县	god nvak edm	1
+冰渍区	ans nhfb tci	1
+远用区	fouc ai tci	2
+后苑区	hfkv dyej tci	1
+别板区	ksod ahdi tci	1
+奇科区	mckv gars tci	1
+穆族区	gdiw igms tci	1
+分掌区	mjd gks tci	1
+换半区	foqm lak tci	1
+后虎旗	hfkv th igrq	1
+凌云县	ahmt adm edm	1
+靡云旗	vff adm igrq	1
+广济县	ug nerj edm	1
+莱阳县	dftm pjr edm	0
+戴德县	rksm wrxn edm	1
+宣化县	ifjf ebb edm	1
+产铜区	wwp vqfk tci	1
+练龙旗	ogom qwp igrq	1
+练人旗	ogom ur igrq	1
+较亮区	grmc dsj tci	1
+适栽区	buc rkam tci	1
+突泉县	bqq dns edm	1
+逊克县	liuc oee edm	1
+惠山区	xnx js tci	1
+彭山县	vws js edm	1
+前囊区	lyod rkos tci	1
+转阿区	gati pckv tci	2
+黑山县	xh js edm	1
+南涧县	rqlr nrjr edm	1
+有卑县	xyv mrs edm	1
+而卑县	ke mrs edm	1
+清流县	nhyv nrde edm	1
+如闽县	wkv ric edm	1
+通海县	dauc ngqm edm	1
+易门县	jiws rm edm	1
+选书区	peuc ooli tci	1
+黑甜乡	xh bdae owp	1
+碾伯县	qtdl edb edm	1
+张湾区	jkc nyjg tci	0
+漫文区	njxd ew tci	1
+水耕区	ns qmar tci	1
+卫荷区	efi deck tci	1
+知三旗	mkv ys igrq	1
+望谟县	uyyw cdjm edm	1
+刷术区	trod aid tci	1
+昭觉县	jjkv iodj edm	1
+叶材区	krs aewp tci	1
+可视区	ckv cdj tci	1
+设定区	css ifnz tci	0
+贫铬区	mjfb vtkv tci	3
+澄迈县	ndfl fiuc edm	1
+默瑟县	xqq yynw edm	1
+懒如区	bakf wkv tci	1
+已盛旗	wi koxm igrq	1
+回浦县	bkv naf edm	1
+呈贡县	kyw nfb edm	1
+文脏区	ew yuht tci	1
+绿地区	ovns hei tci	1
+奥风区	otmd sci tci	1
+纹状区	oew oqq tci	1
+烧融区	mgwo fkqi tci	1
+年龙旗	gak qwp igrq	1
+兴福区	imb cfks tci	1
+孟葑乡	lxm dhhh owp	1
+澄溪乡	ndfl nvjm owp	1
+舒城县	ublv hkoi edm	0
+以龙旗	tiur qwp igrq	1
+保塞县	ekam idmh edm	1
+深乐区	noma jix tci	1
+神坑区	cis hrsj tci	1
+洛韦区	ntkv aoi tci	1
+深雪区	noma svj tci	1
+南阳县	rqlr pjr edm	1
+泰顺县	mns fvfb edm	1
+圆毯区	bkfb gmmh tci	1
+相领区	asm uidf tci	1
+做龙旗	eotp qwp igrq	1
+交龙旗	rmci qwp igrq	1
+乐亭县	jix dcd edm	1
+汤博区	nows rahc tci	1
+昌邑区	jjr kob tci	1
+衡阳县	wtuo pjr edm	1
+手作区	ks egub tci	1
+北郊区	obb rmcp tci	1
+要算旗	lwn gsdn igrq	1
+至暖区	uz jvad tci	1
+选天区	peuc fmd tci	1
+比澳区	bbb notm tci	1
+岷泽县	jogq ndak edm	2
+车江乡	gc nng owp	1
+鼎湖区	sttp noyv tci	1
+克东县	oee gix edm	1
+看镖旗	ksm vlcs igrq	1
+朱牛乡	pmb pn owp	1
+晴隆县	jhyv ptfp edm	0
+庆城县	umd hkoi edm	1
+但珠区	ejfi ypmb tci	1
+高邑县	dg kob edm	1
+内丘县	qur lfi edm	1
+达木乡	muc am owp	1
+帮辛乡	qprj jx owp	1
+炸制区	mgub pqod tci	2
+华帝区	ebrs rlor tci	1
+居延县	tog wngi edm	1
+青阳县	hyv pjr edm	1
+令高旗	uidi dg igrq	1
+河北乡	nckv obb owp	1
+鹿城区	hl hkoi tci	1
+米角区	tm oai tci	1
+令二旗	uidi ae igrq	1
+锚头区	vdst amd tci	1
+配叶区	lwj krs tci	2
+抱臂区	fios tkjy tci	1
+某小县	daam ix edm	2
+翻云旗	wtsk adm igrq	1
+结桂旗	ohkv ahht igrq	1
+回监区	bkv lgxm tci	1
+沙湾县	niwp nyjg edm	1
+查务乡	ajfi tsl owp	1
+托里县	fwgq el edm	1
+回塔县	bkv hdsh edm	1
+半岩区	lak jqs tci	1
+岱山县	ekjs js edm	1
+真符县	remb gehc edm	1
+黎木县	giwn am edm	1
+将汉旗	oyhc ndi igrq	1
+康铁县	ugl vwmf edm	1
+富奥区	ifks otmd tci	1
+靖绥区	whyv ovwn tci	1
+椰叶区	alpf krs tci	1
+获鹿县	dqqq hl edm	1
+铁钱区	vwmf vfkg tci	1
+王佐乡	yw exng owp	1
+冬麦区	tae htp tci	1
+南压区	rqlr vhid tci	1
+奄有区	mhd xyv tci	1
+低纬区	ejgi oaoi tci	2
+耿达乡	lmh muc owp	1
+岗尼乡	jqci tbb owp	1
+色务乡	oob tsl owp	1
+玛荣乡	ybm doam owp	1
+聂荣县	lddi doam edm	1
+永曲乡	ins vq owp	1
+查当乡	ajfi ivj owp	1
+巴青县	ob hyv edm	1
+玛如乡	ybm wkv owp	1
+江绵乡	nng odrj owp	1
+全温区	uyw njxm tci	1
+名柯区	ykv ackv tci	1
+没拜县	nss kfqf edm	1
+斗门区	ars rm tci	1
+两控区	fquu fbng tci	1
+名岩区	ykv jqs tci	1
+卡氏区	oub jgq tci	3
+前金区	lyod tj tci	1
+尚志县	gs hnx edm	1
+由居乡	ui tog owp	1
+盐溪县	huxm nvjm edm	1
+织金县	okmb tj edm	1
+黑斯区	xh rlj tci	1
+梵木区	aasi am tci	1
+弧柱区	jvg aiyw tci	1
+进端区	aruc wjke tci	3
+安泽县	iwn ndak edm	1
+台和区	dkv gkv tci	1
+下南旗	cx rqlr igrq	1
+蒙自县	dofk cz edm	1
+老舞区	hbb gdfa tci	1
+禄劝县	cvns dsl edm	1
+取六县	ldi rmb edm	1
+杜衍县	aht wnoc edm	1
+瞎蹦区	siqk xjyy tci	1
+蒲淞区	dnaf namd tci	1
+洗簌区	npee gakh tci	1
+阳山县	pjr js edm	0
+黎平县	giwn alb edm	1
+为鹅县	isid wfkx edm	1
+香坊区	gjr hif tci	1
+物贩区	piws fhdi tci	1
+叫书旗	kjj ooli igrq	1
+江尾乡	nng tgm owp	1
+立吞区	wl fmkv tci	1
+小破县	ix qgp edm	1
+暂存区	gljr xllz tci	1
+亚服区	fvi yedi tci	1
+含龙旗	uiok qwp igrq	1
+南充县	rqlr rdee edm	1
+富陂县	ifks pgp edm	1
+仁丰区	eae qf tci	1
+芳田乡	dif st owp	1
+江华县	nng ebrs edm	1
+绿点区	ovns ukmb tci	1
+限放区	pig itp tci	1
+左戎旗	xng kxz igrq	1
+温江县	njxm nng edm	1
+望城县	uyyw hkoi edm	1
+义井乡	ici arj owp	1
+可辖县	ckv giqk edm	1
+不辖县	nb giqk edm	1
+盟部旗	jyxm wkpf igrq	1
+系膜区	wus ydjm tci	1
+雷镕旗	sst vbuk igrq	1
+孙吴县	lix kfmd edm	1
+侯本旗	eems afi igrq	1
+大语区	md cfak tci	1
+离公区	ejqd mdm tci	1
+汉寿县	ndi qhc edm	1
+昌化县	jjr ebb edm	1
+改其县	wtp rq edm	1
+反万旗	hdi fib igrq	1
+从端区	uur wjke tci	1
+比阁区	bbb rtkv tci	1
+而阁区	ke rtkv tci	1
+比乔区	bbb hrj tci	1
+奉明县	mak jyv edm	1
+邢邑县	fdpf kob edm	1
+隋昌县	pxny jjr edm	1
+嗜辣区	khbj jakv tci	1
+岳阳县	lfjs pjr edm	1
+黑和旗	xh gkv igrq	2
+优麦区	eqi htp tci	1
+没板区	nss ahdi tci	1
+博山区	rahc js tci	1
+文江县	ew nng edm	1
+列解区	fyod oajp tci	1
+京当乡	dix ivj owp	1
+静乐县	hyoo jix edm	1
+师宗县	lfrj ics edm	1
+后范县	hfkv dnej edm	1
+集宿区	oam ievj tci	2
+亚尔乡	fvi oix owp	1
+双占区	ddi ukv tci	1
+马灿区	bm mjs tci	1
+修远区	eltw fouc tci	1
+而暖区	ke jvad tci	1
+断桨区	ttlj oyam tci	1
+官语区	itek cfak tci	1
+肇源县	qtva nvdi edm	1
+阿城县	pckv hkoi edm	1
+北关区	obb lmd tci	1
+耳和区	le gkv tci	1
+乌恰县	xw bsh edm	1
+布雷区	xrj sst tci	1
+于津乡	fem nvak owp	1
+岩斜区	jqs ufar tci	1
+物打区	piws fcd tci	1
+曹统区	sjr orde tci	1
+刘统区	eod orde tci	1
+孙统区	lix orde tci	1
+燕尾旗	dfkm tgm igrq	1
+洛语区	ntkv cfak tci	1
+项城县	nvfb hkoi edm	1
+先与区	pee sfi tci	1
+团票区	bewp lcs tci	1
+南港区	rqlr ndmo tci	1
+昏界县	jgjr surj edm	1
+想霸区	asnx spyv tci	1
+长挂区	kc fhht tci	1
+西畴县	lx sqhc edm	1
+营山县	dokk js edm	1
+富糖区	ifks tuvk tci	1
+急冷区	ovnx auid tci	1
+戴恩县	rksm bmnx edm	1
+度天区	udfd fmd tci	1
+孝昌县	hlz jjr edm	1
+守半区	ihc lak tci	4
+斯奥区	rlj otmd tci	1
+观演区	ddj nifm tci	4
+达茂旗	muc dkw igrq	1
+厚冰区	vjlz ans tci	1
+那光区	oapf iow tci	1
+崇仁县	jics eae edm	1
+或澄县	kkfi ndfl edm	1
+俄热乡	ewfk ffim owp	1
+郾城县	tjwp hkoi edm	1
+高明区	dg jyv tci	1
+叫亚区	kjj fvi tci	1
+产铁区	wwp vwmf tci	1
+大天区	md fmd tci	8
+前弦区	lyod jrji tci	1
+封八县	hhhc mb edm	1
+常宁县	grj icd edm	1
+诸暨县	chjr vdtf edm	0
+县比乡	edm bbb owp	1
+翠凤旗	kkrr sdi igrq	1
+射龙旗	uhc qwp igrq	1
+魏占区	gwmg ukv tci	1
+吴占区	kfmd ukv tci	1
+奇亚区	mckv fvi tci	1
+往术区	wiyw aid tci	1
+掌一县	gks fi edm	1
+分就区	mjd diqi tci	1
+绕板区	ogwo ahdi tci	1
+有七县	xyv gq edm	1
+褒城县	reks hkoi edm	2
+国占区	byid ukv tci	1
+恒功区	bfjf nsl tci	1
+正狮旗	fnz qlfr igrq	1
+压深区	vhid noma tci	1
+预洗区	lvfb npee tci	1
+它友区	ibb xdi tci	1
+株洲县	apmb nifc edm	1
+居发区	tog jdid tci	1
+城灰区	hkoi xmh tci	1
+落箭区	dntk glyo tci	1
+介稳区	urj govn tci	1
+继希区	otti cxrj tci	1
+适悖区	buc brol tci	1
+德安县	wrxn iwn edm	1
+酉阳县	li pjr edm	1
+遇旺乡	vuc jyw owp	1
+洞头县	nqfk amd edm	1
+温岭县	njxm juid edm	1
+宁明县	icd jyv edm	0
+铜梁县	vqfk njma edm	1
+南浔区	rqlr nvhc tci	1
+非航区	ff orsj tci	2
+绿幕区	ovns djmr tci	1
+白连旗	db guc igrq	1
+武里区	fknz el tci	1
+西丰县	lx qf edm	1
+嘉陵区	vskv phmt tci	1
+龙湖区	qwp noyv tci	1
+大冶县	md adkv edm	1
+郡七县	vwkp gq edm	1
+昂多乡	jjej yyx owp	2
+左贡县	xng nfb edm	1
+市屑县	rrj tiyv edm	1
+或康区	kkfi ugl tci	1
+为暖区	isid jvad tci	1
+海南区	ngqm rqlr tci	1
+康乐县	ugl jix edm	1
+兼播区	lvlm fwts tci	1
+歧埠县	nrdi hwrs edm	1
+巫溪县	nuur nvjm edm	1
+吨粮县	kgjk tiig edm	1
+进阵区	aruc pgc tci	1
+高税区	dg glke tci	1
+凤山县	sdi js edm	1
+入二县	ir ae edm	1
+清定区	nhyv ifnz tci	1
+惟清区	boc nhyv tci	1
+内卡县	qur oub edm	1
+贾洛乡	lfb ntkv owp	1
+各莫乡	tkv djmd owp	1
+区七县	tci gq edm	1
+日首区	jr lcz tci	1
+晋江县	fvjr nng edm	1
+乌甸县	xw ist edm	1
+正狼旗	fnz qiig igrq	2
+魏字旗	gwmg ilz igrq	1
+比官旗	bbb itek igrq	1
+马啸乡	bm kvrm owp	1
+如磨旗	wkv vqs igrq	1
+黄圆旗	dumb bkfb igrq	1
+荣河县	doam nckv edm	1
+商丘县	rlqk lfi edm	1
+那塔县	oapf hdsh edm	1
+广南县	ug rqlr edm	1
+易涝区	jiws ndos tci	1
+师灵乡	lfrj vmh owp	1
+恒扭区	bfjf fec tci	2
+指令区	fbjr uidi tci	1
+前颈区	lyod dnvf tci	1
+脑窝区	yejk bkqu tci	1
+油旺区	nui jyw tci	1
+曹岗乡	sjr jqci owp	1
+患牙区	kkln xi tci	1
+缺碘区	weur qqdm tci	1
+适碘区	buc qqdm tci	1
+克山县	oee js edm	1
+荥阳县	dons pjr edm	1
+擎龙旗	dikk qwp igrq	1
+息二县	cnx ae edm	2
+光福县	iow cfks edm	1
+穷破区	bsl qgp tci	1
+切备区	gjd tst tci	1
+郡九县	vwkp fj edm	1
+永年县	ins gak edm	1
+枞阳县	auur pjr edm	1
+潘纳区	nwts oqur tci	1
+做公区	eotp mdm tci	1
+榆树县	aufo adhc edm	0
+令诸乡	uidi chjr owp	1
+看文区	ksm ew tci	1
+极尖区	arid imd tci	1
+插根旗	fjij aig igrq	2
+富文乡	ifks ew owp	1
+治一县	ndkv fi edm	1
+两熟区	fquu dlfm tci	1
+崎玉县	jmck yid edm	1
+南安县	rqlr iwn edm	0
+试饮区	ckng uhq tci	1
+仪反旗	eici hdi igrq	1
+质密区	hrfb inwj tci	1
+必游区	nwp nigl tci	1
+外上区	yub os tci	1
+钟山县	vkls js edm	0
+或洋区	kkfi nmi tci	1
+楚阿县	aaon pckv edm	1
+今略区	uioi stkv tci	1
+宗喀乡	ics kitk owp	1
+紫端区	nbus wjke tci	1
+进舍区	aruc ubs tci	1
+经扶县	odng fmf edm	1
+面龙旗	km qwp igrq	1
+平论区	alb cubb tci	1
+胶南县	yrmc rqlr edm	1
+紫石县	nbus qs edm	1
+刘浩乡	eod npkv owp	1
+东余乡	gix ufam owp	1
+烟雪区	mbmd svj tci	1
+军普区	ogc lvjr tci	1
+干阳区	ag pjr tci	1
+为阳区	isid pjr tci	2
+巨陵乡	tek phmt owp	1
+柴岗乡	nbam jqci owp	1
+王孟乡	yw lxm owp	1
+热斑区	ffim yeyw tci	1
+清丰县	nhyv qf edm	0
+低碘区	ejgi qqdm tci	1
+降王旗	ptak yw igrq	1
+黑魂区	xh admg tci	1
+过其县	huc rq edm	1
+见无旗	dj fqi igrq	1
+属柜县	twko atek edm	1
+祝其县	ckee rq edm	1
+这四县	euc bee edm	1
+即小县	vdej ix edm	1
+重训区	jel cfc tci	1
+土沃乡	ht nhi owp	1
+树一旗	adhc fi igrq	2
+江滋县	nng nljj edm	1
+张汴乡	jkc nicx owp	1
+杜城县	aht hkoi edm	1
+改葭县	wtp dtad edm	1
+伏陆县	eqq pajk edm	2
+梁泉县	njma dns edm	1
+中温区	kls njxm tci	1
+事诸旗	ekvj chjr igrq	1
+至雾区	uz stsl tci	1
+屯阳乡	gjk pjr owp	1
+从择区	uur fdak tci	1
+做冰区	eotp ans tci	1
+高引区	dg jls tci	1
+保农县	ekam osi edm	1
+夺火乡	mhc mh owp	1
+好座区	wlz uuuh tci	1
+阳周县	pjr ihkv edm	2
+里仁乡	el eae owp	1
+传一旗	eati fi igrq	1
+武汉东湖新技术开发区	fknz ndi gix noyv walj frdi aid fdn jdid tci	10
+安第斯地区	iwn gjlw rlj hei tci	9
+中华人民共和国香港特别行政区	kls ebrs ur ogq dmb gkv byid gjr ndmo phhc ksod woc fntp tci	8
+大巴山区	md ob js tci	5
+武汉东湖开发区	fknz ndi gix noyv fdn jdid tci	4
+阿拉善旗	pckv fwl mlkv igrq	4
+杨凌农业高新技术产业示范区	aows ahmt osi vi dg walj frdi aid wwp vi cs dnej tci	4
+中国新疆地区	kls byid walj jhff hei tci	4
+运城地区	aduc hkoi hei tci	4
+右荫桂旗	xkv dpyv ahht igrq	4
+海南特区	ngqm rqlr phhc tci	4
+接收缓冲区	fwwn jtp ovad akls tci	4
+康柏拜区	ugl adb kfqf tci	3
+中美洲地区	kls mmd nifc hei tci	3
+土默特右旗	ht xqq phhc xkv igrq	3
+闽东地区	ric gix hei tci	3
+临沧地区	lgjr nuej hei tci	3
+缓冲地区	ovad akls hei tci	3
+苏联地区	dsmb llmd hei tci	3
+北高加索地区	obb dg skv rous hei tci	3
+吐鲁番地区	kht tjr wtst hei tci	3
+北京经济技术开发区	obb dix odng nerj frdi aid fdn jdid tci	3
+发送缓冲区	jdid lmuc ovad akls tci	2
+然吾居乡	yqmb fakv tog owp	2
+科学园区	gars iolz bfow tci	2
+大通回族土族自治县	md dauc bkv igms ht igms cz ndkv edm	2
+呼图壁县	kwle btae tkjh edm	2
+亚洲太平洋地区	fvi nifc mid alb nmi hei tci	2
+病死他乡	lfqu fybb eei owp	2
+大湖地区	md noyv hei tci	2
+和布克赛尔蒙古自治县	gkv xrj oee idmf oix dofk og cz ndkv edm	2
+西藏昌都地区	lx dktj jjr hjpf hei tci	2
+新巴尔虎右旗	walj ob oix th xkv igrq	2
+菲涅耳区	dff njht le tci	2
+西安高新技术产业开发区	lx iwn dg walj frdi aid wwp vi fdn jdid tci	2
+大厂回族自治县	md vc bkv igms cz ndkv edm	2
+知海澄县	mkv ngqm ndfl edm	1
+以斯佩塞区	tiur rlj esfr idmh tci	1
+争汉鼓旗	ovoi ndi vrdi igrq	1
+影卫莫旗	jdiw efi djmd igrq	1
+祭吾之旗	ycs fakv kz igrq	1
+察布查尔锡伯自治县	iycs xrj ajfi oix vjiw edb cz ndkv edm	1
+泌酸腺区	nnwp ldmt ydns tci	1
+乌拉尔军区	xw fwl oix ogc tci	1
+城灰民区	hkoi xmh ogq tci	1
+宝国吐乡	iyid byid kht owp	1
+从仁多乡	uur eae yyx owp	1
+加卢佐区	skv uts exng tci	1
+东乌珠穆沁旗	gix xw ypmb gdiw nnx igrq	1
+新疆吐鲁番地区	walj jhff kht tjr wtst hei tci	1
+玛纳斯县	ybm oqur rlj edm	1
+巴里坤哈萨克自治县	ob el his ksh dpww oee cz ndkv edm	1
+长阳土家族自治县	kc pjr ht iks igms cz ndkv edm	1
+香蚁翠旗	gjr iici kkrr igrq	1
+巍山彝族回族自治县	jgwm js qtud igms bkv igms cz ndkv edm	1
+看文脏区	ksm ew yuht tci	1
+大渡口区	md nudd kv tci	1
+引黄灌区	jls dumb ndko tci	1
+复立汉旗	gjtp wl ndi igrq	1
+安浓津县	iwn nosi nvak edm	1
+喀勒沁旗	kitk psl nnx igrq	1
+白碱滩区	db qkfk ndoc tci	1
+岳普湖县	lfjs lvjr noyv edm	1
+英吉沙县	dqmd hkv niwp edm	1
+盟民木旗	jyxm ogq am igrq	1
+井陉矿区	arj pdng qug tci	1
+峰峰矿区	jtqf jtqf qug tci	1
+金口河区	tj kv nckv tci	1
+当木江乡	ivj am nng owp	1
+东乡族自治县	gix owp igms cz ndkv edm	1
+鄂温克族自治旗	kkfp njxm oee igms cz ndkv igrq	1
+酉阳土家族苗族自治县	li pjr ht iks igms dst igms cz ndkv edm	1
+神耐川县	cis khc fc edm	1
+贡山独龙族怒族自治县	nfb js qic qwp igms wdnx igms cz ndkv edm	1
+榔科和区	aivp gars gkv tci	1
+西乌珠穆沁旗	lx xw ypmb gdiw nnx igrq	1
+太行军区	mid woc ogc tci	1
+龙马潭区	qwp bm nljz tci	1
+散州辖县	dytp ifc giqk edm	1
+前南斯拉夫地区	lyod rqlr rlj fwl mf hei tci	1
+布理渊区	xrj yel nrtm tci	1
+融水苗族自治县	fkqi ns dst igms cz ndkv edm	1
+鄱阳湖自然保护区	wtsp pjr noyv cz yqmb ekam fqh tci	1
+今蒙公乡	uioi dofk mdm owp	1
+入乡随乡	ir owp pxyu owp	1
+贵州省铜仁地区	kofb ifc iwsm vqfk eae hei tci	1
+丰和小县	qf gkv ix edm	1
+吉安地区	hkv iwn hei tci	1
+布衣知县	xrj rsi mkv edm	1
+哇尔玛乡	khht oix ybm owp	1
+策讨六县	gaqj chc rmb edm	1
+华侨之乡	ebrs ehrj kz owp	1
+景宁畲族自治县	jdix icd ucst igms cz ndkv edm	1
+在琦玉区	xlht ymck yid tci	1
+思茅地区	snx dlwp hei tci	1
+人比虚区	ur bbb tvi tci	1
+东鲁武县	gix tjr fknz edm	1
+流小破县	nrde ix qgp edm	1
+直罗二县	req xyx ae edm	1
+置义川县	xreq ici fc edm	1
+中华人民共和国澳门特别行政区	kls ebrs ur ogq dmb gkv byid notm rm phhc ksod woc fntp tci	1
+湖阳港	noyv pjr ndmo	13
+宇野港	ifem elv ndmo	10
+刘家港	eod iks ndmo	10
+钟家港	vkls iks ndmo	7
+科钦港	gars vhq ndmo	7
+石浦港	qs naf ndmo	6
+马赛港	bm idmf ndmo	5
+坎纳港	hhq oqur ndmo	3
+可留港	ckv jst ndmo	3
+清澜港	nhyv nral ndmo	4
+大逃港	md eaau ndmo	4
+小破港	ix qgp ndmo	3
+亚丁港	fvi cd ndmo	2
+北大港	obb md ndmo	2
+引翔港	jls mkkx ndmo	2
+吉达港	hkv muc ndmo	2
+新藏港	walj dktj ndmo	2
+采淘港	vam niwf ndmo	2
+罗德港	xyx wrxn ndmo	2
+马洪港	bm ndmb ndmo	2
+杨泗港	aows nbee ndmo	2
+威辛港	kfwn jx ndmo	1
+最正港	jldi fnz ndmo	1
+阜姆港	wrs wqm ndmo	2
+潭门港	nljz rm ndmo	1
+人工港	ur ng ndmo	1
+广和港	ug gkv ndmo	1
+邵甸港	jkpf ist ndmo	1
+全风港	uyw sci ndmo	1
+对粟港	dhc ltm ndmo	1
+而粟港	ke ltm ndmo	1
+吉德港	hkv wrxn ndmo	1
+仅英港	edi dqmd ndmo	1
+现留港	ydj jst ndmo	1
+海亨港	ngqm dll ndmo	1
+水佐港	ns exng ndmo	1
+韦柳港	aoi ajm ndmo	1
+英治港	dqmd ndkv ndmo	1
+回冷港	bkv auid ndmo	2
+皮兰港	gp lae ndmo	1
+乘灰港	gobb xmh ndmo	1
+美和港	mmd gkv ndmo	1
+陈港港	pgix ndmo ndmo	1
+从灰港	uur xmh ndmo	4
+当乱港	ivj bti ndmo	1
+牛岛港	pn xjs ndmo	1
+黎乱港	giwn bti ndmo	1
+人归港	ur lvj ndmo	1
+沙格港	niwp atkv ndmo	1
+波季港	ngp glz ndmo	1
+上无港	os fqi ndmo	1
+港叔港	ndmo oidi ndmo	1
+菲诺港	dff cdxk ndmo	1
+乌格港	xw atkv ndmo	1
+珠港港	ypmb ndmo ndmo	1
+北海港	obb ngqm ndmo	1
+田庭港	st ungi ndmo	1
+集疏港	oam onre ndmo	1
+停货港	edcd ebfb ndmo	1
+进口港	aruc kv ndmo	1
+黄埔港	dumb haf ndmo	1
+池田港	nei st ndmo	1
+因乱港	bmd bti ndmo	1
+修木港	eltw am ndmo	1
+自一港	cz fi ndmo	1
+陈庆港	pgix umd ndmo	1
+吼头港	klti amd ndmo	1
+伊班港	evwp ylyw ndmo	1
+巴葛港	ob djit ndmo	1
+广卅港	ug ds ndmo	1
+尊嘉港	llhc vskv ndmo	3
+按正港	fiwn fnz ndmo	1
+船无港	oskv fqi ndmo	1
+罗得港	xyx wjfh ndmo	1
+诉蓝港	clid dlgx ndmo	1
+鲁塞港	tjr idmh ndmo	1
+维丁港	ooc cd ndmo	1
+贝拉港	fb fwl ndmo	1
+年港港	gak ndmo ndmo	1
+露萨港	sxtk dpww ndmo	1
+赛得港	idmf wjfh ndmo	1
+多和港	yyx gkv ndmo	1
+天然港	fmd yqmb ndmo	1
+主冲港	iyw akls ndmo	1
+蔡厝港	dycs vdjr ndmo	1
+罗先港	xyx pee ndmo	1
+集电港	oam hd ndmo	1
+邱桂港	lfpf ahht ndmo	1
+镇海港	vrem ngqm ndmo	1
+察地港	iycs hei ndmo	4
+秀屿港	grn jsfi ndmo	1
+看陇港	ksm pqwp ndmo	1
+撞击中心	fwel ajk kls nx	10
+国家奥林匹克体育中心	byid iks otmd aam tee oee eafi rdyv kls nx	8
+安徽省委	iwn wfus iwsm gwn	4
+中国青少年研究中心	kls byid hyv iwp gak qfdn bfj kls nx	3
+纽约林肯中心	oec oiid aam nyv kls nx	3
+北京大学中国经济研究中心	obb dix md iolz kls byid odng nerj qfdn bfj kls nx	3
+莫尔兹比港	djmd oix ljji bbb ndmo	3
+国际小行星中心	byid pcs ix woc jps kls nx	2
+中共河南省委	kls dmb nckv rqlr iwsm gwn	2
+罗亚尔港	xyx fvi oix ndmo	2
+中国国际贸易中心	kls byid byid pcs jfb jiws kls nx	2
+新罗西斯克港	walj xyx lx rlj oee ndmo	2
+从潭门港	uur nljz rm ndmo	1
+布莱尔港	xrj dftm oix ndmo	1
+东交民港	gix rmci ogq ndmo	1
+腓特列港	yff phhc fyod ndmo	1
+中共甘肃省委	kls dmb dae vrmb iwsm gwn	1
+新二和港	walj ae gkv ndmo	1
+奥克兰港	otmd oee lae ndmo	1
+中央电视台文艺中心	kls qmd hd cdj dkv ew doi kls nx	1
+人事部人事考试中心	ur ekvj wkpf ur ekvj hsk ckng kls nx	1
+国家食品质量监督检验中心	byid iks vs kkkv hrfb jfel lgxm oids aufi bufi kls nx	1
+别尔江斯克港	ksod oix nng rlj oee ndmo	1
+蒙巴萨港	dofk ob dpww ndmo	1
+西陵长江大桥	lx phmt kc nng md ahrj	1
+珊瑚公园	yiif yoyv mdm bfow	3
+龙王潭公园	qwp yw nljz mdm bfow	3
+黎刹公园	giwn caod mdm bfow	1
+滨河公园	nilm nckv mdm bfow	1
+淮海公园	noc ngqm mdm bfow	1
+路边公园	xtkv suc mdm bfow	0
+卡坦岛	oub hjfi xjs	30
+索纳岛	rous oqur xjs	26
+夏暮岛	vstp djmj xjs	19
+严流岛	fvwp nrde xjs	15
+加雅岛	skv xoc xjs	16
+加亚岛	skv fvi xjs	17
+岩流岛	jqs nrde xjs	15
+宇和岛	ifem gkv xjs	17
+提奈岛	fjfn mcs xjs	0
+平塔岛	alb hdsh xjs	12
+琛航岛	yoma orsj xjs	10
+科尼岛	gars tbb xjs	11
+玄玉岛	rji yid xjs	9
+旗津岛	igrq nvak xjs	8
+罗塔岛	xyx hdsh xjs	8
+提洛岛	fjfn ntkv xjs	8
+辟坎岛	tkjx hhq xjs	9
+图杜岛	btae aht xjs	10
+罗斯岛	xyx rlj xjs	6
+西兰岛	lx lae xjs	7
+巨济岛	tek nerj xjs	7
+广金岛	ug tj xjs	6
+危危岛	ovej ovej xjs	6
+吉婆岛	hkv ngwn xjs	5
+奥臻岛	otmd umgh xjs	5
+和槙岛	gkv arem xjs	10
+黑月岛	xh yv xjs	6
+对槙岛	dhc arem xjs	7
+吕根岛	kkv aig xjs	5
+在槙岛	xlht arem xjs	8
+卢邦岛	uts qpf xjs	10
+而槙岛	ke arem xjs	5
+赵述岛	hci aiuc xjs	4
+小破岛	ix qgp xjs	7
+尼亚岛	tbb fvi xjs	5
+神津岛	cis nvak xjs	5
+维尔岛	ooc oix xjs	5
+西表岛	lx hsi xjs	4
+北子岛	obb lz xjs	3
+张洪岛	jkc ndmb xjs	3
+奥露岛	otmd sxtk xjs	3
+被槙岛	sgp arem xjs	4
+头田岛	amd st xjs	3
+利尻岛	god tfj xjs	3
+隐歧岛	povn nrdi xjs	3
+是槙岛	jfnz arem xjs	23
+比主岛	bbb iyw xjs	4
+乌敏岛	xw gqtp xjs	3
+合信岛	sh eri xjs	3
+雷瓦岛	sst nw xjs	5
+去晨岛	hdm jlc xjs	2
+但五岛	ejfi faw xjs	2
+南子岛	rqlr lz xjs	2
+南钥岛	rqlr vyv xjs	2
+晋卿岛	fvjr jvdm xjs	2
+西岱岛	lx ekjs xjs	2
+由利岛	ui god xjs	2
+环牛岛	ynb pn xjs	2
+艾莱岛	dci dftm xjs	2
+弓忒岛	jg knx xjs	2
+长州岛	kc ifc xjs	3
+麦凯岛	htp jwsj xjs	2
+以浦岛	tiur naf xjs	2
+回形岛	bkv fdws xjs	2
+奎岛岛	mhht xjs xjs	2
+夏幕岛	vstp djmr xjs	2
+仙螺岛	ejs isus xjs	3
+巨文岛	tek ew xjs	2
+斗帽岛	ars rqas xjs	2
+陆连岛	pajk guc xjs	2
+银龙岛	vig qwp xjs	2
+宋吕岛	iam kkv xjs	2
+海祁岛	ngqm cpf xjs	2
+去奎岛	hdm mhht xjs	2
+库叶岛	ugc krs xjs	2
+海祈岛	ngqm clj xjs	2
+幻灵岛	joi vmh xjs	2
+答田岛	gsh st xjs	2
+南薰岛	rqlr djxh xjs	2
+班克岛	ylyw oee xjs	3
+蒂芬岛	drlr dmjd xjs	2
+以槙岛	tiur arem xjs	5
+连槙岛	guc arem xjs	3
+庞克岛	uqwp oee xjs	2
+吉柯岛	hkv ackv xjs	2
+拔摩岛	fxdi vks xjs	2
+管彦岛	gite wwws xjs	2
+柯艾岛	ackv dci xjs	2
+基日岛	rht jr xjs	3
+东连岛	gix guc xjs	3
+当槙岛	ivj arem xjs	1
+说槙岛	clke arem xjs	1
+度槙岛	udfd arem xjs	1
+趁槙岛	huws arem xjs	1
+迪翁岛	uuc mdkk xjs	1
+丽士岛	fqqj hs xjs	1
+帕如岛	rdb wkv xjs	1
+自歌岛	cz ckch xjs	1
+而五岛	ke faw xjs	1
+对五岛	dhc faw xjs	1
+东引岛	gix jls xjs	1
+高登岛	dg dfkl xjs	1
+赞特岛	pepf phhc xjs	1
+北兰岛	obb lae xjs	1
+鹿灵岛	hl vmh xjs	1
+西月岛	lx yv xjs	1
+费信岛	jrfb eri xjs	1
+景宏岛	jdix ixdm xjs	1
+谷偷岛	mukv eufo xjs	1
+秋津岛	gmh nvak xjs	1
+伊露岛	evwp sxtk xjs	1
+拔作岛	fxdi egub xjs	1
+马雷岛	bm sst xjs	1
+卓武岛	ujz fknz xjs	1
+因主岛	bmd iyw xjs	1
+拉央岛	fwl qmd xjs	1
+从晨岛	uur jlc xjs	1
+奇亚岛	mckv fvi xjs	1
+奥兰岛	otmd lae xjs	1
+能运岛	dybb aduc xjs	1
+空冷岛	bng auid xjs	1
+琴麻岛	yyuo vm xjs	1
+从浦岛	uur naf xjs	1
+说浦岛	clke naf xjs	1
+俄尼岛	ewfk tbb xjs	1
+叫浦岛	kjj naf xjs	1
+将慎岛	oyhc brem xjs	1
+克魔岛	oee vmg xjs	1
+里秋岛	el gmh xjs	1
+过秋岛	huc gmh xjs	1
+由君岛	ui vwkv xjs	2
+埃雷岛	hdms sst xjs	1
+蓝兰岛	dlgx lae xjs	1
+打特岛	fcd phhc xjs	1
+伊班岛	evwp ylyw xjs	1
+布鹅岛	xrj wfkx xjs	1
+人魔岛	ur vmg xjs	1
+科弗岛	gars jrj xjs	1
+从奎岛	uur mhht xjs	1
+水和岛	ns gkv xjs	1
+延坪岛	wngi halb xjs	1
+雾蜃岛	stsl lic xjs	1
+斯旺岛	rlj jyw xjs	1
+明霞岛	jyv stad xjs	1
+权令岛	adi uidi xjs	1
+光撞岛	iow fwel xjs	1
+自开岛	cz fdn xjs	1
+嫌槙岛	wlvm arem xjs	1
+而君岛	ke vwkv xjs	1
+库雷岛	ugc sst xjs	1
+基优岛	rht eqi xjs	1
+从暖岛	uur jvad xjs	1
+得文岛	wjfh ew xjs	1
+米尔岛	tm oix xjs	1
+叫槙岛	kjj arem xjs	1
+塔埃岛	hdsh hdms xjs	1
+奥静岛	otmd hyoo xjs	1
+咖那岛	kskv oapf xjs	1
+首味岛	lcz kww xjs	1
+钱买岛	vfkg oamd xjs	1
+某子岛	daam lz xjs	1
+花岙岛	debb hjs xjs	1
+陵兰岛	phmt lae xjs	1
+流炎岛	nrde mmh xjs	1
+障壁岛	pwjz tkjh xjs	1
+大龟岛	md ohd xjs	1
+姐真岛	weq remb xjs	1
+班丹岛	ylyw irt xjs	1
+尼豪岛	tbb dks xjs	1
+下鹅岛	cx wfkx xjs	1
+赫科岛	hrmm gars xjs	2
+科斯岛	gars rlj xjs	1
+癸亚岛	dfmd fvi xjs	1
+南竿岛	rqlr gag xjs	1
+基迪岛	rht uuc xjs	1
+因沉岛	bmd nosj xjs	1
+到奎岛	uod mhht xjs	1
+叫巴岛	kjj ob xjs	1
+海和岛	ngqm gkv xjs	1
+乔姆岛	hrj wqm xjs	1
+由水岛	ui ns xjs	1
+塞柏岛	idmh adb xjs	1
+从水岛	uur ns xjs	1
+而水岛	ke ns xjs	1
+当水岛	ivj ns xjs	2
+小公岛	ix mdm xjs	1
+来犬岛	ftm qq xjs	1
+劳宾岛	dosl ilfm xjs	1
+马祖岛	bm ceq xjs	1
+福留岛	cfks jst xjs	1
+鬼颜岛	mg wwwf xjs	1
+吉鲁岛	hkv tjr xjs	1
+依夫岛	ersi mf xjs	1
+或槙岛	kkfi arem xjs	1
+变鹅岛	ydi wfkx xjs	1
+姆克岛	wqm oee xjs	1
+题战岛	jfnf ukkg xjs	1
+但槙岛	ejfi arem xjs	1
+指槙岛	fbjr arem xjs	1
+落槙岛	dntk arem xjs	1
+猜槙岛	qhyv arem xjs	1
+索维岛	rous ooc xjs	1
+从晓岛	uur jgwo xjs	1
+跟晓岛	xig jgwo xjs	1
+中舞岛	kls gdfa xjs	1
+如牛岛	wkv pn xjs	1
+和莱岛	gkv dftm xjs	1
+如槙岛	wkv arem xjs	1
+从槙岛	uur arem xjs	1
+那槙岛	oapf arem xjs	1
+与槙岛	sfi arem xjs	5
+让槙岛	cos arem xjs	2
+把槙岛	fob arem xjs	3
+韩都岛	rjao hjpf xjs	1
+真封岛	remb hhhc xjs	1
+看藤岛	ksm dyln xjs	1
+调宾岛	cihk ilfm xjs	1
+戈雷岛	kg sst xjs	1
+点翠岛	ukmb kkrr xjs	1
+艾丘岛	dci lfi xjs	1
+北州岛	obb ifc xjs	1
+利群岛	god vwkm xjs	1
+鬼岩岛	mg jqs xjs	1
+西翁岛	lx mdkk xjs	1
+蒂克岛	drlr oee xjs	2
+贾尼岛	lfb tbb xjs	1
+武公岛	fknz mdm xjs	1
+受城岛	vodi hkoi xjs	1
+里奎岛	el mhht xjs	1
+维提岛	ooc fjfn xjs	1
+巴里岛	ob el xjs	1
+哥雷岛	ckck sst xjs	1
+地朝岛	hei rjyv xjs	1
+罗门岛	xyx rm xjs	1
+割喉岛	iqko keem xjs	1
+喀托岛	kitk fwgq xjs	1
+西苔岛	lx ddkv xjs	1
+岩根岛	jqs aig xjs	1
+赤岩岛	hrmb jqs xjs	1
+银岩岛	vig jqs xjs	1
+超玩岛	hjkv yfow xjs	1
+玛纳岛	ybm oqur xjs	1
+是鹅岛	jfnz wfkx xjs	3
+美乃岛	mmd rn xjs	1
+令鹅岛	uidi wfkx xjs	1
+拉哇岛	fwl khht xjs	1
+相牧岛	asm ptp xjs	1
+鸟白岛	xn db xjs	1
+来罗岛	ftm xyx xjs	1
+戈达岛	kg muc xjs	1
+物久岛	piws oid xjs	1
+法法岛	nhdm nhdm xjs	1
+瑶亚岛	yvwf fvi xjs	1
+恶系岛	fvnx wus xjs	1
+加鲁岛	skv tjr xjs	1
+保和岛	ekam gkv xjs	1
+从索岛	uur rous xjs	1
+厄兰岛	vej lae xjs	1
+默恩岛	xqq bmnx xjs	1
+帕延岛	rdb wngi xjs	1
+那尔岛	oapf oix xjs	1
+把鹅岛	fob wfkx xjs	2
+跟鹅岛	xig wfkx xjs	1
+航两岛	orsj fquu xjs	1
+来爱岛	ftm voxd xjs	1
+东甲岛	gix aj xjs	1
+雷王岛	sst yw xjs	1
+经汤岛	odng nows xjs	1
+澄月岛	ndfl yv xjs	1
+对摩岛	dhc vks xjs	1
+为摩岛	isid vks xjs	1
+洋湾岛	nmi nyjg xjs	1
+拉鲁岛	fwl tjr xjs	1
+厄巴岛	vej ob xjs	1
+称先岛	goix pee xjs	1
+个主岛	uls iyw xjs	3
+星岬岛	jps jaj xjs	1
+冶下岛	adkv cx xjs	1
+乔治王岛	hrj ndkv yw xjs	13
+伊斯帕尼奥拉岛	evwp rlj rdb tbb otmd fwl xjs	10
+索瑟姆岛	rous yynw wqm xjs	8
+水之七岛	ns kz gq xjs	6
+尼维斯岛	tbb ooc rlj xjs	3
+格什姆岛	atkv ers wqm xjs	3
+巴巴多斯岛	ob ob yyx rlj xjs	3
+瓜德罗普岛	vg wrxn xyx lvjr xjs	3
+新加坡岛	walj skv hgp xjs	3
+特立尼达岛	phhc wl tbb muc xjs	3
+优卑亚岛	eqi mrs fvi xjs	3
+原加雅岛	vdix skv xoc xjs	2
+埃及西奈半岛	hdms rid lx mcs lak xjs	2
+玩卡坦岛	yfow oub hjfi xjs	3
+穆瑞亚岛	gdiw yjke fvi xjs	2
+塔拉瓦岛	hdsh fwl nw xjs	2
+马拉若岛	bm fwl dxkv xjs	2
+科迪亚克岛	gars uuc fvi oee xjs	2
+从和槙岛	uur gkv arem xjs	1
+选奥臻岛	peuc otmd umgh xjs	1
+以拉鲁岛	tiur fwl tjr xjs	1
+渡嘉敷岛	nudd vskv aitp xjs	1
+原加亚岛	vdix skv fvi xjs	1
+托洛缪岛	fwgq ntkv okkw xjs	1
+过旗津岛	huc igrq nvak xjs	1
+斯卡易岛	rlj oub jiws xjs	1
+马代选岛	bm eki peuc xjs	4
+狗和鹅岛	qikv gkv wfkx xjs	1
+诺福克岛	cdxk cfks oee xjs	1
+于茂伊岛	fem dkw evwp xjs	1
+以布鹅岛	tiur xrj wfkx xjs	1
+对夏暮岛	dhc vstp djmj xjs	1
+拉央拉央岛	fwl qmd fwl qmd xjs	1
+马霍卡岛	bm soc oub xjs	1
+奥尔洪岛	otmd oix ndmb xjs	1
+曼狄尔岛	jxdi qmh oix xjs	1
+江神二岛	nng cis ae xjs	1
+猫和鹅岛	qdst gkv wfkx xjs	1
+西普莱岛	lx lvjr dftm xjs	1
+米洛斯岛	tm ntkv rlj xjs	1
+巽他群岛	oodm eei vwkm xjs	1
+布干维尔岛	xrj ag ooc oix xjs	1
+多米尼加岛	yyx tm tbb skv xjs	1
+安提瓜岛	iwn fjfn vg xjs	1
+圣勒拿岛	dht psl sks xjs	1
+倘把槙岛	egs fob arem xjs	1
+森提奈岛	aaam fjfn mcs xjs	15
+以卡坦岛	tiur oub hjfi xjs	1
+马约特岛	bm oiid phhc xjs	1
+比云虚岛	bbb adm tvi xjs	1
+果特兰岛	jam phhc lae xjs	1
+从夏暮岛	uur vstp djmj xjs	1
+奥埃诺岛	otmd hdms cdxk xjs	1
+圣赫拿岛	dht hrmm sks xjs	1
+史图馆	kci btae uite	41
+背荫河	obyv dpyv nckv	35
+尼斯河	tbb rlj nckv	25
+马恩河	bm bmnx nckv	22
+美因河	mmd bmd nckv	21
+土剌河	ht akod nckv	19
+格林河	atkv aam nckv	17
+鹿鸣馆	hl kxn uite	16
+魏冬河	gwmg tae nckv	15
+海游馆	ngqm nigl uite	14
+默兹河	xqq ljji nckv	13
+金明馆	tj jyv uite	12
+奥德河	otmd wrxn nckv	12
+黑死馆	xh fybb uite	11
+气膜馆	iq ydjm uite	10
+容安馆	bukv iwn uite	10
+钟叔河	vkls oidi nckv	9
+壶流河	hovi nrde nckv	8
+乌加河	xw skv nckv	7
+南清河	rqlr nhyv nckv	7
+威悉河	kfwn wtnx nckv	7
+石寺河	qs hhc nckv	9
+奎屯河	mhht gjk nckv	6
+惠民河	xnx ogq nckv	6
+喷赤河	krdf hrmb nckv	6
+白棱河	db ahmt nckv	6
+里下河	el cx nckv	5
+狗尿馆	qikv tns uite	5
+伤膝河	egsl yaun nckv	11
+关梦河	lmd aayx nckv	5
+巨角河	tek oai nckv	5
+卫运河	efi aduc nckv	5
+高蒙河	dg dofk nckv	5
+特茹河	phhc dwkv nckv	5
+望建河	uyyw vagi nckv	5
+鸭川河	axn fc nckv	6
+校士馆	armc hs uite	5
+泊言馆	ndb ri uite	4
+库拉河	ugc fwl nckv	4
+山和河	js gkv nckv	5
+达令河	muc uidi nckv	4
+协生馆	rsmb ps uite	4
+德剑馆	wrxn ufio uite	4
+奥卡河	otmd oub nckv	4
+涅曼河	njht jxdi nckv	4
+再春馆	fqht mjr uite	4
+德尔河	wrxn oix nckv	4
+西洱河	lx nle nckv	4
+鄂嫩河	kkfp wakt nckv	4
+北汝河	obb nwn nckv	4
+编译馆	oqpc cdak uite	4
+梭罗河	admt xyx nckv	4
+炙川河	ymh fc nckv	4
+解德河	oajp wrxn nckv	6
+冷残河	auid fyfk nckv	4
+美茵河	mmd dbmd nckv	4
+卢瓦河	uts nw nckv	8
+杨峪河	aows jmuk nckv	4
+亚博馆	fvi rahc uite	3
+横尾馆	adum tgm uite	3
+纳林河	oqur aam nckv	3
+印会河	jfej uadm nckv	3
+伊巴河	evwp ob nckv	3
+裸游馆	sjam nigl uite	3
+冷面馆	auid km uite	3
+维纳河	ooc oqur nckv	3
+北洛河	obb ntkv nckv	3
+比吉河	bbb hkv nckv	3
+蜜酒河	inwi nli nckv	6
+丽娃河	fqqj whht nckv	6
+萨尔河	dpww oix nckv	3
+恋声馆	ynx hts uite	3
+奥恩河	otmd bmnx nckv	7
+曾峰馆	ljjr jtqf uite	3
+东拉河	gix fwl nckv	3
+默滋河	xqq nljj nckv	7
+启真馆	qkv remb uite	3
+索恩河	rous bmnx nckv	3
+弓闾河	jg rkkv nckv	2
+阿勒河	pckv psl nckv	2
+大燮河	md rmmd nckv	2
+老人河	hbb ur nckv	2
+乌浒河	xw ncgr nckv	2
+汤泽馆	nows ndak uite	2
+唐峪河	uvkv jmuk nckv	2
+巴生河	ob ps nckv	2
+里运河	el aduc nckv	2
+黑曜馆	xh jkko uite	2
+呼沱河	kwle nibb nckv	3
+英金河	dqmd tj nckv	2
+湖和河	noyv gkv nckv	2
+季节河	glz dej nckv	2
+木伦河	am eubb nckv	1
+库班河	ugc ylyw nckv	2
+阿诺河	pckv cdxk nckv	2
+看秋河	ksm gmh nckv	2
+李君河	alz vwkv nckv	2
+和献河	gkv rqlq nckv	2
+当茵河	ivj dbmd nckv	2
+威希河	kfwn cxrj nckv	4
+陈莲河	pgix dguc nckv	2
+慕植馆	djmi areq uite	2
+比亚河	bbb fvi nckv	2
+莘元馆	djx fow uite	3
+拉克河	fwl oee nckv	2
+巴柔馆	ob lwam uite	2
+双博馆	ddi rahc uite	2
+尼日河	tbb jr nckv	9
+盖孜河	mxm ltp nckv	3
+水春河	ns mjr nckv	7
+荷仙馆	deck ejs uite	2
+川杨河	fc aows nckv	2
+陀陀河	pibb pibb nckv	2
+红膜馆	ong ydjm uite	2
+今赤馆	uioi hrmb uite	2
+洛古河	ntkv og nckv	2
+额敏河	itkf gqtp nckv	2
+大淖河	md nujz nckv	2
+张锦河	jkc vdrj nckv	2
+瓷像馆	ahnw eokk uite	2
+乔贝河	hrj fb nckv	2
+国训馆	byid cfc uite	2
+开五馆	fdn faw uite	2
+凡五馆	sid faw uite	2
+海咸河	ngqm kfkv nckv	2
+白志河	db hnx nckv	2
+栾景河	yam jdix nckv	2
+其论馆	rq cubb uite	2
+申活馆	is nbs uite	2
+马仲河	bm ekls nckv	2
+游就馆	nigl diqi uite	2
+达尔河	muc oix nckv	1
+机擎河	asj dikk nckv	1
+照万河	jjkm fib nckv	1
+沙摊馆	niwp fdoc uite	1
+陈连河	pgix guc nckv	1
+血之河	wxm kz nckv	1
+全忠馆	uyw klnx uite	1
+萨宾河	dpww ilfm nckv	1
+光之河	iow kz nckv	1
+竞放馆	wkee itp uite	1
+廉凉河	ulvm adix nckv	1
+沙默河	niwp xqq nckv	1
+这石馆	euc qs uite	1
+王瑞河	yw yjke nckv	1
+哈萨河	ksh dpww nckv	1
+和阗河	gkv rrem nckv	1
+乔罗河	hrj xyx nckv	1
+制科馆	pqod gars uite	1
+樟田河	awjz st nckv	1
+小臭河	ix cqq nckv	1
+小浊河	ix nic nckv	1
+冯瑞河	abm yjke nckv	1
+罗伊河	xyx evwp nckv	1
+称此河	goix nbb nckv	1
+饮干河	uhq ag nckv	1
+胡卢河	oyv uts nckv	1
+游和河	nigl gkv nckv	1
+嘉隆河	vskv ptfp nckv	2
+苏拉河	dsmb fwl nckv	1
+藤香馆	dyln gjr uite	1
+眉公河	tsm mdm nckv	1
+辨奈河	jljx mcs nckv	1
+至奈河	uz mcs nckv	1
+过奈河	huc mcs nckv	1
+而奈河	ke mcs nckv	1
+华颂馆	ebrs mdvf uite	1
+青庄馆	hyv uht uite	1
+尽枕河	tiae aoee nckv	1
+特什河	phhc ers nckv	1
+梁恩河	njma bmnx nckv	1
+蒂萨河	drlr dpww nckv	1
+雷特河	sst phhc nckv	1
+伊列河	evwp fyod nckv	1
+金田河	tj st nckv	1
+由卫河	ui efi nckv	1
+接卫河	fwwn efi nckv	1
+无入馆	fqi ir uite	1
+奇梦馆	mckv aayx uite	1
+以杜河	tiur aht nckv	1
+通博河	dauc rahc nckv	1
+下八河	cx mb nckv	1
+涑水河	nakv ns nckv	1
+斯贝河	rlj fb nckv	1
+西尽河	lx tiae nckv	1
+鲁麻河	tjr vm nckv	1
+亚耳河	fvi le nckv	1
+赤之馆	hrmb kz uite	1
+蒸味馆	donm kww uite	1
+如决河	wkv aeur nckv	1
+安律河	iwn wvak nckv	1
+大鱼河	md tv nckv	1
+洛州河	ntkv ifc nckv	1
+武里河	fknz el nckv	1
+来大馆	ftm md uite	1
+竹皮河	gz gp nckv	1
+尚贤河	gs ldfb nckv	1
+穆西河	gdiw lx nckv	1
+咸若馆	kfkv dxkv uite	1
+军史馆	ogc kci uite	1
+利珀河	god ydb nckv	1
+棉桥河	adrj ahrj nckv	1
+玉隆河	yid ptfp nckv	1
+麦宿河	htp ievj nckv	1
+新苏馆	walj dsmb uite	1
+梅蒂河	agqm drlr nckv	1
+德拉河	wrxn fwl nckv	1
+壮气河	ohs iq nckv	1
+瓦尔河	nw oix nckv	1
+清姜河	nhyv mwn nckv	3
+闹魂河	rrrj admg nckv	1
+打魂河	fcd admg nckv	9
+开棋馆	fdn arq uite	1
+那棋馆	oapf arq uite	1
+尚藏馆	gs dktj uite	1
+切罕河	gjd omag nckv	1
+波悟馆	ngp bfak uite	1
+傅物馆	eahc piws uite	1
+利菲河	god dff nckv	2
+广济河	ug nerj nckv	1
+虚宫馆	tvi ikkv uite	1
+宁远河	icd fouc nckv	1
+什干河	ers ag nckv	0
+治官馆	ndkv itek uite	1
+莱因河	dftm bmd nckv	1
+绕阳河	ogwo pjr nckv	1
+扎卜河	fti ub nckv	2
+上味馆	os kww uite	1
+黄原河	dumb vdix nckv	1
+其川河	rq fc nckv	1
+民览馆	ogq lgdj uite	1
+层洋馆	tadm nmi uite	1
+加尔河	skv oix nckv	1
+森和河	aaam gkv nckv	1
+紫车河	nbus gc nckv	1
+漳卫河	nwjz efi nckv	2
+将济河	oyhc nerj nckv	1
+饮尽河	uhq tiae nckv	1
+中运河	kls aduc nckv	0
+拉瓦河	fwl nw nckv	1
+和俊河	gkv edmt nckv	1
+冶木河	adkv am nckv	1
+林颂河	aam mdvf nckv	1
+编查馆	oqpc ajfi uite	1
+贝壳馆	fb hosj uite	1
+拍耶河	fdb lpf nckv	1
+明乔河	jyv hrj nckv	1
+拉贝河	fwl fb nckv	1
+萨勒河	dpww psl nckv	1
+叁里河	dmys el nckv	1
+临乐馆	lgjr jix uite	1
+补浪河	sub niig nckv	1
+流晶河	nrde jjjr nckv	2
+柯柏河	ackv adb nckv	1
+塔兹河	hdsh ljji nckv	1
+新沭河	walj naid nckv	1
+乌赞河	xw pepf nckv	1
+祈念馆	clj uion uite	1
+科博馆	gars rahc uite	1
+诺敏河	cdxk gqtp nckv	1
+凡筑河	sid gnsi nckv	1
+察隅河	iycs pvv nckv	1
+萨班河	dpww ylyw nckv	2
+汉北河	ndi obb nckv	1
+蓟运河	dtod aduc nckv	1
+搏物馆	fahc piws uite	1
+丁猪馆	cd qhjr uite	1
+严究馆	fvwp bfj uite	1
+迎之馆	jeuc kz uite	1
+尊生馆	llhc ps uite	1
+因塘河	bmd huvk nckv	1
+男涩馆	ssl njin uite	1
+南据河	rqlr ftog nckv	1
+造狼馆	pkuc qiig uite	1
+乌介河	xw urj nckv	1
+漫画馆	njxd fsjk uite	1
+衙差馆	wfao mng uite	1
+占全河	ukv uyw nckv	1
+赵圈河	hci blme nckv	1
+航理河	orsj yel nckv	2
+唐人馆	uvkv ur uite	1
+岩杵河	jqs agrs nckv	1
+甘微河	dae wfsj nckv	1
+钟宝馆	vkls iyid uite	1
+借山馆	edjr js uite	1
+村胶河	ahc yrmc nckv	1
+连棋馆	guc arq uite	1
+顺岚河	fvfb jsci nckv	1
+试任馆	ckng enr uite	1
+鲜蟹馆	tmi oaji uite	1
+格胜河	atkv yps nckv	1
+沿州河	nskv ifc nckv	1
+江镇河	nng vrem nckv	1
+中佐河	kls exng nckv	1
+夹一河	mlb fi nckv	1
+峡门河	jmlb rm nckv	1
+刘森河	eod aaam nckv	1
+城高河	hkoi dg nckv	1
+庶常馆	udfm grj uite	1
+小苍河	ix duej nckv	1
+宜芸馆	ieq dadm uite	1
+大驶馆	md bkci uite	1
+青禾馆	hyv gh uite	1
+滕头馆	ylmn amd uite	1
+为央馆	isid qmd uite	1
+欲济河	mukh nerj nckv	1
+总造河	lknx pkuc nckv	1
+莱梦河	dftm aayx nckv	1
+俯协河	eueh rsmb nckv	1
+通死馆	dauc fybb uite	1
+出前馆	jjk lyod uite	2
+选岩馆	peuc jqs uite	1
+南朗河	rqlr ivdy nckv	1
+看泽河	ksm ndak nckv	1
+黑龙河	xh qwp nckv	1
+尼曼河	tbb jxdi nckv	1
+皮克河	gp oee nckv	1
+弗莱河	jrj dftm nckv	1
+赤宾河	hrmb ilfm nckv	1
+河洧河	nckv nxyv nckv	1
+咨同馆	ahkv qfkv uite	1
+出浇河	jjk ngwo nckv	2
+警体馆	dikr eafi uite	1
+秦在河	mgh xlht nckv	1
+阿母河	pckv qm nckv	1
+热川馆	ffim fc uite	1
+糙志河	tpku hnx nckv	1
+班巴河	ylyw ob nckv	0
+如川河	wkv fc nckv	1
+品监馆	kkkv lgxm uite	1
+日此馆	jr nbb uite	1
+院三馆	pifo ys uite	1
+克兰河	oee lae nckv	1
+魁汀河	mars ncd nckv	1
+灵汤馆	vmh nows uite	1
+洛泽河	ntkv ndak nckv	1
+入散馆	ir dytp uite	1
+毛累河	gm sus nckv	1
+神从河	cis uur nckv	1
+兵击馆	lfmb ajk uite	1
+停云馆	edcd adm uite	1
+赖源河	akof nvdi nckv	1
+源升河	nvdi wdn nckv	1
+摆浪河	fxhd niig nckv	1
+次岩馆	ahq jqs uite	2
+而守河	ke ihc nckv	1
+拾角馆	fsh oai uite	1
+门托河	rm fwgq nckv	1
+金芝河	tj dkz nckv	1
+借云馆	edjr adm uite	1
+罗尼河	xyx tbb nckv	1
+拾人馆	fsh ur uite	2
+加冷河	skv auid nckv	1
+进洋馆	aruc nmi uite	1
+塞约河	idmh oiid nckv	1
+抄得河	fiwp wjfh nckv	1
+尹隆河	vwp ptfp nckv	1
+马逊河	bm liuc nckv	1
+北倚河	obb emck nckv	1
+寺家河	hhc iks nckv	1
+辻的馆	ruc diid uite	1
+关守河	lmd ihc nckv	1
+暗鬼馆	jwjr mg uite	1
+身毒河	us hqm nckv	1
+亚韦河	fvi aoi nckv	2
+瓦罕河	nw omag nckv	4
+洪札河	ndmb ati nckv	1
+库尔河	ugc oix nckv	1
+知尔河	mkv oix nckv	1
+音档馆	wjr aivj uite	1
+惠济河	xnx nerj nckv	1
+修在河	eltw xlht nckv	1
+抗芝馆	frsj dkz uite	1
+灵芬馆	vmh dmjd uite	1
+礼思河	cti snx nckv	1
+城规馆	hkoi mdj uite	1
+欧瓦河	tchq nw nckv	1
+咖灰馆	kskv xmh uite	1
+绿涟河	ovns nguc nckv	1
+名楼馆	ykv atwn uite	1
+叫梗河	kjj afjc nckv	1
+李义河	alz ici nckv	1
+布哈河	xrj ksh nckv	1
+等俊河	ghhc edmt nckv	1
+与俊河	sfi edmt nckv	1
+总明馆	lknx jyv uite	1
+非尼河	ff tbb nckv	1
+先拿馆	pee sks uite	1
+群艺馆	vwkm doi uite	1
+东把河	gix fob nckv	1
+开赢馆	fdn dfb uite	1
+自博馆	cz rahc uite	1
+对俊河	dhc edmt nckv	1
+格尔河	atkv oix nckv	1
+必逾河	nwp ufyu nckv	1
+城依河	hkoi ersi nckv	1
+索日河	rous jr nckv	1
+乔萨河	hrj dpww nckv	1
+宪权馆	ipee adi uite	1
+达勃河	muc rols nckv	1
+小沽河	ix nog nckv	1
+黑源河	xh nvdi nckv	1
+弘孝馆	jdm hlz uite	1
+李潇河	alz ndvm nckv	1
+柒言馆	ngam ri uite	1
+郭家河	dlpf iks nckv	1
+朴敏河	aub gqtp nckv	1
+汉画馆	ndi fsjk uite	1
+苑南馆	dyej rqlr uite	1
+苑北馆	dyej obb uite	1
+南姑河	rqlr wog nckv	1
+引其河	jls rq nckv	1
+山经河	js odng nckv	1
+漫坝河	njxd hfb nckv	1
+海对河	ngqm dhc nckv	1
+涵秋馆	nonj gmh uite	1
+郁里河	xypf el nckv	1
+离惕河	ejqd bjiw nckv	1
+想古馆	asnx og uite	1
+地游河	hei nigl nckv	1
+水和河	ns gkv nckv	1
+南隆河	rqlr ptfp nckv	1
+对守河	dhc ihc nckv	1
+德涅斯特河	wrxn njht rlj phhc nckv	14
+哥伦比亚河	ckck eubb bbb fvi nckv	13
+伊萨尔河	evwp dpww oix nckv	15
+康涅狄格河	ugl njht qmh atkv nckv	10
+白尼罗河	db tbb xyx nckv	9
+青尼罗河	hyv tbb xyx nckv	7
+中国第二历史档案馆	kls byid gjlw ae vsl kci aivj iwam uite	9
+瓜达尔基维尔河	vg muc oix rht ooc oix nckv	9
+依吉密河	ersi hkv inwj nckv	9
+浙江省图书馆	nflj nng iwsm btae ooli uite	8
+葛理安河	djit yel iwn nckv	8
+中国驻南斯拉夫大使馆	kls byid biyw rqlr rlj fwl mf md efkc uite	5
+奥里诺科河	otmd el cdxk gars nckv	5
+巩乃斯河	nsid rn rlj nckv	5
+美国国家档案馆	mmd byid byid iks aivj iwam uite	4
+耿耿星河	lmh lmh jps nckv	4
+俄罗斯国家图书馆	ewfk xyx rlj byid iks btae ooli uite	4
+伊吉密河	evwp hkv inwj nckv	3
+乌裕尔河	xw smuk oix nckv	3
+克孜勒河	oee ltp psl nckv	3
+冈比亚河	qci bbb fvi nckv	3
+强渡江河	jkic nudd nng nckv	3
+甲扎岗噶河	aj fti jqci kdjt nckv	2
+普鲁特河	lvjr tjr phhc nckv	2
+中央文史馆	kls qmd ew kci uite	2
+卡齐尔河	oub erj oix nckv	3
+中国驻南使馆	kls byid biyw rqlr efkc uite	2
+中央文史研究馆	kls qmd ew kci qfdn bfj uite	2
+京师大学堂师范馆	dix lfrj md iolz ght lfrj dnej uite	2
+阿肯色河	pckv nyv oob nckv	2
+沃巴什河	nhi ob ers nckv	2
+托什干河	fwgq ers ag nckv	3
+詹姆斯河	ovmr wqm rlj nckv	2
+安瑟尔河	iwn yynw oix nckv	2
+阿拉斯河	pckv fwl rlj nckv	2
+日本驻华使馆	jr afi biyw ebrs efkc uite	2
+西德维纳河	lx wrxn ooc oqur nckv	2
+欧宰姆河	tchq ijx wqm nckv	1
+马吉卜河	bm hkv ub nckv	1
+底特律河	ujgi phhc wvak nckv	1
+浮而嘎河	nvlz ke kvsk nckv	1
+摩泽尔河	vks ndak oix nckv	1
+浑巴什河	nogc ob ers nckv	1
+永堕奈河	ins pxyh mcs nckv	1
+美亥美河	mmd rh mmd nckv	1
+阿尔诺河	pckv oix cdxk nckv	1
+和央拉河	gkv qmd fwl nckv	1
+原大绿馆	vdix md ovns uite	1
+罗博克河	xyx rahc oee nckv	1
+恰雷什河	bsh sst ers nckv	1
+爱古斯河	voxd og rlj nckv	1
+克莱德河	oee dftm wrxn nckv	1
+借山吟馆	edjr js kuio uite	1
+以皮萨河	tiur gp dpww nckv	1
+耐秣陀河	khc gwm pibb nckv	1
+沿萨班河	nskv dpww ylyw nckv	1
+德国驻华使馆	wrxn byid biyw ebrs efkc uite	1
+玛代拉河	ybm eki fwl nckv	1
+而玛代拉河	ke ybm eki fwl nckv	1
+自乌浒河	cz xw ncgr nckv	1
+以斯佩河	tiur rlj esfr nckv	1
+德聂泊尔河	wrxn lddi ndb oix nckv	1
+态浓娃馆	minx nosi whht uite	1
+朱木拿河	pmb am sks nckv	1
+从虎踏河	uur th xnjr nckv	1
+林波波河	aam ngp ngp nckv	1
+涅斯特河	njht rlj phhc nckv	1
+石勒喀河	qs psl kitk nckv	1
+杰斯纳河	amb rlj oqur nckv	1
+简和绞河	grjr gkv ormc nckv	1
+沃尔特河	nhi oix phhc nckv	1
+北顿涅茨河	obb gjvf njht dahq nckv	1
+北奥副馆	obb otmd fkso uite	1
+森之洋馆	aaam kz nmi uite	1
+内瓦罕河	qur nw omag nckv	1
+珠喜和俊河	ypmb vkv gkv edmt nckv	1
+梅韶惠河	agqm wjjk xnx nckv	1
+托博尔河	fwgq rahc oix nckv	1
+颓不泡馆	gsvf nb nios uite	1
+船冈字馆	oskv qci ilz uite	1
+酒吞一馆	nli fmkv fi uite	1
+利哈依河	god ksh ersi nckv	2
+是丽娃河	jfnz fqqj whht nckv	1
+南漫坝河	rqlr njxd hfb nckv	1
+震山震河	slc js slc nckv	1
+勒塞之河	psl idmh kz nckv	1
+蓄奴州	drjs wdi ifc	50
+叶莫州	krs djmd ifc	20
+于幽州	fem jjji ifc	19
+赵学州	hci iolz ifc	9
+岩三州	jqs ys ifc	8
+渭等州	nsyv ghhc ifc	8
+豫二州	lokk ae ifc	7
+北三州	obb ys ifc	6
+萨尔州	dpww oix ifc	6
+茂二州	dkw ae ifc	6
+西凉州	lx adix ifc	5
+冀四州	obsm bee ifc	5
+徐二州	wufa ae ifc	5
+紫蒙州	nbus dofk ifc	5
+寇凉州	ifod adix ifc	5
+据恒州	ftog bfjf ifc	6
+寇泾州	ifod ndng ifc	8
+方汉州	if ndi ifc	5
+朔四州	ljyv bee ifc	5
+诸萨州	chjr dpww ifc	4
+蒲慕州	dnaf djmi ifc	4
+雍二州	rowo ae ifc	4
+迁舒州	juc ublv ifc	4
+和凉州	gkv adix ifc	4
+于灵州	fem vmh ifc	4
+余吾州	ufam fakv ifc	4
+盖二州	mxm ae ifc	4
+益二州	lmxm ae ifc	4
+阿法州	pckv nhdm ifc	4
+杨善州	aows mlkv ifc	4
+安西州	iwn lx ifc	3
+治朗州	ndkv ivdy ifc	3
+桑那州	ddda oapf ifc	3
+知和州	mkv gkv ifc	3
+宁江州	icd nng ifc	3
+征长州	wfnz kc ifc	3
+西盐州	lx huxm ifc	3
+交三州	rmci ys ifc	3
+潞二州	nxtk ae ifc	3
+莫瑞州	djmd yjke ifc	3
+据朗州	ftog ivdy ifc	2
+凉二州	adix ae ifc	8
+对镜州	dhc vwje ifc	3
+而镜州	ke vwje ifc	2
+定等州	ifnz ghhc ifc	2
+攻潞州	ntp nxtk ifc	2
+解潞州	oajp nxtk ifc	2
+至恒州	uz bfjf ifc	2
+诸塞州	chjr idmh ifc	2
+张镇州	jkc vrem ifc	2
+从藤州	uur dyln ifc	2
+冀六州	obsm rmb ifc	2
+知英州	mkv dqmd ifc	3
+豫四州	lokk bee ifc	2
+石荷州	qs deck ifc	2
+西二州	lx ae ifc	2
+中美州	kls mmd ifc	2
+莫二州	djmd ae ifc	2
+任蜀州	enr xiic ifc	2
+在麟州	xlht htya ifc	4
+有始州	xyv wdkv ifc	2
+应四州	uix bee ifc	2
+岑嘉州	juio vskv ifc	2
+抚三州	ffqi ys ifc	2
+东盐州	gix huxm ifc	2
+调廉州	cihk ulvm ifc	2
+易二州	jiws ae ifc	2
+邕二州	fkob ae ifc	2
+黎二州	giwn ae ifc	2
+恭二州	dmii ae ifc	2
+寇茂州	ifod dkw ifc	2
+河等州	nckv ghhc ifc	2
+为十州	isid rs ifc	2
+尽复州	tiae gjtp ifc	2
+廓十州	udlp rs ifc	2
+靖二州	whyv ae ifc	2
+至峰州	uz jtqf ifc	2
+行辽州	woc luc ifc	2
+诺斯州	cdxk rlj ifc	2
+这三州	euc ys ifc	2
+罗伏州	xyx eqq ifc	2
+哥勿州	ckck iws ifc	2
+任登州	enr dfkl ifc	2
+在瀚州	xlht nrjk ifc	4
+博三州	rahc ys ifc	2
+到朗州	uod ivdy ifc	2
+是麟州	jfnz htya ifc	6
+我田州	wfkg st ifc	2
+原京州	vdix dix ifc	2
+寇并州	ifod ldn ifc	2
+汝宁州	nwn icd ifc	1
+改彬州	wtp aaws ifc	1
+属薪州	twko dwal ifc	1
+屠潭州	thjr nljz ifc	1
+克邠州	oee mjpf ifc	1
+晋潞州	fvjr nxtk ifc	1
+冀二州	obsm ae ifc	1
+攻镇州	ntp vrem ifc	1
+卫等州	efi ghhc ifc	1
+于卫州	fem efi ifc	2
+以恒州	tiur bfjf ifc	1
+奔朗州	mrdn ivdy ifc	1
+滁等州	npua ghhc ifc	1
+泰二州	mns ae ifc	1
+黄等州	dumb ghhc ifc	1
+益兰州	lmxm lae ifc	1
+云内州	adm qur ifc	1
+宝昌州	iyid jjr ifc	1
+封保州	hhhc ekam ifc	1
+桂二州	ahht ae ifc	1
+攻沅州	ntp nfow ifc	1
+送舒州	lmuc ublv ifc	1
+吞四州	fmkv bee ifc	1
+收会州	jtp uadm ifc	1
+围潞州	baoi nxtk ifc	1
+非正州	ff fnz ifc	1
+湟二州	ndyw ae ifc	1
+幸岐州	hlrs jrdi ifc	1
+金复州	tj gjtp ifc	1
+南义州	rqlr ici ifc	1
+平蔡州	alb dycs ifc	1
+健至州	evag uz ifc	1
+冀等州	obsm ghhc ifc	1
+临鹤州	lgjr ooxn ifc	1
+侵镇州	evod vrem ifc	1
+救镜州	fnit vwje ifc	1
+当镜州	ivj vwje ifc	1
+郓二州	ogpf ae ifc	1
+围涂州	baoi nufa ifc	1
+秦二州	mgh ae ifc	1
+磁三州	qljj ys ifc	1
+是息州	jfnz cnx ifc	1
+攻卫州	ntp efi ifc	1
+于濠州	fem ndks ifc	1
+驻舒州	biyw ublv ifc	1
+任黎州	enr giwn ifc	1
+保洛州	ekam ntkv ifc	1
+之松州	kz amdm ifc	1
+归幽州	lvj jjji ifc	1
+称戎州	goix kxz ifc	1
+过应州	huc uix ifc	1
+于洛州	fem ntkv ifc	1
+营二州	dokk ae ifc	1
+幸潞州	hlrs nxtk ifc	1
+虢二州	vhth ae ifc	1
+奥什州	otmd ers ifc	1
+纳伦州	oqur eubb ifc	1
+至怀州	uz bnb ifc	1
+出睦州	jjk shmh ifc	1
+黎世州	giwn ls ifc	1
+狄卡州	qmh oub ifc	1
+讨三州	chc ys ifc	1
+舒诺州	ublv cdxk ifc	1
+巴马州	ob bm ifc	1
+及汉州	rid ndi ifc	1
+宁二州	icd ae ifc	2
+市和州	rrj gkv ifc	2
+回地州	bkv hei ifc	1
+若乃州	dxkv rn ifc	1
+鱼鸟州	tv xn ifc	1
+陷阶州	poij purj ifc	1
+在钧州	xlht viae ifc	1
+解等州	oajp ghhc ifc	1
+去坡州	hdm hgp ifc	1
+雅二州	xoc ae ifc	1
+河二州	nckv ae ifc	1
+可洋州	ckv nmi ifc	1
+攻汾州	ntp nmjd ifc	1
+唐浩州	uvkv npkv ifc	1
+鸡鹿州	dxn hl ifc	2
+鸡田州	dxn st ifc	1
+侵处州	evod tub ifc	1
+升恭州	wdn dmii ifc	1
+照几州	jjkm sj ifc	1
+郑泳州	lmpf nins ifc	1
+向渭州	ox nsyv ifc	1
+广源州	ug nvdi ifc	1
+派邕州	nhsi fkob ifc	1
+到春州	uod mjr ifc	1
+以瀚州	tiur nrjk ifc	1
+官由州	itek ui ifc	1
+和献州	gkv rqlq ifc	1
+宋府州	iam uehc ifc	1
+回翰州	bkv rjuk ifc	1
+到岚州	uod jsci ifc	1
+闻邕州	rle fkob ifc	1
+本外州	afi yub ifc	1
+定八州	ifnz mb ifc	1
+美瑞州	mmd yjke ifc	1
+贬吉州	fwkz hkv ifc	1
+关八州	lmd mb ifc	1
+对纪州	dhc owj ifc	1
+判梓州	laod ajx ifc	1
+调数州	cihk twtp ifc	1
+比别州	bbb ksod ifc	1
+攻茂州	ntp dkw ifc	1
+潘等州	nwts ghhc ifc	1
+走辰州	hz lc ifc	1
+从塔州	uur hdsh ifc	1
+年渭州	gak nsyv ifc	1
+直治州	req ndkv ifc	1
+由长州	ui kc ifc	2
+领一州	uidf fi ifc	2
+送容州	lmuc bukv ifc	1
+住塔州	eiyw hdsh ifc	1
+但伶州	ejfi euid ifc	1
+思等州	snx ghhc ifc	1
+镇泾州	vrem ndng ifc	2
+但潞州	ejfi nxtk ifc	1
+战洪州	ukkg ndmb ifc	1
+且桓州	eq afjf ifc	1
+吴灭州	kfmd fmh ifc	1
+时潞州	jhc nxtk ifc	1
+属绵州	twko odrj ifc	1
+属松州	twko amdm ifc	1
+盐治州	huxm ndkv ifc	1
+盐禄州	huxm cvns ifc	1
+盐泊州	huxm ndb ifc	1
+孔从州	lti uur ifc	1
+时麟州	jhc htya ifc	1
+元珍州	fow yuws ifc	1
+改真州	wtp remb ifc	1
+杭二州	arsj ae ifc	1
+隔绵州	pfkl odrj ifc	1
+录外州	vns yub ifc	1
+对思州	dhc snx ifc	1
+治恩州	ndkv bmnx ifc	1
+于楚州	fem aaon ifc	1
+领丹州	uidf irt ifc	1
+称怀州	goix bnb ifc	1
+天汉州	fmd ndi ifc	1
+密等州	inwj ghhc ifc	1
+从恩州	uur bmnx ifc	1
+天兴州	fmd imb ifc	1
+于梓州	fem ajx ifc	1
+沈健州	noee evag ifc	1
+解浔州	oajp nvhc ifc	1
+由浔州	ui nvhc ifc	1
+中康州	kls ugl ifc	1
+归卫州	lvj efi ifc	1
+置义州	xreq ici ifc	2
+为卫州	isid efi ifc	2
+置浚州	xreq ndmt ifc	1
+背方州	obyv if ifc	1
+有阳州	xyv pjr ifc	1
+任邠州	enr mjpf ifc	1
+举一州	imak fi ifc	2
+合六州	sh rmb ifc	1
+商四州	rlqk bee ifc	1
+阅三州	rlke ys ifc	1
+贬英州	fwkz dqmd ifc	2
+改舒州	wtp ublv ifc	1
+日真州	jr remb ifc	1
+伊等州	evwp ghhc ifc	1
+利亚州	god fvi ifc	1
+汝拉州	nwn fwl ifc	1
+字里州	ilz el ifc	1
+城盐州	hkoi huxm ifc	1
+陷介州	poij urj ifc	1
+唐潞州	uvkv nxtk ifc	1
+易等州	jiws ghhc ifc	2
+贺牛州	skfb pn ifc	2
+自普州	cz lvjr ifc	1
+念八州	uion mb ifc	1
+在郸州	xlht ljrp ifc	1
+福宁州	cfks icd ifc	1
+驻恒州	biyw bfjf ifc	1
+莫七州	djmd gq ifc	1
+兖三州	rmde ys ifc	1
+寇幽州	ifod jjji ifc	1
+阶四州	purj bee ifc	1
+唐舒州	uvkv ublv ifc	1
+从猷州	uur llqq ifc	1
+沙六州	niwp rmb ifc	1
+施宗州	igei ics ifc	1
+过八州	huc mb ifc	1
+知保州	mkv ekam ifc	1
+主镇州	iyw vrem ifc	1
+改献州	wtp rqlq ifc	1
+斯克州	rlj oee ifc	1
+广六州	ug rmb ifc	1
+应三州	uix ys ifc	1
+胜二州	yps ae ifc	1
+梁二州	njma ae ifc	1
+郡汉州	vwkp ndi ifc	1
+郡秀州	vwkp grn ifc	1
+郡剑州	vwkp ufio ifc	1
+任吕州	enr kkv ifc	2
+原等州	vdix ghhc ifc	1
+围盐州	baoi huxm ifc	4
+青三州	hyv ys ifc	1
+杭四州	arsj bee ifc	1
+贬峡州	fwkz jmlb ifc	1
+至邠州	uz mjpf ifc	3
+寇廉州	ifod ulvm ifc	1
+韩三州	rjao ys ifc	1
+出潞州	jjk nxtk ifc	1
+前融州	lyod fkqi ifc	1
+陕军州	pmlb ogc ifc	1
+座军州	uuuh ogc ifc	3
+以半州	tiur lak ifc	1
+克容州	oee bukv ifc	1
+于麟州	fem htya ifc	1
+奔雪州	mrdn svj ifc	1
+应二州	uix ae ifc	1
+领宋州	uidf iam ifc	1
+任筠州	enr ghia ifc	1
+克开州	oee fdn ifc	1
+保一州	ekam fi ifc	1
+鲁塞州	tjr idmh ifc	1
+舒门州	ublv rm ifc	1
+为六州	isid rmb ifc	1
+鸟飞州	xn oae ifc	2
+至拔州	uz fxdi ifc	1
+悦班州	blke ylyw ifc	1
+姑墨州	wog xht ifc	1
+洮等州	neaa ghhc ifc	1
+改合州	wtp sh ifc	2
+塔州州	hdsh ifc ifc	1
+内三州	qur ys ifc	1
+威茂州	kfwn dkw ifc	1
+往美州	wiyw mmd ifc	1
+非一州	ff fi ifc	1
+设开州	css fdn ifc	1
+从珠州	uur ypmb ifc	1
+各叛州	tkv lahd ifc	1
+实濠州	iamd ndks ifc	1
+每地州	gqm hei ifc	1
+唐四州	uvkv bee ifc	1
+歙二州	skkh ae ifc	1
+当六州	ivj rmb ifc	1
+为麟州	isid htya ifc	4
+之汾州	kz nmjd ifc	1
+路府州	xtkv uehc ifc	1
+下萨州	cx dpww ifc	1
+园在州	bfow xlht ifc	1
+制向州	pqod ox ifc	1
+得檀州	wjfh arbf ifc	1
+来卫州	ftm efi ifc	1
+宁羌州	icd mti ifc	1
+从益州	uur lmxm ifc	1
+狄格州	qmh atkv ifc	1
+感巫州	kfkn nuur ifc	1
+崔辰州	joc lc ifc	1
+任渭州	enr nsyv ifc	1
+叫檀州	kjj arbf ifc	1
+哈剌火州	ksh akod mh ifc	10
+印第安那州	jfej gjlw iwn oapf ifc	5
+美亥美州	mmd rh mmd ifc	3
+奇瓦瓦州	mckv nw nw ifc	3
+魏博六州	gwmg rahc rmb ifc	2
+封连四州	hhhc guc bee ifc	2
+杀方汉州	cam if ndi ifc	2
+那罗亚州	oapf xyx fvi ifc	2
+克麦罗沃州	oee htp xyx nhi ifc	2
+袭破朗州	qwrs qgp ivdy ifc	1
+胜州二州	yps ifc ae ifc	1
+青莱二州	hyv dftm ae ifc	1
+衣阿华州	rsi pckv ebrs ifc	1
+自叶莫州	cz krs djmd ifc	1
+寇西会州	ifod lx uadm ifc	1
+索诺拉州	rous cdxk fwl ifc	1
+时属岚州	jhc twko jsci ifc	1
+下加利福尼亚州	cx skv god cfks tbb fvi ifc	1
+唐吐邠州	uvkv kht mjpf ifc	1
+司等六州	ofkv ghhc rmb ifc	1
+美亥俄州	mmd rh ewfk ifc	1
+合剌和州	sh akod gkv ifc	1
+废北三州	ujdi obb ys ifc	1
+高宝宁据州	dg iyid icd ftog ifc	1
+彭策尔州	vws gaqj oix ifc	1
+从方汉州	uur if ndi ifc	1
+集富亚州	oam ifks fvi ifc	1
+镇抚二州	vrem ffqi ae ifc	1
+兴灵七州	imb vmh gq ifc	1
+兖豫四州	rmde lokk bee ifc	1
+韦拉克鲁斯州	aoi fwl oee tjr rlj ifc	1
+连克沂州	guc oee nlj ifc	1
+苗侗之州	dst eqfk kz ifc	1
+龙霄宫	qwp siyv ikkv	18
+野野宫	elv elv ikkv	13
+阿旁宫	pckv rloi ikkv	16
+安鹤宫	iwn ooxn ikkv	8
+东照宫	gix jjkm ikkv	8
+摄六宫	fldd rmb ikkv	7
+凤和宫	sdi gkv ikkv	10
+萧应宫	dvrm uix ikkv	5
+寿禧宫	qhc cvkv ikkv	5
+小凉宫	ix adix ikkv	5
+驾寒宫	skbm idma ikkv	4
+幸植宫	hlrs areq ikkv	4
+版凉宫	thdi adix ikkv	4
+初进宫	sjd aruc ikkv	4
+秋筱宫	gmh gelt ikkv	4
+能进宫	dybb aruc ikkv	3
+弘义宫	jdm ici ikkv	7
+比罗宫	bbb xyx ikkv	4
+桂离宫	ahht ejqd ikkv	4
+景佑宫	jdix exkv ikkv	3
+悬铃宫	ednx vuid ikkv	3
+望夷宫	uyyw mjg ikkv	3
+庄孝宫	uht hlz ikkv	4
+林光宫	aam iow ikkv	3
+对凉宫	dhc adix ikkv	3
+遇真宫	vuc remb ikkv	3
+配玄宫	lwj rji ikkv	2
+夏悠宫	vstp eltn ikkv	2
+特兰宫	phhc lae ikkv	2
+大极宫	md arid ikkv	2
+小破宫	ix qgp ikkv	2
+王蜀宫	yw xiic ikkv	2
+进和宫	aruc gkv ikkv	0
+射吾宫	uhc fakv ikkv	2
+慈庆宫	ljjn umd ikkv	2
+在戌宫	xlht kfi ikkv	2
+掩攒宫	fmhd fpef ikkv	2
+仁智宫	eae mkjr ikkv	2
+高圆宫	dg bkfb ikkv	2
+钩弋宫	vidm ki ikkv	3
+天福宫	fmd cfks ikkv	2
+满六宫	ndfu rmb ikkv	2
+于深宫	fem noma ikkv	1
+连昌宫	guc jjr ikkv	1
+宫宫宫	ikkv ikkv ikkv	3
+商商宫	rlqk rlqk ikkv	1
+复六宫	gjtp rmb ikkv	1
+已六宫	wi rmb ikkv	1
+但卫宫	ejfi efi ikkv	1
+派五宫	nhsi faw ikkv	1
+安农宫	iwn osi ikkv	1
+韩影宫	rjao jdiw ikkv	1
+到献宫	uod rqlq ikkv	1
+年凉宫	gak adix ikkv	2
+有合宫	xyv sh ikkv	1
+约六宫	oiid rmb ikkv	1
+有六宫	xyv rmb ikkv	2
+锦之宫	vdrj kz ikkv	1
+能暖宫	dybb jvad ikkv	1
+琬琰宫	yiye ymmh ikkv	1
+宴归宫	ijwn lvj ikkv	1
+霍夫宫	soc mf ikkv	1
+显庆宫	jvi umd ikkv	1
+宜勒宫	ieq psl ikkv	1
+阿农宫	pckv osi ikkv	1
+以梓宫	tiur ajx ikkv	1
+而雨宫	ke sv ikkv	1
+桃川宫	aeaa fc ikkv	1
+梦腾宫	aayx ylmb ikkv	1
+趁卫宫	huws efi ikkv	1
+薄罗宫	dnah xyx ikkv	1
+里雨宫	el sv ikkv	1
+妖之宫	whi kz ikkv	1
+可超宫	ckv hjkv ikkv	1
+兰池宫	lae nei ikkv	1
+崇训宫	jics cfc ikkv	1
+冷寒宫	auid idma ikkv	1
+森之宫	aaam kz ikkv	1
+手和宫	ks gkv ikkv	1
+离泽宫	ejqd ndak ikkv	1
+骗高宫	bqpc dg ikkv	1
+设六宫	css rmb ikkv	1
+长穗宫	kc gxnx ikkv	2
+西敏宫	lx gqtp ikkv	1
+宣曲宫	ifjf vq ikkv	1
+做凉宫	eotp adix ikkv	1
+兑七宫	lkee gq ikkv	1
+坎一宫	hhq fi ikkv	1
+明光宫	jyv iow ikkv	1
+卢佛宫	uts ejrj ikkv	1
+保寿宫	ekam qhc ikkv	1
+关圣宫	lmd dht ikkv	1
+荣康宫	doam ugl ikkv	1
+冬茵宫	tae dbmd ikkv	1
+入寿宫	ir qhc ikkv	2
+赤珠宫	hrmb ypmb ikkv	1
+昌运宫	jjr aduc ikkv	1
+朝合宫	rjyv sh ikkv	1
+尹之宫	vwp kz ikkv	1
+帕纳宫	rdb oqur ikkv	1
+迷镜宫	tuc vwje ikkv	1
+许进宫	cgrs aruc ikkv	1
+兴梓宫	imb ajx ikkv	1
+宗阳宫	ics pjr ikkv	1
+昭台宫	jjkv dkv ikkv	4
+神和宫	cis gkv ikkv	2
+有表宫	xyv hsi ikkv	1
+而暖宫	ke jvad ikkv	1
+广建宫	ug vagi ikkv	1
+角徵宫	oai wfyw ikkv	1
+看布宫	ksm xrj ikkv	1
+云楼宫	adm atwn ikkv	1
+居桐宫	tog aqfk ikkv	1
+拿凉宫	sks adix ikkv	1
+选田宫	peuc st ikkv	1
+找凉宫	fkg adix ikkv	1
+蓝滕宫	dlgx ylmn ikkv	1
+冬樱宫	tae affw ikkv	1
+洞霄宫	nqfk siyv ikkv	1
+来鹭宫	ftm xtkx ikkv	1
+受赐宫	vodi fjiw ikkv	1
+看卫宫	ksm efi ikkv	1
+承和宫	onys gkv ikkv	1
+正满宫	fnz ndfu ikkv	1
+线森宫	ofkg aaam ikkv	2
+看凉宫	ksm adix ikkv	2
+但凉宫	ejfi adix ikkv	1
+当凉宫	ivj adix ikkv	2
+中凉宫	kls adix ikkv	1
+弘训宫	jdm cfc ikkv	2
+夜虚宫	reyi tvi ikkv	1
+想酸宫	asnx ldmt ikkv	1
+天斗宫	fmd ars ikkv	1
+步高宫	nix dg ikkv	1
+绝六宫	ooob rmb ikkv	1
+安慈宫	iwn ljjn ikkv	1
+向布宫	ox xrj ikkv	1
+为布宫	isid xrj ikkv	1
+普希宫	lvjr cxrj ikkv	1
+汐之宫	nyx kz ikkv	1
+进秦宫	aruc mgh ikkv	1
+直岛宫	req xjs ikkv	1
+在昱宫	xlht jwl ikkv	1
+镌云宫	vorn adm ikkv	1
+服高宫	yedi dg ikkv	1
+抓攀宫	fvz acck ikkv	1
+飞鸾宫	oae yxn ikkv	5
+居一宫	tog fi ikkv	2
+流银宫	nrde vig ikkv	1
+金枕宫	tj aoee ikkv	2
+有五宫	xyv faw ikkv	1
+过六宫	huc rmb ikkv	1
+发隐宫	jdid povn ikkv	1
+推坎宫	foc hhq ikkv	1
+丹桓宫	irt afjf ikkv	1
+刻桓宫	rod afjf ikkv	1
+天八宫	fmd mb ikkv	1
+地八宫	hei mb ikkv	1
+及八宫	rid mb ikkv	1
+前七宫	lyod gq ikkv	1
+阿方宫	pckv if ikkv	1
+朝武宫	rjyv fknz ikkv	1
+惠庆宫	xnx umd ikkv	1
+昭信宫	jjkv eri ikkv	1
+其音宫	rq wjr ikkv	1
+你七宫	eoix gq ikkv	1
+粟之宫	ltm kz ikkv	1
+努玛宫	wdsl ybm ikkv	1
+斯莫尔尼宫	rlj djmd oix tbb ikkv	13
+北京市劳动人民文化宫	obb dix rrj dosl adsl ur ogq ew ebb ikkv	2
+北京民族文化宫	obb dix ogq igms ew ebb ikkv	2
+表正六宫	hsi fnz rmb ikkv	2
+回悬铃宫	bkv ednx vuid ikkv	1
+至寿禧宫	uz qhc cvkv ikkv	1
+往寿禧宫	wiyw qhc cvkv ikkv	3
+从寿禧宫	uur qhc cvkv ikkv	1
+汉普敦宫	ndi lvjr dltp ikkv	1
+由三隆宫	ui ys ptfp ikkv	1
+秋仲伊宫	gmh ekls evwp ikkv	1
+幸仁智宫	hlrs eae mkjr ikkv	1
+以仁智宫	tiur eae mkjr ikkv	1
+工共公宫	ng dmb mdm ikkv	1
+作曜华之宫	egub jkko ebrs kz ikkv	1
+冠宠六宫	ofoh iqwp rmb ikkv	1
+因灵济宫	bmd vmh nerj ikkv	1
+称灵济宫	goix vmh nerj ikkv	1
+通产省	dauc wwp iwsm	18
+省不省	iwsm nb iwsm	20
+北方省	obb if iwsm	5
+杭爱省	arsj voxd iwsm	5
+产业省	wwp vi iwsm	4
+开普省	fdn lvjr iwsm	4
+滨海省	nilm ngqm iwsm	4
+塞纳省	idmh oqur iwsm	4
+即多省	vdej yyx iwsm	4
+来曼省	ftm jxdi iwsm	5
+想拿省	asnx sks iwsm	3
+和湾省	gkv nyjg iwsm	3
+藤井省	dyln arj iwsm	3
+帝尔省	rlor oix iwsm	3
+诸行省	chjr woc iwsm	2
+威木省	kfwn am iwsm	2
+戈公省	kg mdm iwsm	2
+青函省	hyv onjk iwsm	3
+北太省	obb mid iwsm	2
+经产省	odng wwp iwsm	2
+东方省	gix if iwsm	2
+年豫省	gak lokk iwsm	2
+云可省	adm ckv iwsm	2
+刘占省	eod ukv iwsm	2
+非魁省	ff mars iwsm	2
+从稚省	uur goc iwsm	2
+郝振省	hrmp flc iwsm	2
+不之省	nb kz iwsm	1
+省高省	iwsm dg iwsm	1
+变吃省	ydi kgoi iwsm	1
+威伦省	kfwn eubb iwsm	1
+令察省	uidi iycs iwsm	1
+大豫省	md lokk iwsm	1
+除由省	pufa ui iwsm	1
+宁等省	icd ghhc iwsm	1
+辽北省	luc obb iwsm	1
+永盖省	ins mxm iwsm	1
+县邑省	edm kob iwsm	1
+市总省	rrj lknx iwsm	1
+王其省	yw rq iwsm	1
+从眉省	uur tsm iwsm	1
+假魁省	etad mars iwsm	1
+同中省	qfkv kls iwsm	1
+滏镇省	nmcl vrem iwsm	1
+之字省	kz ilz iwsm	1
+泥轰省	ntbb gddi iwsm	1
+斯克省	rlj oee iwsm	1
+玩多省	yfow yyx iwsm	1
+呼得省	kwle wjfh iwsm	1
+江辽省	nng luc iwsm	1
+不肝省	nb yag iwsm	1
+国包省	byid ios iwsm	1
+凡由省	sid ui iwsm	1
+接豫省	fwwn lokk iwsm	1
+某小省	daam ix iwsm	1
+辽灵省	luc vmh iwsm	1
+关卫省	lmd efi iwsm	1
+车和省	gc gkv iwsm	1
+默兹省	xqq ljji iwsm	1
+这六省	euc rmb iwsm	1
+卡恰省	oub bsh iwsm	1
+加龙省	skv qwp iwsm	1
+吉赞省	hkv pepf iwsm	1
+非川省	ff fc iwsm	1
+比弓省	bbb jg iwsm	1
+有曼省	xyv jxdi iwsm	1
+走曼省	hz jxdi iwsm	1
+放首省	itp lcz iwsm	1
+钦布省	vhq xrj iwsm	1
+恩加省	bmnx skv iwsm	2
+自吃省	cz kgoi iwsm	1
+考六省	hsk rmb iwsm	1
+巨巨省	tek tek iwsm	1
+晋六省	fvjr rmb iwsm	1
+双狗省	ddi qikv iwsm	1
+毫之省	dgm kz iwsm	1
+凡言省	sid ri iwsm	1
+其不省	rq nb iwsm	1
+圣菲省	dht dff iwsm	1
+来魁省	ftm mars iwsm	1
+分和省	mjd gkv iwsm	1
+袁日省	hksi jr iwsm	1
+省水省	iwsm ns iwsm	4
+白不省	db nb iwsm	1
+纠豫省	ojj lokk iwsm	1
+赞詹省	pepf ovmr iwsm	1
+院和省	pifo gkv iwsm	1
+如高省	wkv dg iwsm	1
+今新省	uioi walj iwsm	1
+然新省	yqmb walj iwsm	1
+佩滕省	esfr ylmn iwsm	1
+课和省	cjam gkv iwsm	1
+保和省	ekam gkv iwsm	1
+钱不省	vfkg nb iwsm	2
+赫瓦省	hrmm nw iwsm	1
+宫发省	ikkv jdid iwsm	1
+比副省	bbb fkso iwsm	1
+中裁省	kls rkrs iwsm	1
+赣几省	wjtf sj iwsm	1
+时会省	jhc uadm iwsm	1
+青等省	hyv ghhc iwsm	1
+致炫省	utp mrji iwsm	1
+发人省	jdid ur iwsm	3
+俺鲁省	emhd tjr iwsm	1
+时方省	jhc if iwsm	1
+克略省	oee stkv iwsm	1
+省冬省	iwsm tae iwsm	1
+岭北行省	juid obb woc iwsm	13
+赛洛帝尔省	idmf ntkv rlor oix iwsm	18
+新不伦瑞克省	walj nb eubb yjke oee iwsm	6
+洛帝尔省	ntkv rlor oix iwsm	0
+库斯科省	ugc rlj gars iwsm	3
+尽归之省	tiae lvj kz iwsm	1
+高联拿省	dg llmd sks iwsm	1
+迈凯督省	fiuc jwsj oids iwsm	1
+法尔斯省	nhdm oix rlj iwsm	1
+老察和省	hbb iycs gkv iwsm	1
+多攒多省	yyx fpef yyx iwsm	1
+浙一和省	nflj fi gkv iwsm	1
+布宜诺斯艾利斯省	xrj ieq cdxk rlj dci god rlj iwsm	1
+东戈壁省	gix kg tkjh iwsm	1
+科尔多瓦省	gars oix yyx nw iwsm	1
+胡齐斯坦省	oyv erj rlj hjfi iwsm	1
+布党京省	xrj gee dix iwsm	1
+乌兰察布草原	xw lae iycs xrj djz vdix	2
+米处	tm tub	353
+没处	nss tub	146
+点处	ukmb tub	222
+归处	lvj tub	115
+尚处	gs tub	95
+亮处	dsj tub	47
+余处	ufam tub	29
+可处	ckv tub	35
+久处	oid tub	36
+码处	qbm tub	32
+单处	ljrs tub	32
+分处	mjd tub	29
+黑处	xh tub	28
+利处	god tub	27
+细处	ost tub	36
+极处	arid tub	26
+非处	ff tub	25
+有处	xyv tub	2
+人处	ur tub	11
+阿处	pckv tub	19
+静处	hyoo tub	19
+弊处	lrmd tub	17
+而处	ke tub	9
+数处	twtp tub	14
+口处	kv tub	43
+僻处	etkj tub	16
+头处	amd tub	25
+折处	flj tub	14
+虽处	kic tub	13
+强处	jkic tub	15
+上处	os tub	5
+不处	nb tub	14
+以处	tiur tub	13
+现处	ydj tub	11
+佳处	ehht tub	12
+品处	kkkv tub	16
+异处	odn tub	13
+散处	dytp tub	13
+先处	pee tub	10
+仍处	ern tub	25
+弱处	jaja tub	13
+根处	aig tub	8
+斑处	yeyw tub	10
+指处	fbjr tub	7
+起处	hwj tub	11
+污处	nfsk tub	9
+后处	hfkv tub	1
+应处	uix tub	10
+会处	uadm tub	2
+元处	fow tub	8
+已处	wi tub	8
+浅处	nfkg tub	11
+议处	cici tub	7
+安处	iwn tub	8
+还处	nuc tub	1
+背处	obyv tub	7
+王处	yw tub	11
+诸处	chjr tub	8
+中处	kls tub	3
+线处	ofkg tub	12
+要处	lwn tub	4
+逼处	fksu tub	7
+尖处	imd tub	11
+燕处	dfkm tub	6
+心处	nx tub	3
+缺处	weur tub	10
+打处	fcd tub	6
+时处	jhc tub	2
+生处	ps tub	9
+劣处	iwsl tub	6
+常处	grj tub	6
+乐处	jix tub	6
+略处	stkv tub	7
+群处	vwkm tub	7
+行处	woc tub	7
+密处	inwj tub	7
+弯处	yjg tub	7
+沟处	nidm tub	7
+降处	ptak tub	7
+流处	nrde tub	6
+寸处	hc tub	6
+君处	vwkv tub	6
+突处	bqq tub	5
+宽处	iddj tub	5
+峰处	jtqf tub	7
+如处	wkv tub	5
+偏处	eqpc tub	5
+接处	fwwn tub	6
+陆处	pajk tub	5
+总处	lknx tub	5
+胸处	yicj tub	5
+痴处	lmkv tub	5
+天处	fmd tub	5
+窝处	bkqu tub	11
+穴处	bx tub	5
+角处	oai tub	10
+李处	alz tub	8
+圈处	blme tub	8
+韩处	rjao tub	5
+玄处	rji tub	4
+顶处	cvfb tub	6
+脚处	yhde tub	5
+底处	ujgi tub	4
+歪处	nfnz tub	4
+野处	elv tub	4
+红处	ong tub	4
+笔处	ggm tub	11
+重处	jel tub	4
+腰处	ylwn tub	6
+楼处	atwn tub	7
+电处	hd tub	4
+矮处	mgwn tub	5
+酣处	ldae tub	4
+水处	ns tub	5
+开处	fdn tub	7
+沿处	nskv tub	4
+虚处	tvi tub	4
+断处	ttlj tub	7
+包处	ios tub	4
+尾处	tgm tub	8
+嘴处	knba tub	5
+落处	dntk tub	6
+入处	ir tub	4
+闲处	ram tub	14
+轴处	gui tub	4
+兴处	imb tub	4
+葬处	dfyd tub	4
+店处	uukv tub	4
+卑处	mrs tub	4
+从处	uur tub	1
+值处	ereq tub	5
+末处	wm tub	3
+界处	surj tub	3
+漏处	ntsv tub	3
+郭处	dlpf tub	3
+木处	am tub	3
+失处	wmf tub	3
+宜处	ieq tub	3
+扭处	fec tub	3
+帮处	qprj tub	3
+双处	ddi tub	3
+孔处	lti tub	7
+蒂处	drlr tub	3
+稍处	giyv tub	4
+想处	asnx tub	1
+疼处	ltae tub	4
+征处	wfnz tub	3
+做处	eotp tub	0
+框处	atyw tub	4
+凸处	lflf tub	3
+残处	fyfk tub	3
+或处	kkfi tub	1
+病处	lfqu tub	3
+聚处	ldea tub	3
+颈处	dnvf tub	7
+建处	vagi tub	3
+易处	jiws tub	3
+按处	fiwn tub	5
+脊处	aauy tub	3
+闪处	rur tub	3
+寻处	vhc tub	3
+藏处	dktj tub	3
+度处	udfd tub	3
+管处	gite tub	8
+少处	iwp tub	3
+租处	geq tub	3
+衣处	rsi tub	3
+乙处	oi tub	3
+整处	aktn tub	3
+面处	km tub	8
+公处	mdm tub	3
+批处	fbbb tub	3
+保处	ekam tub	3
+风处	sci tub	3
+优处	eqi tub	3
+转处	gati tub	3
+游处	nigl tub	3
+找处	fkg tub	3
+清处	nhyv tub	3
+混处	njbb tub	3
+软处	ghq tub	3
+万处	fib tub	3
+个处	uls tub	1
+毕处	bbrs tub	2
+键处	vvag tub	5
+罗处	xyx tub	2
+勺处	iid tub	2
+集处	oam tub	2
+经处	odng tub	2
+坑处	hrsj tub	2
+肩处	qyv tub	2
+土处	ht tub	2
+觅处	vdj tub	3
+对处	dhc tub	1
+前处	lyod tub	1
+比处	bbb tub	0
+室处	iuz tub	5
+克处	oee tub	2
+浓处	nosi tub	2
+伸处	eis tub	2
+寝处	iovd tub	2
+砧处	qukv tub	2
+古处	og tub	2
+得处	wjfh tub	4
+悲处	fnx tub	2
+动处	adsl tub	2
+因处	bmd tub	2
+退处	iuc tub	2
+坐处	uuht tub	4
+当处	ivj tub	1
+显处	jvi tub	2
+环处	ynb tub	2
+胜处	yps tub	2
+全处	uyw tub	2
+羞处	mec tub	2
+京处	dix tub	2
+慢处	bjxd tub	3
+窗处	botp tub	4
+歇处	jiuh tub	0
+盆处	mjxm tub	2
+翻处	wtsk tub	2
+豆处	fklc tub	2
+亲处	wam tub	2
+险处	pufi tub	2
+校处	armc tub	2
+学处	iolz tub	0
+事处	ekvj tub	2
+倒处	euod tub	2
+粗处	teq tub	2
+作处	egub tub	2
+刚处	qcod tub	2
+宅处	iwgq tub	2
+张处	jkc tub	2
+攸处	eltp tub	2
+命处	sej tub	2
+但处	ejfi tub	1
+悟处	bfak tub	2
+必处	nwp tub	2
+幽处	jjji tub	3
+老处	hbb tub	4
+疏处	onre tub	2
+船处	oskv tub	2
+拍处	fdb tub	2
+结处	ohkv tub	2
+再处	fqht tub	0
+蒋处	doyh tub	2
+创处	ueod tub	2
+商处	rlqk tub	2
+恰处	bsh tub	2
+拐处	fksl tub	2
+扬处	fows tub	2
+拂处	fjrj tub	2
+坡处	hgp tub	4
+日处	jr tub	2
+名处	ykv tub	2
+眼处	sig tub	2
+字处	ilz tub	4
+粟处	ltm tub	0
+咽处	kbmd tub	2
+恶处	fvnx tub	2
+区处	tci tub	4
+故处	otp tub	2
+脏处	yuht tub	2
+饮处	uhq tub	2
+微处	wfsj tub	2
+节处	dej tub	4
+便处	efjc tub	3
+千处	jq tub	2
+快处	beur tub	2
+互处	fqj tub	2
+标处	acs tub	2
+屏处	tldn tub	1
+销处	viyv tub	2
+半处	lak tub	2
+佛处	ejrj tub	0
+橘处	alwk tub	2
+拟处	ftiu tub	4
+遣处	kotu tub	3
+通处	dauc tub	2
+永处	ins tub	2
+图处	btae tub	0
+卤处	ubci tub	2
+合处	sh tub	1
+收处	jtp tub	1
+篮处	glgx tub	1
+海处	ngqm tub	1
+布处	xrj tub	1
+肝处	yag tub	1
+怜处	buid tub	1
+蔓处	djxd tub	1
+甲处	aj tub	2
+档处	aivj tub	1
+卵处	jiid tub	1
+仰处	ejej tub	1
+山处	js tub	2
+距处	xtek tub	1
+铣处	vpee tub	1
+法处	nhdm tub	1
+凉处	adix tub	1
+热处	ffim tub	1
+表处	hsi tub	1
+骗处	bqpc tub	1
+算处	gsdn tub	0
+俗处	emuk tub	1
+药处	doii tub	1
+寒处	idma tub	1
+延处	wngi tub	1
+恒处	bfjf tub	1
+肥处	yob tub	1
+北处	obb tub	1
+阔处	rnbs tub	3
+机处	asj tub	1
+裂处	fyos tub	1
+稻处	gvij tub	1
+门处	rm tub	3
+卓处	ujz tub	1
+聂处	lddi tub	1
+台处	dkv tub	1
+务处	tsl tub	0
+趴处	xmb tub	1
+求处	fnid tub	1
+兜处	djee tub	1
+阅处	rlke tub	1
+首处	lcz tub	3
+终处	otae tub	1
+腱处	yvag tub	2
+黄处	dumb tub	1
+萌处	djyv tub	1
+移处	gyyx tub	2
+箱处	gasm tub	1
+友处	xdi tub	1
+粘处	tukv tub	1
+井处	arj tub	1
+睡处	sjdf tub	2
+新处	walj tub	0
+盛处	koxm tub	1
+翁处	mdkk tub	2
+外处	yub tub	0
+趣处	hldi tub	1
+世处	ls tub	1
+壅处	rowh tub	1
+急处	ovnx tub	1
+硬处	qfjc tub	1
+部处	wkpf tub	1
+疮处	luej tub	1
+次处	ahq tub	0
+活处	nbs tub	1
+零处	suid tub	1
+妖处	whi tub	1
+吴处	kfmd tub	1
+夺处	mhc tub	1
+监处	lgxm tub	1
+谪处	crlo tub	1
+旗处	igrq tub	2
+至处	uz tub	0
+腹处	ygjt tub	1
+洞处	nqfk tub	1
+滑处	nhg tub	1
+己处	wj tub	1
+尊处	llhc tub	1
+肘处	yhc tub	4
+尘处	iht tub	1
+场处	hows tub	0
+进处	aruc tub	1
+丑处	ec tub	1
+浮处	nvlz tub	1
+净处	aovo tub	1
+挑处	feaa tub	1
+妈处	wbm tub	1
+暴处	jdmn tub	1
+牛处	pn tub	1
+汇处	ntf tub	1
+核处	arh tub	1
+贵处	kofb tub	1
+栖处	alx tub	1
+响处	kox tub	4
+鼻处	csoj tub	1
+卷处	lmej tub	2
+立处	wl tub	1
+荷处	deck tub	2
+思处	snx tub	1
+条处	tam tub	2
+振处	flc tub	1
+杆处	aag tub	4
+卧处	jub tub	1
+战处	ukkg tub	1
+豁处	iqkk tub	1
+托处	fwgq tub	1
+耳处	le tub	1
+甜处	bdae tub	1
+郑处	lmpf tub	1
+俨处	efvw tub	1
+涣处	noqm tub	1
+屯处	gjk tub	1
+暂处	gljr tub	1
+枕处	aoee tub	1
+激处	ndit tub	1
+姐处	weq tub	1
+遍处	qpuc tub	3
+网处	qcci tub	3
+改处	wtp tub	1
+医处	tms tub	2
+云处	adm tub	2
+巧处	nsk tub	2
+照处	jjkm tub	2
+信处	eri tub	1
+业处	vi tub	1
+缝处	otqu tub	13
+洼处	nhht tub	1
+闹处	rrrj tub	1
+任处	enr tub	1
+歌处	ckch tub	1
+证处	cfnz tub	1
+秘处	gnwp tub	1
+死处	fybb tub	0
+记处	cwj tub	1
+缓处	ovad tub	1
+另处	ksl tub	1
+熊处	dybm tub	1
+剑处	ufio tub	1
+旁处	rloi tub	2
+称处	goix tub	1
+挨处	fdms tub	1
+理处	yel tub	1
+髙处	rlak tub	1
+伊处	evwp tub	1
+层处	tadm tub	2
+酒处	nli tub	3
+叔处	oidi tub	1
+梯处	aljw tub	1
+未处	ww tub	1
+横处	adum tub	1
+良处	iig tub	1
+猴处	qeem tub	1
+干处	ag tub	1
+桅处	aove tub	1
+支处	rdi tub	1
+刘处	eod tub	1
+甚处	rti tub	1
+办处	smb tub	0
+戊处	kw tub	1
+灰处	xmh tub	1
+拆处	flid tub	1
+裙处	svwk tub	1
+内处	qur tub	1
+玩处	yfow tub	1
+亏处	fsk tub	1
+矿处	qug tub	3
+发处	jdid tub	1
+美处	mmd tub	1
+废处	ujdi tub	2
+回处	bkv tub	1
+体处	eafi tub	1
+设处	css tub	1
+酌处	liid tub	1
+格处	atkv tub	1
+即处	vdej tub	0
+曹处	sjr tub	1
+率处	rjar tub	1
+隔处	pfkl tub	1
+只处	kmb tub	0
+拗处	fjsl tub	1
+欲处	mukh tub	2
+导处	ohc tub	1
+往处	wiyw tub	1
+花处	debb tub	0
+厚处	vjlz tub	1
+薄处	dnah tub	1
+孤处	lvg tub	1
+香处	gjr tub	1
+避处	tkju tub	1
+奶处	wrn tub	2
+湖处	noyv tub	2
+拳处	lmks tub	1
+陡处	phz tub	1
+百处	vjr tub	1
+杨处	aows tub	1
+预处	lvfb tub	2
+栏处	alae tub	2
+解处	oajp tub	1
+泉处	dns tub	1
+轨处	gfj tub	1
+源处	nvdi tub	1
+青处	hyv tub	1
+排处	fff tub	1
+跳处	xeaa tub	1
+加处	skv tub	0
+兽处	lsfk tub	2
+牙处	xi tub	1
+稀处	gcxr tub	1
+臣处	jc tub	1
+粉处	tmjd tub	1
+更处	fjci tub	0
+旧处	ljr tub	2
+棱处	ahmt tub	2
+斯处	rlj tub	1
+焦处	omb tub	7
+书处	ooli tub	0
+裸处	sjam tub	1
+越处	hkti tub	1
+腕处	yiye tub	1
+若处	dxkv tub	1
+止处	nz tub	2
+及处	rid tub	0
+白处	db tub	1
+领处	uidf tub	1
+具处	emb tub	1
+完处	ifow tub	1
+脱处	ylke tub	1
+叫处	kjj tub	0
+爽处	mccc tub	1
+尔处	oix tub	1
+方处	if tub	1
+项处	nvfb tub	1
+春处	mjr tub	1
+片处	tp tub	7
+超处	hjkv tub	1
+弟处	ljlw tub	1
+局处	tokv tub	1
+沦处	nubb tub	1
+润处	nryw tub	1
+目处	sm tub	1
+组处	oeq tub	1
+眉处	tsm tub	1
+郊处	rmcp tub	1
+启处	qkv tub	1
+印处	jfej tub	1
+参处	dmws tub	0
+写处	osfi tub	1
+边处	suc tub	2
+装处	ohrs tub	1
+说处	clke tub	1
+飘处	lcsc tub	1
+丝处	oofi tub	1
+针处	vrs tub	2
+兄处	kee tub	1
+企处	unz tub	1
+税处	glke tub	1
+遁处	hrsu tub	1
+迹处	yuc tub	2
+穷处	bsl tub	1
+淡处	nmmh tub	2
+禹处	wkqo tub	1
+猫处	qdst tub	1
+髋处	hidd tub	1
+崔处	joc tub	1
+截处	rkoc tub	1
+奇处	mckv tub	1
+误处	ckfm tub	3
+梦归处	aayx lvj tub	12
+营务处	dokk tsl tub	10
+无曲处	fqi vq tub	7
+若干处	dxkv ag tub	7
+猫藓处	qdst dtmi tub	9
+弯心处	yjg nx tub	12
+精察处	thyv iycs tub	5
+消保处	niyv ekam tub	5
+标黑处	acs xh tub	5
+光射处	iow uhc tub	4
+霍叔处	soc oidi tub	4
+停车处	edcd gc tub	4
+滴酸处	nrlo ldmt tub	4
+绝险处	ooob pufi tub	4
+休歇处	eam jiuh tub	6
+冥灵处	ojrm vmh tub	4
+付款处	ehc hchq tub	3
+水穷处	ns bsl tub	3
+从细处	uur ost tub	5
+弓根处	jg aig tub	3
+柳密处	ajm inwj tub	3
+昨战处	jgub ukkg tub	3
+实游处	iamd nigl tub	3
+扣合处	fkv sh tub	3
+无藏处	fqi dktj tub	3
+隐修处	povn eltw tub	3
+涡心处	nkqu nx tub	2
+此佳处	nbb ehht tub	2
+更青处	fjci hyv tub	2
+搭铁处	fdsh vwmf tub	2
+掌根处	gks aig tub	2
+粘毛处	tukv gm tub	2
+之钉处	kz vcd tub	2
+号门处	ksk rm tub	2
+有归处	xyv lvj tub	2
+标蓝处	acs dlgx tub	2
+标绿处	acs ovns tub	2
+桥心处	ahrj nx tub	2
+长藓处	kc dtmi tub	2
+扣弦处	fkv jrji tub	2
+摆陀处	fxhd pibb tub	2
+俾躬处	emrs ujg tub	2
+监察处	lgxm iycs tub	1
+叶根处	krs aig tub	2
+云开处	adm fdn tub	2
+从甲处	uur aj tub	2
+腰骶处	ylwn hjgi tub	2
+袁绍处	hksi ojkv tub	2
+无著处	fqi dhjr tub	2
+领字处	uidf ilz tub	2
+名而处	ykv ke tub	2
+眉角处	tsm oai tub	2
+鬼佛处	mg ejrj tub	4
+积粟处	gkmb ltm tub	4
+虽略处	kic stkv tub	2
+萧瑟处	dvrm yynw tub	2
+住院处	eiyw pifo tub	2
+善射处	mlkv uhc tub	2
+灯尾处	mcd tgm tub	2
+冰潜处	ans nmmj tub	2
+表冠处	hsi ofoh tub	2
+无安处	fqi iwn tub	2
+挡水处	fivj ns tub	2
+球窝处	yfni bkqu tub	3
+刷酸处	trod ldmt tub	2
+赠香处	fljj gjr tub	1
+挂犁处	fhht gopn tub	1
+赖德处	akof wrxn tub	1
+然中处	yqmb kls tub	1
+往门处	wiyw rm tub	1
+德教处	wrxn hltp tub	1
+订合处	ccd sh tub	1
+胸乳处	yicj vlti tub	1
+云归处	adm lvj tub	1
+屯军处	gjk ogc tub	1
+旗开处	igrq fdn tub	2
+不恒处	nb bfjf tub	1
+最根处	jldi aig tub	1
+路务处	xtkv tsl tub	1
+海表处	ngqm hsi tub	1
+往细处	wiyw ost tub	2
+圆首处	bkfb lcz tub	1
+表耳处	hsi le tub	1
+阳角处	pjr oai tub	2
+曾游处	ljjr nigl tub	1
+章水处	wjz ns tub	1
+品丝处	kkkv oofi tub	3
+暂栖处	gljr alx tub	1
+叶基处	krs rht tub	1
+相掩处	asm fmhd tub	1
+指根处	fbjr aig tub	2
+场界处	hows surj tub	1
+外弯处	yub yjg tub	1
+而游处	ke nigl tub	1
+大念处	md uion tub	2
+族叔处	igms oidi tub	1
+安环处	iwn ynb tub	1
+更北处	fjci obb tub	2
+光门处	iow rm tub	1
+任汝处	enr nwn tub	1
+面检处	km aufi tub	1
+轮拱处	gubb fdmb tub	1
+背人处	obyv ur tub	1
+法念处	nhdm uion tub	1
+浅流处	nfkg nrde tub	1
+遑安处	dyuc iwn tub	1
+幽崖处	jjji jvhh tub	1
+燃犀处	myqm tnpn tub	1
+酒绿处	nli ovns tub	1
+无匿处	fqi tdxk tub	1
+笔根处	ggm aig tub	1
+笔肚处	ggm yht tub	1
+居夷处	tog mjg tub	1
+军戍处	ogc kid tub	1
+寿燕处	qhc dfkm tub	1
+御主处	wgfe iyw tub	1
+之聚处	kz ldea tub	1
+从栖处	uur alx tub	1
+急诊处	ovnx cuws tub	1
+会朋处	uadm yyv tub	1
+光寒处	iow idma tub	1
+弯尾处	yjg tgm tub	1
+董永处	djel ins tub	1
+镜托处	vwje fwgq tub	1
+贾不处	lfb nb tub	1
+系代处	wus eki tub	1
+银心处	vig nx tub	1
+铃羽处	vuid kkx tub	1
+埋经处	hel odng tub	1
+仙月处	ejs yv tub	1
+表商处	hsi rlqk tub	1
+加黑处	skv xh tub	1
+近城处	luc hkoi tub	1
+见法处	dj nhdm tub	1
+因当处	bmd ivj tub	1
+警保处	dikr ekam tub	1
+胡永处	oyv ins tub	1
+德不处	wrxn nb tub	1
+发界处	jdid surj tub	1
+拍锥处	fdb voc tub	1
+能谷处	dybb mukv tub	1
+未安处	ww iwn tub	1
+田艳处	st qoob tub	0
+耐而处	khc ke tub	1
+之佳处	kz ehht tub	1
+疝门处	ljs rm tub	1
+望夫处	uyyw mf tub	1
+酒颈处	nli dnvf tub	1
+船经处	oskv odng tub	1
+未晓处	ww jgwo tub	1
+其残处	rq fyfk tub	1
+亚鲁处	fvi tjr tub	1
+鼻垫处	csoj ffih tub	2
+念归处	uion lvj tub	1
+寄放处	imck itp tub	1
+到汉处	uod ndi tub	1
+指宽处	fbjr iddj tub	2
+篇尾处	gqpc tgm tub	1
+游冶处	nigl adkv tub	1
+野保处	elv ekam tub	1
+心归处	nx lvj tub	3
+脚腿处	yhde yiuc tub	1
+县承处	edm onys tub	1
+瓣静处	jvjx hyoo tub	1
+隐息处	povn cnx tub	1
+左腋处	xng yrei tub	1
+交介处	rmci urj tub	1
+胡根处	oyv aig tub	1
+看蒂处	ksm drlr tub	1
+之根处	kz aig tub	1
+流折处	nrde flj tub	1
+领香处	uidf gjr tub	1
+胎肩处	ydkv qyv tub	1
+以班处	tiur ylyw tub	1
+避人处	tkju ur tub	1
+下凸处	cx lflf tub	1
+断树处	ttlj adhc tub	1
+神葬处	cis dfyd tub	2
+胁骨处	ysmb hg tub	1
+近蒂处	luc drlr tub	1
+掌垫处	gks ffih tub	1
+通讯处	dauc cors tub	1
+即寒处	vdej idma tub	1
+楼角处	atwn oai tub	1
+康陶处	ugl piwf tub	1
+照根处	jjkm aig tub	1
+我归处	wfkg lvj tub	1
+土崖处	ht jvhh tub	1
+发规处	jdid mdj tub	1
+蹄踵处	xrlr xjel tub	1
+炮尾处	mios tgm tub	1
+避胡处	tkju oyv tub	1
+会计处	uadm crs tub	1
+微斯处	wfsj rlj tub	1
+屋脚处	tuz yhde tub	1
+笔仙处	ggm ejs tub	1
+回曲处	bkv vq tub	1
+落归处	dntk lvj tub	1
+无细处	fqi ost tub	1
+荒石处	duee qs tub	1
+粘竿处	tukv gag tub	1
+施仁处	igei eae tub	1
+下著处	cx dhjr tub	1
+肺野处	yfrj elv tub	1
+之粟处	kz ltm tub	1
+颜乐处	wwwf jix tub	1
+你常处	eoix grj tub	1
+禁游处	aacs nigl tub	1
+建井处	vagi arj tub	1
+微纳处	wfsj oqur tub	1
+樊乐处	accm jix tub	1
+无冬处	fqi tae tub	1
+权维处	adi ooc tub	1
+雁丘处	veoc lfi tub	1
+雾门处	stsl rm tub	1
+最角处	jldi oai tub	1
+脑仁处	yejk eae tub	1
+品兰处	kkkv lae tub	1
+林茵处	aam dbmd tub	1
+徒限处	whz pig tub	1
+汉战处	ndi ukkg tub	1
+赤鬼处	hrmb mg tub	1
+窦打处	brom fcd tub	1
+小弦处	ix jrji tub	1
+库角处	ugc oai tub	1
+刑侦处	fdod eufb tub	1
+知羞处	mkv mec tub	1
+大吾处	md fakv tub	1
+衣脚处	rsi yhde tub	1
+盖姆处	mxm wqm tub	1
+分证处	mjd cfnz tub	1
+往归处	wiyw lvj tub	1
+上不处	os nb tub	1
+身安处	us iwn tub	1
+交影处	rmci jdiw tub	1
+问礼处	rkv cti tub	1
+要人处	lwn ur tub	1
+寻佳处	vhc ehht tub	1
+无溪处	fqi nvjm tub	1
+技装处	frdi ohrs tub	1
+看红处	ksm ong tub	1
+归歇处	lvj jiuh tub	1
+针栓处	vrs auyw tub	1
+没寻处	nss vhc tub	1
+露碳处	sxtk qjxm tub	1
+银晕处	vig jogc tub	1
+度翼处	udfd kksm tub	1
+原龙处	vdix qwp tub	1
+黑泽处	xh ndak tub	1
+稍北处	giyv obb tub	1
+虽尚处	kic gs tub	1
+有常处	xyv grj tub	1
+沟岔处	nidm mjjs tub	1
+经参处	odng dmws tub	2
+腰窝处	ylwn bkqu tub	2
+断颈处	ttlj dnvf tub	5
+危防处	ovej pif tub	1
+角镖处	oai vlcs tub	1
+离汉处	ejqd ndi tub	1
+善宇处	mlkv ifem tub	1
+张耳处	jkc le tub	1
+车帘处	gc brj tub	1
+街尾处	whho tgm tub	1
+田虎处	st th tub	1
+受钉处	vodi vcd tub	1
+开榫处	fdn aors tub	1
+识君处	ckmb vwkv tub	1
+之异处	kz odn tub	1
+香港入境事务处	gjr ndmo ir hwje ekvj tsl tub	6
+联合国日内瓦办事处	llmd sh byid jr qur nw smb ekvj tub	5
+少数几处	iwp twtp sj tub	4
+情归何处	bhyv lvj eckv tub	3
+曼督斯处	jxdi oids rlj tub	1
+艾华斯处	dci ebrs rlj tub	1
+从曼璐处	uur jxdi yxtk tub	1
+即居静处	vdej tog hyoo tub	1
+至宗敏处	uz ics gqtp tub	1
+从田艳处	uur st qoob tub	2
+逝不古处	fluc nb og tub	1
+得饶人处	wjfh ugwo ur tub	1
+刘翠青处	eod kkrr hyv tub	1
+李仲云处	alz ekls adm tub	1
+物起念处	piws hwj uion tub	1
+漠西跋斯处	ndjm lx xxdi rlj tub	1
+麦世宏处	htp ls ixdm tub	1
+盖尝泰处	mxm gadm mns tub	1
+鼠白胜处	ilv db yps tub	1
+凯里尼亚	jwsj el tbb fvi	9
+凯尔盖朗	jwsj oix mxm ivdy	8
+卡尔洛维	oub oix ntkv ooc	7
+那喀索斯	oapf kitk rous rlj	12
+伊基托斯	evwp rht fwgq rlj	7
+莫尔多瓦	djmd oix yyx nw	7
+朴次茅斯	aub ahq dlwp rlj	7
+沃罗涅什	nhi xyx njht ers	6
+埃迪尔内	hdms uuc oix qur	6
+博尔斯克	rahc oix rlj oee	5
+朋迪榭里	yyv uuc auhc el	5
+萨勒赫城	dpww psl hrmm hkoi	8
+达纳基尔	muc oqur rht oix	5
+溪木镇	nvjm am vrem	92
+屯字镇	gjk ilz vrem	70
+许浩城	cgrs npkv hkoi	48
+机神城	asj cis hkoi	50
+夏州城	vstp ifc hkoi	36
+彭头山	vws amd js	32
+西水坡	lx ns hgp	38
+莫角山	djmd oai js	48
+早稻田	jz gvij st	296
+邓家湾	dpf iks nyjg	21
+弘徽殿	jdm wfus tdms	20
+小双桥	ix ddi ahrj	20
+卡迭石	oub wmuc qs	20
+统万城	orde fib hkoi	20
+锦里	vdrj el	183
+易水湖	jiws ns noyv	2
+
+# 2026-11-25 新增：MNBVC 知乎语料地名/机构名（29 词）
+柏林洪堡	adb aam ndmb ekah	0
+凯斯西储	jwsj rlj lx echj	0
+荣昌校区	doam jjr armc tci	0
+珠峰南坡	ypmb jtqf rqlr hgp	0
+珠峰峰顶	ypmb jtqf jtqf cvfb	0
+江村大墓	nng ahc md djmh	0
+昆布冰川	jbbb xrj ans fc	0
+郭店楚墓	dlpf uukv aaon djmh	0
+波托西	ngp fwgq lx	0
+帕加马	rdb skv bm	0
+加那利	skv oapf god	0
+昔兰尼加	djr lae tbb skv	0
+伊苏斯	evwp dsmb rlj	0
+西什库	lx ers ugc	0
+天井关	fmd arj lmd	0
+汉普敦	ndi lvjr dltp	0
+羊头峪	mi amd jmuk	0
+虎溪	th nvjm	0
+索科维亚	rous gars ooc fvi	0
+鲁塞尼亚	tjr idmh tbb fvi	0
+巴托尼亚	ob fwgq tbb fvi	0
+马西亚夫	bm lx fvi mf	0
+赛博特恩	idmf rahc phhc bmnx	0
+阿伦黛尔	pckv eubb ekxh oix	0
+努曼诺尔	wdsl jxdi cdxk oix	0
+洛斯里克	ntkv rlj el oee	0
+马卡斯城	bm oub rlj hkoi	0
+迷雾山脉	tuc stsl js yins	0
+宾州州立	ilfm ifc ifc wl	0
+
+# 2026-11-28 新增：知乎热榜缺词机构名（1 词）
+熙仁医院	jomb eae tms pifo	0
+
+# 2026-11-30 新增：知乎热榜缺词虚构地名（2 词）
+丘枫镇	lfi asci vrem	0
+黑贝街	xh fb whho	0
+
+# 2026-12-04 新增：知乎热榜缺词地名/机构名（4 词）
+赫梅米姆	hrmm agqm tm wqm	0
+西京道	lx dix lcuc	0
+梅关	agqm lmd	0
+朝鲜劳动党中央	rjyv tmi dosl adsl gee kls qmd	0
+
+# 2026-12-05 新增：知乎热榜缺词地名/考古文化（3 词）
+吉坑	hkv hrsj	0
+岩后	jqs hfkv	0
+博泰文化	rahc mns ew ebb	0
+
+# 2026-12-05 新增：腾讯词库清理（地名/机构 70 词）
+上码头	os qbm amd	0
+云洞岩	adm nqfk jqs	0
+凌云宫	ahmt adm ikkv	0
+历下亭	vsl cx dcd	0
+唐山站	uvkv js wukv	0
+唐徕渠	uvkv wftm ntea	0
+商丘站	rlqk lfi wukv	0
+大理站	md yel wukv	0
+安托法加斯塔	iwn fwgq nhdm skv rlj hdsh	0
+宝月楼	iyid yv atwn	0
+宝蕴楼	iyid dojx atwn	0
+居仁堂	tog eae ght	0
+山东站	js gix wukv	0
+山西站	js lx wukv	0
+广州宾馆	ug ifc ilfm uite	0
+库库塔	ugc ugc hdsh	0
+敬修堂	dikt eltw ght	0
+永春堂	ins mjr ght	0
+清宁宫	nhyv icd ikkv	0
+玄武殿	rji fknz tdms	0
+玉清观	yid nhyv ddj	0
+真武阁	remb fknz rtkv	0
+石门洞	qs rm nqfk	0
+福宁殿	cfks icd tdms	0
+米公祠	tm mdm cofk	0
+通济堰	dauc nerj htjw	0
+隆恩殿	ptfp bmnx tdms	0
+颐年堂	jvfb gak ght	0
+鹤年堂	ooxn gak ght	0
+龙宫洞	qwp ikkv nqfk	0
+中华会馆	kls ebrs uadm uite	0
+于家务	fem iks tsl	0
+张家坡	jkc iks hgp	0
+牛背梁	pn obyv njma	0
+白马井	db bm arj	0
+苗圃场	dst baf hows	0
+边荒集	suc duee oam	0
+戈亚斯	kg fvi rlj	0
+戈埃尔	kg hdms oix	0
+戈梅利	kg agqm god	0
+卢尔德	uts oix wrxn	0
+罗萨斯	xyx dpww rlj	0
+巴伦支	ob eubb rdi	0
+十里坪	rs el halb	0
+五里冲	faw el akls	0
+大藤峡	md dyln jmlb	0
+大龙潭	md qwp nljz	0
+小龙潭	ix qwp nljz	0
+右江河谷	xkv nng nckv mukv	0
+御道口	wgfe lcuc kv	0
+海子边	ngqm lz suc	0
+擂鼓台	fsst vrdi dkv	0
+鄂豫陕	kkfp lokk pmlb	0
+哈医大一院	ksh tms md fi pifo	0
+哈医大二院	ksh tms md ae pifo	0
+安徽理工	iwn wfus yel ng	0
+俄罗斯内务部	ewfk xyx rlj qur tsl wkpf	0
+台湾海基会	dkv nyjg ngqm rht uadm	0
+中国青基会	kls byid hyv rht uadm	0
+新华社摄影部	walj ebrs cht fldd jdiw wkpf	0
+解放军报社	oajp itp ogc fedi cht	0
+庐山管理局	uqh js gite yel tokv	0
+文广局	ew ug tokv	0
+农电局	osi hd tokv	0
+区工会	tci ng uadm	0
+妇女部	wvj wn wkpf	0
+社科部	cht gars wkpf	0
+财务司	fewp tsl ofkv	0
+卡尔塔	oub oix hdsh	0
+龙昆南	qwp jbbb rqlr	0
+
+# 2026-12-05 新增：腾讯词库清理（地名/机构 640 词）
+上兴镇	os imb vrem	0
+上坝村	os hfb ahc	0
+上海市人大常委会	os ngqm rrj ur md grj gwn uadm	0
+上湾村	os nyjg ahc	0
+下坝村	cx hfb ahc	0
+下塘镇	cx huvk vrem	0
+下寨村	cx idma ahc	0
+下梅村	cx agqm ahc	0
+下湾村	cx nyjg ahc	0
+业务楼	vi tsl atwn	0
+东一街	gix fi whho	0
+东升镇	gix wdn vrem	0
+东坑镇	gix hrsj vrem	0
+东滨路	gix nilm xtkv	0
+东街村	gix whho ahc	0
+东阳镇	gix pjr vrem	0
+东风镇	gix sci vrem	0
+两河镇	fquu nckv vrem	0
+两英镇	fquu dqmd vrem	0
+严塘镇	fvwp huvk vrem	0
+中共中央北方局	kls dmb kls qmd obb if tokv	0
+中和区	kls gkv tci	0
+中和村	kls gkv ahc	0
+中和路	kls gkv xtkv	0
+中国农学会	kls byid osi iolz uadm	0
+中国国家旅游局	kls byid byid iks igsi nigl tokv	0
+中国图书馆学会	kls byid btae ooli uite iolz uadm	0
+中国康复研究中心	kls byid ugl gjtp qfdn bfj kls nx	0
+中国教会	kls byid hltp uadm	0
+中国新闻摄影学会	kls byid walj rle fldd jdiw iolz uadm	0
+中国服装协会	kls byid yedi ohrs rsmb uadm	0
+中国残疾人艺术团	kls byid fyfk lms ur doi aid bewp	0
+中国水产学会	kls byid ns wwp iolz uadm	0
+中国水利学会	kls byid ns god iolz uadm	0
+中国画研究院	kls byid fsjk qfdn bfj pifo	0
+中国航空学会	kls byid orsj bng iolz uadm	0
+中国驻韩国大使馆	kls byid biyw rjao byid md efkc uite	0
+中央政法委员会	kls qmd fntp nhdm gwn kfb uadm	0
+中寨村	kls idma ahc	0
+串场河	kkls hows nckv	0
+临城镇	lgjr hkoi vrem	0
+义堂镇	ici ght vrem	0
+乌苏镇	xw dsmb vrem	0
+乔庄村	hrj uht ahc	0
+九襄镇	fj ddsi vrem	0
+乾元镇	rjgo fow vrem	0
+于庄村	fem uht ahc	0
+五宝镇	faw iyid vrem	0
+五山站	faw js wukv	0
+五祖寺	faw ceq hhc	0
+井冈山革命博物馆	arj qci js pg sej rahc piws uite	0
+井岗镇	arj jqci vrem	0
+井岸镇	arj jvag vrem	0
+亚残会	fvi fyfk uadm	0
+仁兆镇	eae eaae vrem	0
+以色列外交部	tiur oob fyod yub rmci wkpf	0
+伊图里河	evwp btae el nckv	0
+伊朗外交部	evwp ivdy yub rmci wkpf	0
+伊滨区	evwp nilm tci	0
+众兴镇	uuur imb vrem	0
+伙头军	emh amd ogc	0
+伯南布哥州	edb rqlr xrj ckck ifc	0
+依兰镇	ersi lae vrem	0
+侯庄村	eems uht ahc	0
+俄空军	ewfk bng ogc	0
+保和镇	ekam gkv vrem	0
+保安镇	ekam iwn vrem	0
+光侨路	iow ehrj xtkv	0
+光明港	iow jyv ndmo	0
+光福寺	iow cfks hhc	0
+党建读物出版社	gee vagi crom piws jjk thdi cht	0
+八九里	mb fj el	0
+公园道路	mdm bfow lcuc xtkv	0
+公常路	mdm grj xtkv	0
+公滨路	mdm nilm xtkv	0
+关庄村	lmd uht ahc	0
+兴港路	imb ndmo xtkv	0
+农科村	osi gars ahc	0
+农高区	osi dg tci	0
+冯家镇	abm iks vrem	0
+冯庄村	abm uht ahc	0
+冰峪沟	ans jmuk nidm	0
+净选盟	aovo peuc jyxm	0
+刘寨村	eod idma ahc	0
+前岐镇	lyod jrdi vrem	0
+前庄村	lyod uht ahc	0
+北京大学附属中学	obb dix md iolz pehc twko kls iolz	0
+北京市人大常委会	obb dix rrj ur md grj gwn uadm	0
+北京市社会科学院	obb dix rrj cht uadm gars iolz pifo	0
+北碧府	obb ydqs uehc	0
+北高镇	obb dg vrem	0
+十七路	rs gq xtkv	0
+十二团	rs ae bewp	0
+十二里	rs ae el	0
+十二队	rs ae pur	0
+千山风景区	jq js sci jdix tci	0
+华埠镇	ebrs hwrs vrem	0
+华荣路	ebrs doam xtkv	0
+南共市	rqlr dmb rrj	0
+南兴镇	rqlr imb vrem	0
+南北镇	rqlr obb vrem	0
+南塘镇	rqlr huvk vrem	0
+南峪村	rqlr jmuk ahc	0
+南川河	rqlr fc nckv	0
+南水镇	rqlr ns vrem	0
+南沟村	rqlr nidm ahc	0
+博克岛	rahc oee xjs	0
+博望镇	rahc uyyw vrem	0
+占陇镇	ukv pqwp vrem	0
+卡芬堡	oub dmjd ekah	0
+卡若区	oub dxkv tci	0
+卫生镇	efi ps vrem	0
+印乔镇	jfej hrj vrem	0
+双塘镇	ddi huvk vrem	0
+双桥镇	ddi ahrj vrem	0
+双港镇	ddi ndmo vrem	0
+双湾镇	ddi nyjg vrem	0
+古林镇	og aam vrem	0
+台柳路	dkv ajm xtkv	0
+叶榭镇	krs auhc vrem	0
+叶集区	krs oam tci	0
+合庆镇	sh umd vrem	0
+合德镇	sh wrxn vrem	0
+后湾村	hfkv nyjg ahc	0
+后溪镇	hfkv nvjm vrem	0
+后白镇	hfkv db vrem	0
+后营村	hfkv dokk ahc	0
+吐鲁沟	kht tjr nidm	0
+吕艺镇	kkv doi vrem	0
+吴家镇	kfmd iks vrem	0
+吴庄村	kfmd uht ahc	0
+商鼎路	rlqk sttp xtkv	0
+善光寺	mlkv iow hhc	0
+喻屯镇	kufo gjk vrem	0
+噩尽岛	ykkk tiae xjs	0
+固东镇	bog gix vrem	0
+坂东镇	hhdi gix vrem	0
+坪上村	halb os ahc	0
+城川镇	hkoi fc vrem	0
+培灵会	hwkv vmh uadm	0
+塔川村	hdsh fc ahc	0
+塔斯马尼亚州	hdsh rlj bm tbb fvi ifc	0
+墨尔本市	xht oix afi rrj	0
+外冈镇	yub qci vrem	0
+大交路	md rmci xtkv	0
+大元村	md fow ahc	0
+大冈镇	md qci vrem	0
+大周镇	md ihkv vrem	0
+大安镇	md iwn vrem	0
+大容山	md bukv js	0
+大柘镇	md aqs vrem	0
+大沥镇	md nvsl vrem	0
+大河乡	md nckv owp	0
+大洲岛	md nifc xjs	0
+大湖镇	md noyv vrem	0
+大营门	md dokk rm	0
+大连实德队	md guc iamd wrxn pur	0
+天安门国旗护卫队	fmd iwn rm byid igrq fqh efi pur	0
+天寿路	fmd qhc xtkv	0
+天津警备区	fmd nvak dikr tst tci	0
+天穆镇	fmd gdiw vrem	0
+天露山	fmd sxtk js	0
+天龙镇	fmd qwp vrem	0
+太和村	mid gkv ahc	0
+太平乡	mid alb owp	0
+太阳山	mid pjr js	0
+头门港	amd rm ndmo	0
+夹皮沟	mlb gp nidm	0
+威海港	kfwn ngqm ndmo	0
+安哥拉政府	iwn ckck fwl fntp uehc	0
+安宜镇	iwn ieq vrem	0
+安居镇	iwn tog vrem	0
+安流镇	iwn nrde vrem	0
+宏济堂	ixdm nerj ght	0
+官庄村	itek uht ahc	0
+官庄镇	itek uht vrem	0
+官林镇	itek aam vrem	0
+宝晶宫	iyid jjjr ikkv	0
+容州镇	bukv ifc vrem	0
+富林镇	ifks aam vrem	0
+寺湾镇	hhc nyjg vrem	0
+寿昌镇	qhc jjr vrem	0
+小凉山	ix adix js	0
+小南河	ix rqlr nckv	0
+小纪镇	ix owj vrem	0
+小黑河	ix xh nckv	0
+尚庄村	gs uht ahc	0
+尹庄村	vwp uht ahc	0
+尹集镇	vwp oam vrem	0
+屠甸镇	thjr ist vrem	0
+山丘区	js lfi tci	0
+岔河镇	mjjs nckv vrem	0
+岳华峰	lfjs ebrs jtqf	0
+岳庄村	lfjs uht ahc	0
+崇福镇	jics cfks vrem	0
+工代会	ng eki uadm	0
+市建局	rrj vagi tokv	0
+市消委会	rrj niyv gwn uadm	0
+布吉站	xrj hkv wukv	0
+布吉镇	xrj hkv vrem	0
+布哈里	xrj ksh el	0
+布宜诺斯艾利斯市	xrj ieq cdxk rlj dci god rlj rrj	0
+常家镇	grj iks vrem	0
+平山镇	alb js vrem	0
+平桂区	alb ahht tci	0
+平海镇	alb ngqm vrem	0
+平田村	alb st ahc	0
+幸福乡	hlrs cfks owp	0
+广福村	ug cfks ahc	0
+广福镇	ug cfks vrem	0
+广西军区	ug lx ogc tci	0
+庆云寺	umd adm hhc	0
+店埠镇	uukv hwrs vrem	0
+庵埠镇	umhd hwrs vrem	0
+康华路	ugl ebrs xtkv	0
+康安路	ugl iwn xtkv	0
+廉州镇	ulvm ifc vrem	0
+开州区	fdn ifc tci	0
+张坂镇	jkc hhdi vrem	0
+张堰镇	jkc htjw vrem	0
+张村乡	jkc ahc owp	0
+张浦镇	jkc naf vrem	0
+张渚镇	jkc nhjr vrem	0
+张湾村	jkc nyjg ahc	0
+张营村	jkc dokk ahc	0
+弥牟镇	joix dpn vrem	0
+归春河	lvj mjr nckv	0
+彝海镇	qtud ngqm vrem	0
+彩塘镇	vaws huvk vrem	0
+彭庄村	vws uht ahc	0
+彭浦镇	vws naf vrem	0
+徐庄村	wufa uht ahc	0
+徐泾镇	wufa ndng vrem	0
+御景湾	wgfe jdix nyjg	0
+志愿团	hnx vdin bewp	0
+慧济寺	qqvn nerj hhc	0
+戈亚斯州	kg fvi rlj ifc	0
+成佳镇	koi ehht vrem	0
+戴埠镇	rksm hwrs vrem	0
+才湾镇	ewp nyjg vrem	0
+托素湖	fwgq hus noyv	0
+技术开发区	frdi aid fdn jdid tci	0
+投资区	fss ahfb tci	0
+抱犊寨	fios prom idma	0
+择捉岛	fdak fxz xjs	0
+拿督斯里	sks oids rlj el	0
+探沂镇	foma nlj vrem	0
+支塘镇	rdi huvk vrem	0
+政协常委会	fntp rsmb grj gwn uadm	0
+教科文卫委员会	hltp gars ew efi gwn kfb uadm	0
+斯里巴加湾市	rlj el ob skv nyjg rrj	0
+新和村	walj gkv ahc	0
+新建村	walj vagi ahc	0
+新开岭	walj fdn juid	0
+新汴河	walj nicx nckv	0
+新河镇	walj nckv vrem	0
+新港路	walj ndmo xtkv	0
+新登镇	walj dfkl vrem	0
+新窑镇	walj bwf vrem	0
+新立屯	walj wl gjk	0
+昆阳镇	jbbb pjr vrem	0
+春湾镇	mjr nyjg vrem	0
+普寿寺	lvjr qhc hhc	0
+普济桥	lvjr nerj ahrj	0
+景德路	jdix wrxn xtkv	0
+曲塘镇	vq huvk vrem	0
+曹甸镇	sjr ist vrem	0
+曹秋道	sjr gmh lcuc	0
+望德堂	uyyw wrxn ght	0
+望月湖	uyyw yv noyv	0
+望虞河	uyyw tkfm nckv	0
+朱昌镇	pmb jjr vrem	0
+朱泾镇	pmb ndng vrem	0
+李廷镇	alz ngi vrem	0
+李集村	alz oam ahc	0
+杜阮镇	aht pfow vrem	0
+杨和镇	aows gkv vrem	0
+杨庄镇	aows uht vrem	0
+杨柳镇	aows ajm vrem	0
+杨舍镇	aows ubs vrem	0
+杭甬运河	arsj dai aduc nckv	0
+松白路	amdm db xtkv	0
+果园乡	jam bfow owp	0
+果园镇	jam bfow vrem	0
+枫桥镇	asci ahrj vrem	0
+柬政府	ablb fntp uehc	0
+柯坦镇	ackv hjfi vrem	0
+柳树镇	ajm adhc vrem	0
+桂澜路	ahht nral xtkv	0
+桃州镇	aeaa ifc vrem	0
+桃浦镇	aeaa naf vrem	0
+桑普多利亚队	ddda lvjr yyx god fvi pur	0
+梁园镇	njma bfow vrem	0
+梁弄镇	njma ydn vrem	0
+梅仙镇	agqm ejs vrem	0
+梅城镇	agqm hkoi vrem	0
+梅山镇	agqm js vrem	0
+梅川镇	agqm fc vrem	0
+梅江镇	agqm nng vrem	0
+梅溪镇	agqm nvjm vrem	0
+梧桐镇	afak aqfk vrem	0
+棘洪滩	aqaq ndmb ndoc	0
+森田甘路	aaam st dae xtkv	0
+榜罗镇	arli xyx vrem	0
+横林镇	adum aam vrem	0
+横栏镇	adum alae vrem	0
+横沙乡	adum niwp owp	0
+正太路	fnz mid xtkv	0
+步凤镇	nix sdi vrem	0
+武阳镇	fknz pjr vrem	0
+民丹岛	ogq irt xjs	0
+水冶镇	ns adkv vrem	0
+水吉镇	ns hkv vrem	0
+水警区	ns dikr tci	0
+永丰乡	ins qf owp	0
+永平镇	ins alb vrem	0
+永汉镇	ins ndi vrem	0
+汕头市公安局	njs amd rrj mdm iwn tokv	0
+汕头经济特区	njs amd odng nerj phhc tci	0
+汕樟路	njs awjz xtkv	0
+汝河路	nwn nckv xtkv	0
+江南镇	nng rqlr vrem	0
+江高镇	nng dg vrem	0
+汤丹镇	nows irt vrem	0
+汤塘镇	nows huvk vrem	0
+汤溪镇	nows nvjm vrem	0
+沈辽路	noee luc xtkv	0
+沙井镇	niwp arj vrem	0
+沙沟村	niwp nidm ahc	0
+沱江镇	nibb nng vrem	0
+河东村	nckv gix ahc	0
+河南建业队	nckv rqlr vagi vi pur	0
+河西乡	nckv lx owp	0
+河西村	nckv lx ahc	0
+泉吉乡	dns hkv owp	0
+泗溪镇	nbee nvjm vrem	0
+泥溪镇	ntbb nvjm vrem	0
+洋口港	nmi kv ndmo	0
+洛碛镇	ntkv qhfb vrem	0
+洞泾镇	nqfk ndng vrem	0
+洪城路	ndmb hkoi xtkv	0
+洪塘镇	ndmb huvk vrem	0
+洪安镇	ndmb iwn vrem	0
+洪梅镇	ndmb agqm vrem	0
+派潭镇	nhsi nljz vrem	0
+济泺路	nerj njix xtkv	0
+浏河镇	neod nckv vrem	0
+海城镇	ngqm hkoi vrem	0
+海林镇	ngqm aam vrem	0
+海秀路	ngqm grn xtkv	0
+海鲜楼	ngqm tmi atwn	0
+浸潭镇	nvod nljz vrem	0
+深惠路	noma xnx xtkv	0
+清河镇	nhyv nckv vrem	0
+清莱府	nhyv dftm uehc	0
+渔洋关	ntv nmi lmd	0
+渣甸山	najf ist js	0
+温庄村	njxm uht ahc	0
+温陵路	njxm phmt xtkv	0
+渭塘镇	nsyv huvk vrem	0
+港上镇	ndmo os vrem	0
+湖南镇	noyv rqlr vrem	0
+湖洋镇	noyv nmi vrem	0
+源潭镇	nvdi nljz vrem	0
+滨安路	nilm iwn xtkv	0
+滨田麻里	nilm st vm el	0
+演丰镇	nifm qf vrem	0
+漠阳江	ndjm pjr nng	0
+漫川关	njxd fc lmd	0
+潘庄村	nwts uht ahc	0
+潞州区	nxtk ifc tci	0
+潭头镇	nljz amd vrem	0
+潮王路	nrjy yw xtkv	0
+焦庄村	omb uht ahc	0
+燕塘镇	dfkm huvk vrem	0
+爱贤街	voxd ldfb whho	0
+牧华路	ptp ebrs xtkv	0
+特内里费岛	phhc qur el jrfb xjs	0
+特呈岛	phhc kyw xjs	0
+特派团	phhc nhsi bewp	0
+玉古路	yid og xtkv	0
+玉渡山	yid nudd js	0
+王寨村	yw idma ahc	0
+王岗镇	yw jqci vrem	0
+环村路	ynb ahc xtkv	0
+瑶族自治县	yvwf igms cz ndkv edm	0
+瓜沥镇	vg nvsl vrem	0
+瓦店镇	nw uukv vrem	0
+甘井镇	dae arj vrem	0
+甘溪镇	dae nvjm vrem	0
+田坝村	st hfb ahc	0
+田安路	st iwn xtkv	0
+田湾村	st nyjg ahc	0
+留余堂	jst ufam ght	0
+留耕堂	jst qmar ght	0
+白塔村	db hdsh ahc	0
+白塘镇	db huvk vrem	0
+白岩村	db jqs ahc	0
+白水镇	db ns vrem	0
+白沟镇	db nidm vrem	0
+监管区	lgxm gite tci	0
+真州镇	remb ifc vrem	0
+石佛镇	qs ejrj vrem	0
+石宝镇	qs iyid vrem	0
+石杨路	qs aows xtkv	0
+石梁镇	qs njma vrem	0
+石湾镇	qs nyjg vrem	0
+石溪村	qs nvjm ahc	0
+石碌镇	qs qvns vrem	0
+石铜路	qs vqfk xtkv	0
+碧桂路	ydqs ahht xtkv	0
+礼嘉镇	cti vskv vrem	0
+神头岭	cis amd juid	0
+祥芝镇	cmi dkz vrem	0
+祥谦镇	cmi clvm vrem	0
+福元路	cfks fow xtkv	0
+福圆美里	cfks bkfb mmd el	0
+科丰路	gars qf xtkv	0
+秦庄村	mgh uht ahc	0
+程庄村	gkyw uht ahc	0
+程江镇	gkyw nng vrem	0
+章水镇	wjz ns vrem	0
+竹园镇	gz bfow vrem	0
+竹林镇	gz aam vrem	0
+第六团	gjlw rmb bewp	0
+简支梁桥	grjr rdi njma ahrj	0
+红二军团	ong ae ogc bewp	0
+红六军团	ong rmb ogc bewp	0
+红军总政治部	ong ogc lknx fntp ndkv wkpf	0
+红卫村	ong efi ahc	0
+红星村	ong jps ahc	0
+纳瑟里	oqur yynw el	0
+练塘镇	ogom huvk vrem	0
+经四路	odng bee xtkv	0
+结古镇	ohkv og vrem	0
+统景镇	orde jdix vrem	0
+绥安镇	ovwn iwn vrem	0
+维尔港	ooc oix ndmo	0
+维拉港	ooc fwl ndmo	0
+绿华镇	ovns ebrs vrem	0
+绿城队	ovns hkoi pur	0
+罗家镇	xyx iks vrem	0
+罗泾镇	xyx ndng vrem	0
+罗溪镇	xyx nvjm vrem	0
+翁丁村	mdkk cd ahc	0
+翔凤镇	mkkx sdi vrem	0
+翟庄村	kkoc uht ahc	0
+老寨村	hbb idma ahc	0
+老虎沟	hbb th nidm	0
+老隆镇	hbb ptfp vrem	0
+耿庄村	lmh uht ahc	0
+联组会	llmd oeq uadm	0
+聚贤堂	ldea ldfb ght	0
+肖庄村	iyv uht ahc	0
+胡埭镇	oyv hgl vrem	0
+胡庄村	oyv uht ahc	0
+胪岗镇	yuts jqci vrem	0
+舜华路	voya ebrs xtkv	0
+良德县	iig wrxn edm	0
+艾日克村	dci jr oee ahc	0
+芝罘岛	dkz xnb xjs	0
+芦溪镇	dqh nvjm vrem	0
+芦苞镇	dqh dios vrem	0
+英州镇	dqmd ifc vrem	0
+英林镇	dqmd aam vrem	0
+英红镇	dqmd ong vrem	0
+范庄村	dnej uht ahc	0
+莱法州	dftm nhdm ifc	0
+莲麻村	dguc vm ahc	0
+菊花岛	ditm debb xjs	0
+萨福克郡	dpww cfks oee vwkp	0
+葛沽镇	djit nog vrem	0
+董塘镇	djel huvk vrem	0
+蒋庄村	doyh uht ahc	0
+蒙古政府	dofk og fntp uehc	0
+蕉溪镇	domb nvjm vrem	0
+藤州镇	dyln ifc vrem	0
+虞山镇	tkfm js vrem	0
+袁庄村	hksi uht ahc	0
+裕溪路	smuk nvjm xtkv	0
+西丽站	lx fqqj wukv	0
+西五路	lx faw xtkv	0
+西庄村	lx uht ahc	0
+西枝江	lx ardi nng	0
+西簧乡	lx gdum owp	0
+西营镇	lx dokk vrem	0
+角美镇	oai mmd vrem	0
+解放军总政治部	oajp itp ogc lknx fntp ndkv wkpf	0
+诸葛村	chjr djit ahc	0
+诺希山	cdxk cxrj js	0
+谢岗镇	cuhc jqci vrem	0
+谷陇镇	mukv pqwp vrem	0
+赤溪镇	hrmb nvjm vrem	0
+跃进桥	xhi aruc ahrj	0
+辛庄村	jx uht ahc	0
+辛庄镇	jx uht vrem	0
+辛店镇	jx uukv vrem	0
+逍林镇	iyuc aam vrem	0
+通安镇	dauc iwn vrem	0
+通泰路	dauc mns xtkv	0
+邢庄村	fdpf uht ahc	0
+那吉镇	oapf hkv vrem	0
+邵伯镇	jkpf edb vrem	0
+郑陆镇	lmpf pajk vrem	0
+郭家镇	dlpf iks vrem	0
+郭庄镇	dlpf uht vrem	0
+鄞江镇	papf nng vrem	0
+酒埠江	nli hwrs nng	0
+酿溪镇	liig nvjm vrem	0
+采育镇	vam rdyv vrem	0
+里仁村	el eae ahc	0
+金塘镇	tj huvk vrem	0
+金瑞镇	tj yjke vrem	0
+铁佛镇	vwmf ejrj vrem	0
+铭功路	vykv nsl xtkv	0
+铺集镇	vaf oam vrem	0
+锡澄路	vjiw ndfl xtkv	0
+锦尚镇	vdrj gs vrem	0
+锦秋路	vdrj gmh xtkv	0
+镇嵩军	vrem jdg ogc	0
+镇淮楼	vrem noc atwn	0
+镇隆镇	vrem ptfp vrem	0
+闫夜桥	rys reyi ahrj	0
+闫希军	rys cxrj ogc	0
+闫庄村	rys uht ahc	0
+闸口镇	raj kv vrem	0
+阁皂山	rtkv dgq js	0
+阜沙镇	wrs niwp vrem	0
+阿依河	pckv ersi nckv	0
+附城镇	pehc hkoi vrem	0
+陆埠镇	pajk hwrs vrem	0
+陆家嘴金融贸易区	pajk iks knba tj fkqi jfb jiws tci	0
+陈村镇	pgix ahc vrem	0
+陶家镇	piwf iks vrem	0
+隆雪华堂	ptfp svj ebrs ght	0
+雁洋镇	veoc nmi vrem	0
+雄州镇	xdoc ifc vrem	0
+雅瑶镇	xoc yvwf vrem	0
+集士港	oam hs ndmo	0
+霞美镇	stad mmd vrem	0
+青创会	hyv ueod uadm	0
+青剑湖	hyv ufio noyv	0
+青溪镇	hyv nvjm vrem	0
+青莲镇	hyv dguc vrem	0
+青衣楼	hyv rsi atwn	0
+颜集镇	wwwf oam vrem	0
+马兰村	bm lae ahc	0
+马塘镇	bm huvk vrem	0
+马头镇	bm amd vrem	0
+马安镇	bm iwn vrem	0
+驻澳门部队	biyw notm rm wkpf pur	0
+骑龙村	bmck qwp ahc	0
+高埔镇	dg haf vrem	0
+高塘镇	dg huvk vrem	0
+高平镇	dg alb vrem	0
+魏庄村	gwmg uht ahc	0
+鲤景湾	tel jdix nyjg	0
+鸣翠湖	kxn kkrr noyv	0
+鸦鸿桥	xxn nnxn ahrj	0
+麻柳村	vm ajm ahc	0
+黄华镇	dumb ebrs vrem	0
+黄埭镇	dumb hgl vrem	0
+黄岗镇	dumb jqci vrem	0
+黄桥镇	dumb ahrj vrem	0
+黄湾村	dumb nyjg ahc	0
+黄湾镇	dumb nyjg vrem	0
+黄龙镇	dumb qwp vrem	0
+黎明村	giwn jyv ahc	0
+龙仙镇	qwp ejs vrem	0
+龙归镇	qwp lvj vrem	0
+龙隐镇	qwp povn vrem	0
+丁庄村	cd uht ahc	0
+红塘湾	ong huvk nyjg	0
+花博园	debb rahc bfow	0
+武烈河	fknz fyom nckv	0
+红六军	ong rmb ogc	0
+红八军	ong mb ogc	0
+国旅总社	byid igsi lknx cht	0
+客运处	itkv aduc tub	0
+东荆河	gix dfdo nckv	0
+龚家湾	qwdm iks nyjg	0
+何毅亭	eckv wkss dcd	0
+俄塔社	ewfk hdsh cht	0
+全公社	uyw mdm cht	0
+利丰港	god qf ndmo	0
+劳改队	dosl wtp pur	0
+双桂堂	ddi ahht ght	0
+哈通社	ksh dauc cht	0
+唐官屯	uvkv itek gjk	0
+宗峰岩	ics jtqf jqs	0
+富力队	ifks sl pur	0
+山海城	js ngqm hkoi	0
+广鹿岛	ug hl xjs	0
+戴征社	rksm wfnz cht	0
+文工队	ew ng pur	0
+昌岗站	jjr jqci wukv	0
+权健队	adi evag pur	0
+李坤城	alz his hkoi	0
+李岷城	alz jogq hkoi	0
+林小楼	aam ix atwn	0
+柳鹤亭	ajm ooxn dcd	0
+毕庆堂	bbrs umd ght	0
+水保局	ns ekam tokv	0
+池峰城	nei jtqf hkoi	0
+沙巴岛	niwp ob xjs	0
+浙江女排	nflj nng wn fff	0
+激辛道	ndit jx lcuc	0
+炼虚合道	mgom tvi sh lcuc	0
+焦家湾	omb iks nyjg	0
+申鑫队	is tttj pur	0
+纸品厂	ojgq kkkv vc	0
+美新社	mmd walj cht	0
+胡玉亭	oyv yid dcd	0
+花水湾	debb ns nyjg	0
+袁占亭	hksi ukv dcd	0
+财华社	fewp ebrs cht	0
+赵家堡	hci iks ekah	0
+郑蒲港	lmpf dnaf ndmo	0
+金月湾	tj yv nyjg	0
+金茂湾	tj dkw nyjg	0
+金茂逸墅	tj dkw okeu elht	0
+韩松洞	rjao amdm nqfk	0
+高虎城	dg th hkoi	0
+龙洲湾	qwp nifc nyjg	0
+丁字湾	cd ilz nyjg	0
+晋冀豫	fvjr obsm lokk	0
+科森扎	gars aaam fti	0
+星罗班	jps xyx ylyw	0
+景忠山	jdix klnx js	0
+尼美根	tbb mmd aig	0
+阿夫林	pckv mf aam	0
+特侦组	phhc eufb oeq	0
+法马利康	nhdm bm god ugl	0
+马鬃岭	bm mics juid	0
+钟公庙	vkls mdm uui	0
+桂芳园	ahht dif bfow	0
+张吉怀	jkc hkv bnb	0
+中共广东	kls dmb ug gix	0
+纳希切万	oqur cxrj gjd fib	0
+湿骨林	njvi hg aam	0
+
+# 2026-12-06 新增：腾讯词库分词校验词（地名/机构 3 词）
+日本大学	jr afi md iolz	0
+牛贺洲	pn skfb nifc	0
+英国大学	dqmd byid md iolz	0
+
+# 2026-12-08 新增：知乎热榜缺词地名（1 词）
+棠湖	gam noyv	0
+
+# 2026-12-09 新增：知乎热榜缺词机构名（1 词）
+智元	mkjr fow	0
+
+# 2026-12-11 新增：知乎热榜缺词地名（1 词）
+莲洲	dguc nifc	0
+
+# 2026-12-14 新增：知乎热榜缺词地名（5 词）
+蒙东	dofk gix	0
+黄金峡	dumb tj jmlb	0
+洞井	nqfk arj	0
+沓中	njr kls	0
+渭州	nsyv ifc	0
+
+# 2026-12-15 新增：知乎热榜缺词机构名（1 词）
+芯盟科技	dnx jyxm gars frdi	0

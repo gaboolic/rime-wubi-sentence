@@ -1,0 +1,34 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 音乐相关
+
+---
+name: music
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+点弦	ukmb jrji	0
+琶音	yyob wjr	359
+中央音	kls qmd wjr	0
+纯律	ogjk wvak	266
+协和音程	rsmb gkv wjr gkyw	38
+不协和音程	nb rsmb gkv wjr gkyw	38
+无调性	fqi cihk bps	197
+平行五度	alb woc faw udfd	13
+单调音乐	ljrs cihk wjr jix	0
+复调音乐	gjtp cihk wjr jix	233
+复调	gjtp cihk	840
+滑奏	nhg mfmd	9
+符头	gehc amd	35
+符干	gehc ag	48
+延音线	wngi wjr ofkg	18
+连音线	guc wjr ofkg	19
+延音	wngi wjr	198
+还原记号	nuc vdix cwj ksk	7
+歌芮拉	ckch dqur fwl	18
+拿火	sks mh	148
+瑞声	yjke hts	22
+打品	fcd kkkv	158
+云宫迅音	adm ikkv oruc wjr	4
