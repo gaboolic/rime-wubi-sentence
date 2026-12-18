@@ -6216,3 +6216,9 @@ sort: by_weight
 # 2026-12-17 补充：手动补词（1 词）
 检疫区	ej,kf ar,s0 nb,i0;nb,00	0
 
+# 2026-12-18 新增：知乎热榜缺词（4 词）
+中系	dg,s0;d0,00 ti,s0	6
+保壳	jd,em gw,oj	31
+铁锂	zt,hf;zt,00 zd,l0	25
+伪人感	ji,si jr,00;j0,00 nf,dh;nf,00	0
+
