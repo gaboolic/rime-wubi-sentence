@@ -35850,3 +35850,6 @@ use_preset_vocabulary: false
 # 2026-12-16 新增：知乎热榜缺词文学角色名（2 词）
 陆虞候	bfm hak whn	0
 陆谦	bfm yuv	0
+
+# 2026-12-25 新增：知乎热榜缺词文学专名（1 词）
+反伏战争	rc wdy hka qv	0
